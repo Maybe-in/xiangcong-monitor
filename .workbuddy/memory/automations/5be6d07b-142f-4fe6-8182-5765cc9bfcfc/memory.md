@@ -220,3 +220,10 @@
 - 说明：21:18 触发时 11-27 源文件尚未落盘（最新为 11-26 五任务），沿用 11-06~11-26 惯例不二次等待重跑，汇总采用窗口内各任务最新快照；data/sources 非空、接口未全部失败（新发地正常）。
 - 全量校验（commit 前与 merge 后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/sources.html` 五任务齐全；`outputs/tasks/` 六页合计 15229 `<tr>` = 15183 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=15183` 对齐。
 - 提交日报 `a273abc`；`git pull -X ours origin main` 因分叉需显式 reconcile → `git pull --no-rebase -X ours origin main`，远端 CI 已推进至 `e0baf65`，ort 自动合并无冲突（仅 11-26 报告 HTML 有远端变更），合并提交 `6eb33eb`，`git push origin main` 首次即成功（e0baf65..6eb33eb），推送后 HEAD=origin/main=6eb33eb、工作区干净。
+
+## 2026-11-28 10:42（北京时间）执行
+- 流水线后台 57s 成功，生成 `outputs/香葱行情日报_2026-11-28.html`（108682 bytes）；天气 16 天/15 观测点、灾害预警 100 条、新发地接口 41 条（最新 11-27，「接口全部明细」42 个 `<tr>` 不截断）。
+- 红香葱六档中枢 3.65 → 3.74/3.78/3.96/4.07/4.11/3.5；data/sources 5 任务/15599 报价/36 预测（扫描 164 文件）。
+- 说明：10:38 触发时 11-28 源文件尚未落盘（最新为 11-27 五任务），沿用惯例不二次等待重跑，汇总采用窗口内各任务最新快照；data/sources 非空、接口未全部失败。
+- 全量校验（commit 前与 merge 后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/sources.html` 五任务齐全；`outputs/tasks/` 六页合计 15645 `<tr>` = 15599 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=15599` 对齐。
+- 提交日报 `6bf2cb5`（28 文件）；`git fetch` 见远端 CI 已推进至 `cf8ccb2`，`git pull --no-rebase -X ours origin main` ort 自动合并无冲突（仅 11-27 报告 HTML 有远端变更），合并提交 `4e52b33`，`git push origin main` 首次即成功（cf8ccb2..4e52b33），推送后 HEAD=origin/main=4e52b33、工作区干净。
