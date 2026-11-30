@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30 09:15（北京时间）",
+  "generated_at": "2026-11-30 09:32（北京时间）",
   "price_source": "人工录入实测观测点（101 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -79,7 +79,7 @@
     {
       "date": "2026-12-03",
       "tmax": 20.4,
-      "tmin": 8.5,
+      "tmin": 8.6,
       "precip": 0,
       "pop": 0,
       "wind": 13.6,
@@ -89,7 +89,7 @@
     {
       "date": "2026-12-04",
       "tmax": 20.6,
-      "tmin": 9.3,
+      "tmin": 9.5,
       "precip": 0,
       "pop": 2,
       "wind": 24.4,
@@ -99,7 +99,7 @@
     {
       "date": "2026-12-05",
       "tmax": 21.3,
-      "tmin": 11.7,
+      "tmin": 11.6,
       "precip": 0,
       "pop": 12,
       "wind": 26.3,
@@ -191,7 +191,7 @@
       "tmax": 17.8,
       "tmin": 4.2,
       "precip": 1.95,
-      "pop": 11,
+      "pop": 19,
       "wind": 19.9,
       "code": 51,
       "weather": "毛毛雨"
@@ -201,7 +201,7 @@
       "tmax": 11.8,
       "tmin": 4.2,
       "precip": 0,
-      "pop": 26,
+      "pop": 32,
       "wind": 12.7,
       "code": 45,
       "weather": "雾"
@@ -212,48 +212,34 @@
     "hazard_stats": [
       [
         "大风",
-        63
+        69
       ],
       [
         "大雾",
-        31
+        20
+      ],
+      [
+        "森林火险",
+        3
+      ],
+      [
+        "海上大风",
+        3
+      ],
+      [
+        "道路冰雪",
+        2
       ],
       [
         "其他",
         2
       ],
       [
-        "森林火险",
-        1
-      ],
-      [
         "暴雪",
-        1
-      ],
-      [
-        "道路冰雪",
-        1
-      ],
-      [
-        "海上大风",
         1
       ]
     ],
     "top": [
-      {
-        "region": "四川省乐山市夹江县",
-        "province": "四川",
-        "city": "省乐山",
-        "hazard": "大雾",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/11/30 07:26",
-        "url": "http://www.nmc.cn/publish/alarm/51112641600000_20261130072621.html",
-        "weight": 1,
-        "impact": "高速封路，运输延迟",
-        "is_production_area": true,
-        "risk_score": 3
-      },
       {
         "region": "四川省宜宾市兴文县",
         "province": "四川",
@@ -263,20 +249,6 @@
         "rank": 3,
         "issuetime": "2026/11/30 08:47",
         "url": "http://www.nmc.cn/publish/alarm/51152841600000_20261130084751.html",
-        "weight": 1,
-        "impact": "高速封路，运输延迟",
-        "is_production_area": true,
-        "risk_score": 3
-      },
-      {
-        "region": "四川省宜宾市南溪区",
-        "province": "四川",
-        "city": "省宜宾",
-        "hazard": "大雾",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/11/30 07:22",
-        "url": "http://www.nmc.cn/publish/alarm/51150341600000_20261130072216.html",
         "weight": 1,
         "impact": "高速封路，运输延迟",
         "is_production_area": true,
@@ -319,6 +291,34 @@
         "rank": 3,
         "issuetime": "2026/11/30 08:52",
         "url": "http://www.nmc.cn/publish/alarm/44022441600000_20261130085432.html",
+        "weight": 1,
+        "impact": "影响轻微",
+        "is_production_area": true,
+        "risk_score": 3
+      },
+      {
+        "region": "广东省韶关市始兴县",
+        "province": "广东",
+        "city": "省韶关",
+        "hazard": "森林火险",
+        "level": "橙色",
+        "rank": 3,
+        "issuetime": "2026/11/30 09:15",
+        "url": "http://www.nmc.cn/publish/alarm/44022241600000_20261130091910.html",
+        "weight": 1,
+        "impact": "影响轻微",
+        "is_production_area": true,
+        "risk_score": 3
+      },
+      {
+        "region": "广东省韶关市新丰县",
+        "province": "广东",
+        "city": "省韶关",
+        "hazard": "森林火险",
+        "level": "橙色",
+        "rank": 3,
+        "issuetime": "2026/11/30 09:25",
+        "url": "http://www.nmc.cn/publish/alarm/44023341600000_20261130092430.html",
         "weight": 1,
         "impact": "影响轻微",
         "is_production_area": true,
@@ -507,14 +507,14 @@
         "risk_score": 2
       },
       {
-        "region": "内蒙古自治区兴安盟乌兰浩特市",
+        "region": "内蒙古自治区乌兰察布市集宁区",
         "province": "内蒙古",
         "city": "自治",
         "hazard": "大风",
         "level": "蓝色",
         "rank": 1,
-        "issuetime": "2026/11/30 07:43",
-        "url": "http://www.nmc.cn/publish/alarm/15220141600000_20261130074303.html",
+        "issuetime": "2026/11/30 09:09",
+        "url": "http://www.nmc.cn/publish/alarm/15090241600000_20261130090932.html",
         "weight": 2,
         "impact": "设施受损、蒸腾加剧",
         "is_production_area": false,
