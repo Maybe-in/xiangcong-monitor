@@ -1,27 +1,229 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02 00:10（北京时间）",
+  "generated_at": "2026-12-02 00:19（北京时间）",
   "price_source": "人工录入实测观测点（110 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
-  "weather_windows": {},
-  "weather_daily": [],
+  "weather_windows": {
+    "d3": {
+      "tmax_avg": 20.0,
+      "tmin_avg": 8.4,
+      "precip_total": 0,
+      "rainy_days": 0,
+      "heavy_rain_days": 0,
+      "gale_days": 1,
+      "wind_max": 26.3,
+      "dominant": "晴"
+    },
+    "w1": {
+      "tmax_avg": 21.0,
+      "tmin_avg": 9.7,
+      "precip_total": 0,
+      "rainy_days": 0,
+      "heavy_rain_days": 0,
+      "gale_days": 5,
+      "wind_max": 31.4,
+      "dominant": "晴"
+    },
+    "h1": {
+      "tmax_avg": 20.2,
+      "tmin_avg": 9.4,
+      "precip_total": 0.3,
+      "rainy_days": 0,
+      "heavy_rain_days": 0,
+      "gale_days": 6,
+      "wind_max": 26.6,
+      "dominant": "局部多云"
+    },
+    "m1": {
+      "tmax_avg": 20.6,
+      "tmin_avg": 9.5,
+      "precip_total": 0.3,
+      "rainy_days": 0,
+      "heavy_rain_days": 0,
+      "gale_days": 11,
+      "wind_max": 31.4,
+      "dominant": "晴"
+    }
+  },
+  "weather_daily": [
+    {
+      "date": "2026-12-02",
+      "tmax": 19.0,
+      "tmin": 8.2,
+      "precip": 0,
+      "pop": 0,
+      "wind": 12.7,
+      "code": 1,
+      "weather": "晴间多云"
+    },
+    {
+      "date": "2026-12-03",
+      "tmax": 20.5,
+      "tmin": 7.8,
+      "precip": 0,
+      "pop": 0,
+      "wind": 14.4,
+      "code": 0,
+      "weather": "晴"
+    },
+    {
+      "date": "2026-12-04",
+      "tmax": 20.4,
+      "tmin": 9.2,
+      "precip": 0,
+      "pop": 0,
+      "wind": 26.3,
+      "code": 0,
+      "weather": "晴"
+    },
+    {
+      "date": "2026-12-05",
+      "tmax": 21.4,
+      "tmin": 10.4,
+      "precip": 0,
+      "pop": 0,
+      "wind": 24.1,
+      "code": 2,
+      "weather": "局部多云"
+    },
+    {
+      "date": "2026-12-06",
+      "tmax": 21.7,
+      "tmin": 10.6,
+      "precip": 0,
+      "pop": 0,
+      "wind": 31.4,
+      "code": 0,
+      "weather": "晴"
+    },
+    {
+      "date": "2026-12-07",
+      "tmax": 21.5,
+      "tmin": 10.5,
+      "precip": 0,
+      "pop": 0,
+      "wind": 26.6,
+      "code": 45,
+      "weather": "雾"
+    },
+    {
+      "date": "2026-12-08",
+      "tmax": 22.6,
+      "tmin": 11.0,
+      "precip": 0,
+      "pop": 0,
+      "wind": 20.7,
+      "code": 2,
+      "weather": "局部多云"
+    },
+    {
+      "date": "2026-12-09",
+      "tmax": 22.3,
+      "tmin": 10.7,
+      "precip": 0,
+      "pop": 0,
+      "wind": 22.2,
+      "code": 2,
+      "weather": "局部多云"
+    },
+    {
+      "date": "2026-12-10",
+      "tmax": 21.8,
+      "tmin": 9.3,
+      "precip": 0,
+      "pop": 2,
+      "wind": 22.8,
+      "code": 0,
+      "weather": "晴"
+    },
+    {
+      "date": "2026-12-11",
+      "tmax": 20.4,
+      "tmin": 9.1,
+      "precip": 0,
+      "pop": 6,
+      "wind": 19.1,
+      "code": 45,
+      "weather": "雾"
+    },
+    {
+      "date": "2026-12-12",
+      "tmax": 20.0,
+      "tmin": 10.6,
+      "precip": 0,
+      "pop": 10,
+      "wind": 26.3,
+      "code": 45,
+      "weather": "雾"
+    },
+    {
+      "date": "2026-12-13",
+      "tmax": 20.2,
+      "tmin": 10.8,
+      "precip": 0,
+      "pop": 17,
+      "wind": 25.8,
+      "code": 1,
+      "weather": "晴间多云"
+    },
+    {
+      "date": "2026-12-14",
+      "tmax": 20.5,
+      "tmin": 8.0,
+      "precip": 0,
+      "pop": 20,
+      "wind": 14.8,
+      "code": 45,
+      "weather": "雾"
+    },
+    {
+      "date": "2026-12-15",
+      "tmax": 17.0,
+      "tmin": 7.9,
+      "precip": 0,
+      "pop": 18,
+      "wind": 14.2,
+      "code": 45,
+      "weather": "雾"
+    },
+    {
+      "date": "2026-12-16",
+      "tmax": 19.2,
+      "tmin": 8.6,
+      "precip": 0.3,
+      "pop": 26,
+      "wind": 26.6,
+      "code": 51,
+      "weather": "毛毛雨"
+    },
+    {
+      "date": "2026-12-17",
+      "tmax": null,
+      "tmin": null,
+      "precip": 0,
+      "pop": 40,
+      "wind": 0,
+      "code": null,
+      "weather": "—"
+    }
+  ],
   "disaster": {
     "total": 100,
     "hazard_stats": [
       [
         "大雾",
-        69
+        70
       ],
       [
         "道路结冰",
         18
       ],
       [
-        "道路冰雪",
-        5
+        "海区大雾",
+        4
       ],
       [
-        "海区大雾",
+        "道路冰雪",
         4
       ],
       [
@@ -330,14 +532,15 @@
           "label": "未来3天",
           "days": 3,
           "target_date": "2026-12-05",
-          "low": 3.42,
-          "high": 3.82,
-          "center": 3.62,
-          "delta_pct": 2.0,
+          "low": 3.34,
+          "high": 3.73,
+          "center": 3.53,
+          "delta_pct": -0.5,
           "band_pct": 5.5,
           "confidence": "高",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大"
+            "大风(≥8级)1天",
+            "气温较常年偏高1.5℃，加速生长供给增"
           ]
         },
         {
@@ -347,12 +550,13 @@
           "target_date": "2026-12-09",
           "low": 3.41,
           "high": 3.88,
-          "center": 3.65,
-          "delta_pct": 2.7,
+          "center": 3.64,
+          "delta_pct": 2.6,
           "band_pct": 6.5,
           "confidence": "较高",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大"
+            "大风(≥8级)5天",
+            "气温较常年偏高2.5℃，加速生长供给增"
           ]
         },
         {
@@ -360,14 +564,15 @@
           "label": "未来半月",
           "days": 15,
           "target_date": "2026-12-17",
-          "low": 3.38,
-          "high": 4.0,
-          "center": 3.69,
-          "delta_pct": 4.0,
+          "low": 3.55,
+          "high": 4.21,
+          "center": 3.88,
+          "delta_pct": 9.4,
           "band_pct": 8.5,
           "confidence": "中",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大"
+            "大风(≥8级)11天",
+            "气温较常年偏高2.1℃，加速生长供给增"
           ]
         },
         {
@@ -375,14 +580,16 @@
           "label": "未来1月",
           "days": 30,
           "target_date": "2027-01-01",
-          "low": 3.44,
-          "high": 4.25,
-          "center": 3.85,
-          "delta_pct": 8.4,
+          "low": 3.61,
+          "high": 4.46,
+          "center": 4.03,
+          "delta_pct": 13.7,
           "band_pct": 10.5,
           "confidence": "中低",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大",
+            "大风(≥8级)11天",
+            "气温较常年偏高2.1℃，加速生长供给增",
+            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大",
             "元旦前 0 天，备货需求抬升"
           ]
         },
@@ -391,14 +598,16 @@
           "label": "未来2月",
           "days": 60,
           "target_date": "2027-01-31",
-          "low": 3.38,
-          "high": 4.44,
-          "center": 3.91,
-          "delta_pct": 10.1,
+          "low": 3.48,
+          "high": 4.57,
+          "center": 4.02,
+          "delta_pct": 13.3,
           "band_pct": 13.5,
           "confidence": "低",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大",
+            "大风(≥8级)11天",
+            "气温较常年偏高2.1℃，加速生长供给增",
+            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大",
             "春节（丁未羊年）前 6 天，备货需求抬升"
           ]
         },
@@ -407,14 +616,16 @@
           "label": "未来3月",
           "days": 90,
           "target_date": "2027-03-02",
-          "low": 2.79,
-          "high": 3.9,
-          "center": 3.35,
-          "delta_pct": -5.7,
+          "low": 2.88,
+          "high": 4.02,
+          "center": 3.45,
+          "delta_pct": -2.9,
           "band_pct": 16.5,
           "confidence": "低（情景推演）",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大"
+            "大风(≥8级)11天",
+            "气温较常年偏高2.1℃，加速生长供给增",
+            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大"
           ]
         }
       ]
@@ -428,14 +639,15 @@
           "label": "未来3天",
           "days": 3,
           "target_date": "2026-12-05",
-          "low": 3.21,
-          "high": 3.58,
-          "center": 3.4,
-          "delta_pct": 1.0,
+          "low": 3.13,
+          "high": 3.49,
+          "center": 3.31,
+          "delta_pct": -1.5,
           "band_pct": 5.5,
           "confidence": "高",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大"
+            "大风(≥8级)1天",
+            "气温较常年偏高1.5℃，加速生长供给增"
           ]
         },
         {
@@ -443,14 +655,15 @@
           "label": "未来1周",
           "days": 7,
           "target_date": "2026-12-09",
-          "low": 3.16,
+          "low": 3.15,
           "high": 3.59,
           "center": 3.37,
-          "delta_pct": 0.4,
+          "delta_pct": 0.3,
           "band_pct": 6.5,
           "confidence": "较高",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大"
+            "大风(≥8级)5天",
+            "气温较常年偏高2.5℃，加速生长供给增"
           ]
         },
         {
@@ -458,14 +671,15 @@
           "label": "未来半月",
           "days": 15,
           "target_date": "2026-12-17",
-          "low": 3.05,
-          "high": 3.61,
-          "center": 3.33,
-          "delta_pct": -0.9,
+          "low": 3.21,
+          "high": 3.8,
+          "center": 3.5,
+          "delta_pct": 4.3,
           "band_pct": 8.5,
           "confidence": "中",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大"
+            "大风(≥8级)11天",
+            "气温较常年偏高2.1℃，加速生长供给增"
           ]
         },
         {
@@ -473,14 +687,16 @@
           "label": "未来1月",
           "days": 30,
           "target_date": "2027-01-01",
-          "low": 3.05,
-          "high": 3.77,
-          "center": 3.41,
-          "delta_pct": 1.6,
+          "low": 3.2,
+          "high": 3.95,
+          "center": 3.58,
+          "delta_pct": 6.5,
           "band_pct": 10.5,
           "confidence": "中低",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大",
+            "大风(≥8级)11天",
+            "气温较常年偏高2.1℃，加速生长供给增",
+            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大",
             "元旦前 0 天，备货需求抬升"
           ]
         },
@@ -489,14 +705,16 @@
           "label": "未来2月",
           "days": 60,
           "target_date": "2027-01-31",
-          "low": 3.0,
-          "high": 3.94,
-          "center": 3.47,
-          "delta_pct": 3.2,
+          "low": 3.09,
+          "high": 4.05,
+          "center": 3.57,
+          "delta_pct": 6.2,
           "band_pct": 13.5,
           "confidence": "低",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大",
+            "大风(≥8级)11天",
+            "气温较常年偏高2.1℃，加速生长供给增",
+            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大",
             "春节（丁未羊年）前 6 天，备货需求抬升"
           ]
         },
@@ -505,14 +723,16 @@
           "label": "未来3月",
           "days": 90,
           "target_date": "2027-03-02",
-          "low": 2.48,
-          "high": 3.46,
-          "center": 2.97,
-          "delta_pct": -11.7,
+          "low": 2.55,
+          "high": 3.56,
+          "center": 3.06,
+          "delta_pct": -9.0,
           "band_pct": 16.5,
           "confidence": "低（情景推演）",
           "reasons": [
-            "超出 0 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大"
+            "大风(≥8级)11天",
+            "气温较常年偏高2.1℃，加速生长供给增",
+            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下冬季西南降水偏多、气温冷暖起伏大"
           ]
         }
       ]
@@ -229683,6 +229903,6 @@
     "task_count": 5,
     "window_days": 3,
     "files_scanned": 187,
-    "dir": "C:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
+    "dir": "/home/runner/work/xiangcong-monitor/xiangcong-monitor/data/sources"
   }
 }
