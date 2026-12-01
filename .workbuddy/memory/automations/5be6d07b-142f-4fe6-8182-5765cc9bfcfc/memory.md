@@ -241,3 +241,10 @@
 - 全量校验（commit 前与 merge 后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/tasks/` 六页合计 16804 `<tr>` = 16758 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=16758` 对齐。
 - 提交日报 `91710a9`；远端 CI 已推进至 `9502eb0`（chore: 香葱预测 2026-11-30），`git pull --no-rebase -X ours origin main` ort 自动合并 14 个 outputs/data 文件无冲突，合并提交 `a6910ac`，`git push origin main` 首次即成功（9502eb0..a6910ac），推送后 HEAD=origin/main=a6910ac；工作区残留 price_history.json 修改与 xiangcong_2026-11-30.json（其余定时任务流水线后落盘），属正常。
 - 经验：13:34 触发时新发地接口已含 11-30 当日数据；11-30 源文件尚未落盘（最新为 11-29 五任务），沿用惯例不二次等待重跑。
+
+## 2026-12-01 20:40（北京时间）执行
+- 流水线后台 1m23s 成功，生成 `outputs/香葱行情日报_2026-12-01.html`（109700 bytes）；天气接口 1 次读超时后降级恢复 16 天/15 观测点、灾害预警 100 条、新发地接口 41 条（最新 12-01 当日，「接口全部明细」42 个 `<tr>` 不截断）。
+- 红香葱六档中枢 3.55 → 3.56/3.68/3.89/4.03/4.03/3.44；data/sources 5 任务/17135 报价/36 预测（扫描 179 文件）。
+- 说明：20:38 触发时 12-01 源文件尚未落盘（最新为 11-30 五任务），沿用惯例不二次等待重跑，汇总采用窗口内各任务最新快照；data/sources 非空、接口未全部失败。
+- 全量校验（commit 前与 merge 后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/tasks/` 五页合计 18181 `<tr>` = 17135 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=17135` 对齐；`outputs/sources.html` 含五个任务且标注全量展示不截断（措辞为「全量展示、不截断」/「全量展示不截断」，非「全量不截断」）。
+- 提交日报 `353ded5`；`git pull -X ours` 因分叉需显式 reconcile → `git pull --no-rebase -X ours origin main`，远端 CI 已推进至 `323ef8f`，ort 自动合并 15 个 outputs/data 文件无冲突，合并提交 `fd3ee2c`，`git push origin main` 首次即成功（323ef8f..fd3ee2c），推送后 HEAD=origin/main=fd3ee2c；工作区残留 patch_1201_main.py 未跟踪文件（其余定时任务落盘），属正常。
