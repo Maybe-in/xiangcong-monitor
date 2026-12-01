@@ -1,28 +1,28 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01 20:39（北京时间）",
+  "generated_at": "2026-12-01 20:41（北京时间）",
   "price_source": "人工录入实测观测点（107 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
     "d3": {
-      "tmax_avg": 19.5,
-      "tmin_avg": 8.0,
+      "tmax_avg": 19.4,
+      "tmin_avg": 7.8,
       "precip_total": 0,
       "rainy_days": 0,
       "heavy_rain_days": 0,
       "gale_days": 1,
-      "wind_max": 26.4,
+      "wind_max": 26.1,
       "dominant": "阴"
     },
     "w1": {
       "tmax_avg": 20.5,
-      "tmin_avg": 9.3,
+      "tmin_avg": 9.2,
       "precip_total": 0,
       "rainy_days": 0,
       "heavy_rain_days": 0,
       "gale_days": 5,
       "wind_max": 30.7,
-      "dominant": "晴间多云"
+      "dominant": "晴"
     },
     "h1": {
       "tmax_avg": 20.6,
@@ -42,7 +42,7 @@
       "heavy_rain_days": 0,
       "gale_days": 12,
       "wind_max": 30.7,
-      "dominant": "晴间多云"
+      "dominant": "晴"
     }
   },
   "weather_daily": [
@@ -52,24 +52,24 @@
       "tmin": 7.4,
       "precip": 0,
       "pop": 0,
-      "wind": 26.4,
+      "wind": 26.1,
       "code": 3,
       "weather": "阴"
     },
     {
       "date": "2026-12-02",
       "tmax": 19.2,
-      "tmin": 8.3,
+      "tmin": 8.2,
       "precip": 0,
       "pop": 0,
-      "wind": 12.7,
+      "wind": 13.0,
       "code": 1,
       "weather": "晴间多云"
     },
     {
       "date": "2026-12-03",
-      "tmax": 20.7,
-      "tmin": 8.2,
+      "tmax": 20.5,
+      "tmin": 7.8,
       "precip": 0,
       "pop": 0,
       "wind": 14.7,
@@ -78,8 +78,8 @@
     },
     {
       "date": "2026-12-04",
-      "tmax": 20.6,
-      "tmin": 9.4,
+      "tmax": 20.4,
+      "tmin": 9.2,
       "precip": 0,
       "pop": 0,
       "wind": 27.1,
@@ -88,28 +88,28 @@
     },
     {
       "date": "2026-12-05",
-      "tmax": 21.3,
-      "tmin": 10.6,
+      "tmax": 21.4,
+      "tmin": 10.4,
       "precip": 0,
       "pop": 0,
       "wind": 24.2,
-      "code": 1,
-      "weather": "晴间多云"
+      "code": 2,
+      "weather": "局部多云"
     },
     {
       "date": "2026-12-06",
       "tmax": 21.7,
-      "tmin": 10.9,
+      "tmin": 10.6,
       "precip": 0,
       "pop": 0,
       "wind": 30.7,
-      "code": 45,
-      "weather": "雾"
+      "code": 0,
+      "weather": "晴"
     },
     {
       "date": "2026-12-07",
       "tmax": 21.5,
-      "tmin": 10.1,
+      "tmin": 10.5,
       "precip": 0,
       "pop": 0,
       "wind": 25.6,
@@ -534,7 +534,7 @@
           "target_date": "2026-12-04",
           "low": 3.37,
           "high": 3.76,
-          "center": 3.56,
+          "center": 3.57,
           "delta_pct": 0.4,
           "band_pct": 5.5,
           "confidence": "高",
@@ -548,14 +548,14 @@
           "days": 7,
           "target_date": "2026-12-08",
           "low": 3.44,
-          "high": 3.91,
+          "high": 3.92,
           "center": 3.68,
-          "delta_pct": 3.5,
+          "delta_pct": 3.6,
           "band_pct": 6.5,
           "confidence": "较高",
           "reasons": [
             "大风(≥8级)5天",
-            "气温较常年偏高1.8℃，加速生长供给增"
+            "气温较常年偏高1.7℃，加速生长供给增"
           ]
         },
         {
@@ -639,7 +639,7 @@
           "days": 3,
           "target_date": "2026-12-04",
           "low": 3.16,
-          "high": 3.52,
+          "high": 3.53,
           "center": 3.34,
           "delta_pct": -0.6,
           "band_pct": 5.5,
@@ -656,12 +656,12 @@
           "low": 3.18,
           "high": 3.62,
           "center": 3.4,
-          "delta_pct": 1.1,
+          "delta_pct": 1.2,
           "band_pct": 6.5,
           "confidence": "较高",
           "reasons": [
             "大风(≥8级)5天",
-            "气温较常年偏高1.8℃，加速生长供给增"
+            "气温较常年偏高1.7℃，加速生长供给增"
           ]
         },
         {
@@ -224337,6 +224337,6 @@
     "task_count": 5,
     "window_days": 3,
     "files_scanned": 179,
-    "dir": "C:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
+    "dir": "/home/runner/work/xiangcong-monitor/xiangcong-monitor/data/sources"
   }
 }
