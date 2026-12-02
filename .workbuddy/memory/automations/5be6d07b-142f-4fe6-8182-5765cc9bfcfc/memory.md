@@ -248,3 +248,11 @@
 - 说明：20:38 触发时 12-01 源文件尚未落盘（最新为 11-30 五任务），沿用惯例不二次等待重跑，汇总采用窗口内各任务最新快照；data/sources 非空、接口未全部失败。
 - 全量校验（commit 前与 merge 后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/tasks/` 五页合计 18181 `<tr>` = 17135 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=17135` 对齐；`outputs/sources.html` 含五个任务且标注全量展示不截断（措辞为「全量展示、不截断」/「全量展示不截断」，非「全量不截断」）。
 - 提交日报 `353ded5`；`git pull -X ours` 因分叉需显式 reconcile → `git pull --no-rebase -X ours origin main`，远端 CI 已推进至 `323ef8f`，ort 自动合并 15 个 outputs/data 文件无冲突，合并提交 `fd3ee2c`，`git push origin main` 首次即成功（323ef8f..fd3ee2c），推送后 HEAD=origin/main=fd3ee2c；工作区残留 patch_1201_main.py 未跟踪文件（其余定时任务落盘），属正常。
+
+## 2026-12-02 00:10（北京时间）执行
+- 流水线后台 4m9s 成功，生成 `outputs/香葱行情日报_2026-12-02.html`（107462 bytes）；天气接口 SSL 握手超时 / 502 / 读超时全部失败 → 0 天预报/15 观测点（已降级）、灾害预警 100 条、新发地接口 41 条（最新 2026-12-01，「接口全部明细」42 个 `<tr>` 不截断）。
+- 红香葱六档中枢 3.55 → 3.62/3.65/3.69/3.85/3.91/3.35；data/sources 5 任务/17563 报价/36 预测（扫描 187 文件，window_days=3）。
+- 说明：00:10 触发时 12-02 已有部分源落盘（gemini/grok/national 12-02），汇总沿用窗口内各任务最新快照；data/sources 非空、接口未全部失败（新发地正常）。天气接口全失败属可容忍降级，已在汇报说明。
+- 全量校验（commit 前与 merge 后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/sources.html` 五任务齐全且标注全量展示不截断；`outputs/tasks/` 5 个有效页合计 17609 `<tr>` = 17563 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=17563` 对齐（index.html 无表头，勿按 6 页算 12 表头）。
+- 提交日报 `e04dd96`；`git pull -X ours` 与 `--no-rebase -X ours` 首试均因 SSH 443 连接重置失败，有限重试第 2 次 pull 成功：远端 CI 已推进至 `0566e37`（chore: 香葱预测 2026-12-01），ort 自动合并无冲突（仅 12-01 报告 HTML 有远端变更），合并提交 `ce40cbd`；`git push origin main` 前 5 次连接重置，第 6 次成功（0566e37..ce40cbd），推送后 HEAD=origin/main=ce40cbd、工作区干净。
+- 经验：本次 SSH 443 瞬断较频繁（pull 重试 2 次、push 重试 6 次才通），有限重试（≤6 次、不 sleep）有效，无需改 host 或走 rebase；天气接口全失败时 run.py 仍正常出稿。
