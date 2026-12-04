@@ -1117,6 +1117,20 @@ def render_report(ctx: dict) -> str:
         days_to_cny = (date(2027, 2, 6) - date.fromisoformat(tgt90)).days
     except (TypeError, ValueError):
         days_to_cny = "—"
+    if isinstance(days_to_cny, int) and days_to_cny < 0:
+        cny_phase = ('距 {0}（{1}，除夕 {2}）已过 {3} 天，处于节后需求回落窗口。'
+                     .format(cny_label, cny_date, cny_eve, -days_to_cny))
+    else:
+        cny_phase = ('距 {0}（{1}，除夕 {2}）仅 {3} 天，处于全年最强的节前备货窗口。'
+                     .format(cny_label, cny_date, cny_eve, days_to_cny))
+    try:
+        tgt60_window = ('冬至与元旦备货窗口'
+                        if date.fromisoformat(tgt60).month in (12, 1)
+                        else '春节前集中备货窗口')
+    except (TypeError, ValueError):
+        tgt60_window = '节前备货窗口'
+    climate_note = (ctx.get('climate') or {}).get('note', '远端档位需以最新气候展望滚动修正。')
+    climate_headline = (ctx.get('climate') or {}).get('headline', '')
 
     # ---- 预测总表
     # 表头 10 列：周期 | 目标日 | 红香葱区间 | 红香葱中枢 | 黑葱区间 | 黑葱中枢 |
@@ -1265,6 +1279,7 @@ def render_report(ctx: dict) -> str:
   <p>{esc(ctx['summary'])}</p>
   <div class="grid">{kpi}</div>
   {forecast_table}
+  <div class="note"><strong>气候背景：</strong>{esc(climate_headline)}</div>
   <div class="note"><strong>关键变量：</strong>{esc(ctx['key_variable'])}</div>
 </div>
 
@@ -1343,10 +1358,10 @@ def render_report(ctx: dict) -> str:
     天气冲击按 1/(1+超出天数/45) 衰减，即近端降雨不会线性传导到远端；
     节日脉冲刻画月内临近节日的额外拉升，与月尺度季节性不重复计数。</p>
   <div class="note"><strong>长周期（2-3个月）特别说明：</strong>
-    未来 2 月目标日 {tgt60} 落在冬至与元旦备货窗口；未来 3 月目标日 {tgt90}
-    距 {cny_label}（{cny_date}，除夕 {cny_eve}）仅 {days_to_cny} 天，处于全年最强的节前备货窗口。
+    未来 2 月目标日 {tgt60} 落在{tgt60_window}；未来 3 月目标日 {tgt90}
+    {cny_phase}
     该档位属<strong>情景推演</strong>而非精确预测，实盘需以临近的一个月档滚动修正为准，
-    并重点跟踪厄尔尼诺峰值（预计 11 月前后）后冬季西南降水的实际兑现程度。</div>
+    {esc(climate_note)}。</div>
 </div>
 
 <div class="card">

@@ -23,14 +23,10 @@ def bjnow():
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from src import disaster, longterm, market, price, report, sources, weather  # noqa: E402
+from src import climate, disaster, longterm, market, price, report, sources, weather  # noqa: E402
 from src.config import CORE_REGION, MODEL  # noqa: E402
 
 WEEKDAY_CN = ['一', '二', '三', '四', '五', '六', '日']
-
-# 11 月降水假设（依据国家气候中心超强厄尔尼诺展望）：江南、西南降水偏多 5-8 成。
-# 全文统一引用此常量，避免同一天气假设在不同段落给出互相矛盾的幅度。
-RAIN_ASSUMPTION = '5-8 成'
 
 
 def _safe(d: dict, key: str, default='—'):
@@ -46,6 +42,8 @@ def blk_current(fc: dict) -> str:
 def build_context() -> dict:
     today = bjnow().date().isoformat()
     generated_at = bjnow().strftime('%Y-%m-%d %H:%M') + '（北京时间）'
+    # 气候背景统一从 src/climate.py 读取：过期自动降级，避免沿用旧月份展望
+    CL = climate.outlook(bjnow().date())
 
     print('[1/5] 抓取天气数据 ...')
     wx = weather.build_weather_snapshot()
@@ -164,33 +162,55 @@ def build_context() -> dict:
     def pct(r):
         return '{0:+.1f}%'.format(r['delta_pct'])
 
+    if core_daily:
+        near_txt = (
+            '分周期看：未来 3 天产区以' + str(_safe(w3, 'dominant')) + '为主、累计降水 ' +
+            str(_safe(w3, 'precip_total')) + ' mm，采收顺畅、出货集中，价格' + d3txt +
+            '（中枢 ' + str(r3['center']) + '，' + pct(r3) + '）；'
+            '未来一周累计降水 ' + str(_safe(w1, 'precip_total')) + ' mm、雨日 ' +
+            str(_safe(w1, 'rainy_days')) + ' 天、大风 ' + str(_safe(w1, 'gale_days')) +
+            ' 天，采收与运输存在扰动，跌势有望止住并转为回升'
+            '（' + str(r7['center']) + '，' + pct(r7) + '）；'
+        )
+        h1_txt = ('半月窗口（第 8-15 天）累计降水 ' + str(_safe(h1, 'precip_total')) + ' mm，')
+    else:
+        near_txt = (
+            '分周期看：天气接口本次未返回产区逐日预报，近端档位以气候态推演为主，'
+            '请结合临近预报滚动修正；'
+        )
+        h1_txt = '半月窗口（第 8-15 天）按气候态推演，'
+
+    # 目标日可能落在春节之后（例如 3 月档），文字必须跟随实际天数而不是写死「节前」
+    r60_window = ('进入冬至—元旦备货窗口' if r60['target_date'][5:7] in ('12', '01')
+                  else '进入春节前集中备货窗口')
+    if cny_days >= 0:
+        cny_txt = ('距 2027 年春节（2 月 6 日）仅 ' + str(cny_days) +
+                   ' 天，落入全年最强的节前集中备货窗口，')
+        shape_txt = '整体呈「近端磨底、中段修复、远端节日支撑」的震荡上行形态，'
+    else:
+        cny_txt = ('已过 2027 年春节（2 月 6 日）' + str(-cny_days) +
+                   ' 天，处于节后需求回落窗口，')
+        shape_txt = '整体呈「近端磨底、中段修复、远端节后回落」的先扬后抑形态，'
+
     summary = (
         '当前全国香葱处于季节性供给高峰下的低位承压期。' + CORE_REGION['name'] +
         '产区红香葱产地中枢报 ' + str(red['current']) + ' 元/公斤，黑葱报 ' +
         blk_current(fc) + ' 元/公斤（{0} 实测）；'.format(obs_date) + dod_txt +
         drop_txt +
         '主导逻辑是「天气利好→丰产不丰收」的反向传导：主产区温光适宜、茬口衔接顺畅，'
-        '供给持续扩容，而终端仅有刚性需求，渠道按需补库、低库存周转，缺乏集中备货拉涨动力。'
-        '分周期看：未来 3 天产区以' + str(_safe(w3, 'dominant')) + '为主、累计降水 ' +
-        str(_safe(w3, 'precip_total')) + ' mm，采收顺畅、出货集中，价格' + d3txt +
-        '（中枢 ' + str(r3['center']) + '，' + pct(r3) + '）；'
-        '未来一周累计降水 ' + str(_safe(w1, 'precip_total')) + ' mm、雨日 ' +
-        str(_safe(w1, 'rainy_days')) + ' 天、大风 ' + str(_safe(w1, 'gale_days')) +
-        ' 天，采收与运输存在扰动，跌势有望止住并转为回升'
-        '（' + str(r7['center']) + '，' + pct(r7) + '）；'
-        '半月窗口（第 8-15 天）累计降水 ' + str(_safe(h1, 'precip_total')) +
-        ' mm，叠加北方秋菜退市、供给切换为「南菜北运」，中枢回升至 ' +
+        '供给持续扩容，而终端仅有刚性需求，渠道按需补库、低库存周转，缺乏集中备货拉涨动力。' +
+        near_txt + h1_txt +
+        '叠加北方秋菜退市、供给切换为「南菜北运」，中枢回升至 ' +
         str(r15['center']) + '（' + pct(r15) + '）；'
         '一个月后随冬季餐饮消费启动，中枢上看 ' + str(r30['center']) +
         '（' + pct(r30) + '），' + d30txt + '；'
-        '两个月（目标日 ' + r60['target_date'] + '）进入冬至—元旦备货窗口，'
+        '两个月（目标日 ' + r60['target_date'] + '）' + r60_window + '，'
         '且北方产区基本退市、全国供给转向云南单极，中枢进一步抬升至 ' +
         str(r60['center']) + '（' + pct(r60) + '）；'
-        '三个月（目标日 ' + r90['target_date'] + '）距 2027 年春节（2 月 6 日）仅 ' +
-        str(cny_days) + ' 天，'
-        '落入全年最强的节前集中备货窗口，中枢情景值 ' + str(r90['center']) +
-        '（' + pct(r90) + '），' + d90txt + '。'
-        '整体呈「近端磨底、中段修复、远端节日支撑」的震荡上行形态，'
+        '三个月（目标日 ' + r90['target_date'] + '）' + cny_txt +
+        '中枢情景值 ' + str(r90['center']) +
+        '（' + pct(r90) + '），' + d90txt + '。' +
+        shape_txt +
         '但 2-3 月档位属情景推演，置信度低于近端档位，需按月滚动修正。'
         '口径提示：本报告预测与「当前中枢」采用精品净葱/产地集散价口径，'
         '与第二章长周期主序列的通货毛葱口径相差约 ' +
@@ -198,13 +218,7 @@ def build_context() -> dict:
         '（通货 2.62 vs 净葱 4.35），两者不可直接横比。'
     )
 
-    key_variable = (
-        '超强厄尔尼诺（有监测记录以来最强，海温指数峰值预计 11 月前后达 3.2-3.5℃）背景下，'
-        '11 月江南、西南降水偏多 ' + RAIN_ASSUMPTION + '，是打破供大于求格局、触发行情反转的最主要潜在推手。'
-        '若降雨不及预期、产区持续晴好，半月与一月预测需下修 3-8 个百分点；'
-        '对 2-3 月档位而言，更关键的是冬季冷空气与雨雪冰冻的实际强度——'
-        '它既决定云南外调菜的供给弹性，也决定节前备货行情的兑现幅度。'
-    )
+    key_variable = CL['key_variable']
 
     supply_press = [
         '北方露地秋菜处于产量爬坡期，北菜南运规模维持高位',
@@ -212,9 +226,7 @@ def build_context() -> dict:
         '云南产区茬口衔接顺畅，气候适宜、病害少、商品率高',
         '全国蔬菜在田面积同比增加约 100 多万亩',
     ]
-    demand_trigger = [
-        '超强厄尔尼诺下 11 月江南、西南降水偏多 ' + RAIN_ASSUMPTION,
-        '11 月上中旬云南两次明显降雨过程，采收与运输受扰',
+    demand_trigger = CL['triggers'] + [
         '北方秋菜退市，供给由「北菜南运」切换为「南菜北运」，云南单极供给格局形成',
         '冬季餐饮（火锅/面食）消费季节性回升',
         '12 月冬至—元旦、1 月春节前两轮集中备货（2027 年春节 2 月 6 日）',
@@ -235,28 +247,17 @@ def build_context() -> dict:
         '种植端：提前清沟防渍涝，预防霜霉病、灰霉病；合理安排茬口、错峰上市，'
         '避免在低位集中踩踏出货',
         '流通/收购端：坚持按需采购、快进快出，控制库存水平，规避下行风险',
-        '流通端：当前价位已近成本线、下行空间有限，可在本周低价区间适度建立 '
-        '11 月中旬前的原料库存',
-        '加工端：11 月上中旬为全年较优原料锁价窗口，建议提前锁定冻干/脱水/香葱酱产线原料',
-        '关注节点：11 月初与 11 月中旬两次降雨过程的实际强度，'
-        '是回升幅度能否兑现的核心观察点',
-        '中长期（2-3月档位）：当前价位处于年内低位区间，'
-        '元旦与春节前备货是确定性较高的季节性利多，'
-        '建议流通端在 11 月低位分批建立节前头寸、加工端提前锁价，'
-        '但需为厄尔尼诺下天气不兑现预留 15%-20% 的下修空间',
-        '中长期跟踪：厄尔尼诺峰值（11 月前后）之后的冬季冷空气与雨雪冰冻强度，'
-        '是 12 月—次年 1 月行情能否超预期的决定性变量',
-    ]
+    ] + CL['advice']
 
     risks = [
         ('极端天气缺位（最大下行风险）', 't-down', '利空',
-         '11 月江南、西南降水偏多 ' + RAIN_ASSUMPTION + '未兑现，产区持续晴好',
+         CL['risk_dry'],
          '下修半月/一月预测 3-8 个百分点，低位周期延长'),
         ('强降雨/渍涝超预期', 't-up', '利多',
-         '厄尔尼诺峰值叠加，江南、西南降水偏多 ' + RAIN_ASSUMPTION,
+         CL['risk_wet'],
          '上调涨幅，同时关注采收与运输中断风险'),
         ('新增台风', 't-flat', '中性偏空',
-         '西北太平洋预计再生成 1 个台风，影响华南/华东沿海',
+         CL['risk_typhoon'],
          '销区物流受阻、短期需求受抑，随后补库反弹'),
         ('销区本地菜持续替代', 't-down', '利空',
          '中东部及南方城市本地秋菜上市规模扩大',
@@ -359,6 +360,7 @@ def build_context() -> dict:
     return {
         'today': today,
         'generated_at': generated_at,
+        'climate': CL,
         'weather': wx,
         'disaster': dz,
         'forecast': fc,

@@ -24,6 +24,7 @@ BJ_TZ = timezone(timedelta(hours=8))
 def bjnow():
     return datetime.now(BJ_TZ)
 
+from . import climate
 from .config import FESTIVALS, FORECAST_HORIZONS, MODEL
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
@@ -263,9 +264,11 @@ def build_forecast(history: dict, daily: Sequence[dict], horizons=None,
             if extra > 0:
                 mult = min(MODEL["beyond_forecast_cap"], 1.0 + extra / 20.0)
                 beyond = MODEL["beyond_forecast_adj"] * mult
+                span_txt = ("逐日预报数据缺失" if n_forecast == 0
+                            else "超出 {0} 天逐日预报范围".format(n_forecast))
                 reasons = reasons + [
-                    "超出 {0} 天逐日预报范围，改用气候态推演：超强厄尔尼诺背景下"
-                    "冬季西南降水偏多、气温冷暖起伏大".format(n_forecast)]
+                    "{0}，改用气候态推演：{1}".format(
+                        span_txt, climate.outlook(today)["beyond_reason"])]
 
             fest, fest_label = festival_factor(target)
             if fest:

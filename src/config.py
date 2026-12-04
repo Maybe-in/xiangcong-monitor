@@ -113,7 +113,7 @@ MODEL = {
     "temp_anomaly_impact": -0.012,  # 气温每偏高1℃ → -1.2%（加速生长，供给增）
     "impact_floor": -0.05,       # 天气冲击下限
     "impact_cap": 0.08,          # 天气冲击上限
-    # 超出逐日预报期（>16天）部分的气候态修正：厄尔尼诺背景下冬季西南降水偏多
+    # 超出逐日预报期（>16天）部分的气候态修正：冬季降水偏多、冷暖起伏大（按月度展望更新）
     # 按超出天数递增，上限 4 倍（见 price.build_forecast）
     "beyond_forecast_adj": 0.015,
     "beyond_forecast_cap": 4.0,
