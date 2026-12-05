@@ -270,3 +270,15 @@
 - 说明：00:00 触发时 12-04 源文件尚未落盘（最新为 12-03 五任务，流水线前已全部落盘），沿用惯例不二次等待重跑；data/sources 非空、接口未全部失败。
 - 全量校验（commit 前与 merge 后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/sources.html` 五任务齐全且标注全量展示；`outputs/tasks/` 五页合计 18634 `<tr>` = 18588 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=18588` 对齐。
 - 提交日报 `c167b0a`；`git pull -X ours origin main` 按惯例因分叉需显式 reconcile → `git pull --no-rebase -X ours origin main`，远端 CI 已推进至 `c3de748`，ort 自动合并（仅 12-03 报告 HTML 有远端变更，无冲突），合并提交 `ab29ca8`；`git push origin main` 首次即成功（c3de748..ab29ca8），推送后 HEAD=origin/main=ab29ca8、工作区干净。
+
+## 2026-12-05 00:04（北京时间）执行
+- 流水线后台 2m37s 成功，生成 `outputs/香葱行情日报_2026-12-05.html`（108108 bytes）；天气接口 3 次读超时全部失败 → 0 天预报/15 观测点（已降级）、灾害预警 100 条、新发地接口 41 条（最新 2026-12-04，「接口全部明细」42 个 `<tr>` 不截断）。
+- 红香葱六档中枢 3.55 → 3.62/3.65/3.70/3.79/3.89/3.36；data/sources 5 任务/18764 报价/36 预测（扫描 199 文件，window_days=3，五个任务均为 12-04 快照）。
+- 说明：00:01 触发时 12-05 源文件尚未落盘（最新为 12-04 五任务），沿用惯例不二次等待重跑；data/sources 非空、接口未全部失败（新发地正常），天气全失败属可容忍降级。
+- 全量校验（commit 前与 merge 后各一次，均 PASS）：主报告接口明细表 42 `<tr>`；`outputs/sources.html` 标注全量展示；`outputs/tasks/` 五页合计 18810 `<tr>` = 18764 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=18764` 对齐。
+- 提交日报 `f6d15b6`（23 文件）；`git pull --no-rebase -X ours origin main`，远端 CI 已推进至 `8f6121a`（chore: 香葱预测 2026-12-04），ort 自动合并 12 个 outputs/data 文件无冲突，合并提交 `9fe3ba6`；`git push origin main` 首次即成功（8f6121a..9fe3ba6），推送后 HEAD=origin/main=9fe3ba6；工作区残留 patch_1205_main.py（其余定时任务落盘），属正常。
+
+## 2026-12-05 00:47（北京时间）用户反馈后追加修复
+- 用户指出报告仍大量沿用 11 月厄尔尼诺叙述。已将气候文案收敛到新增的 `src/climate.py`（依据 12-03 发布会，VALID_THROUGH=2026-12-31，过期自动降级），run.py/price.py/report.py 全部改读该模块；同时修复春节后目标日显示「距春节 -27 天」和「超出 0 天逐日预报范围」等错误。
+- 重跑流水线后报告：新发地 41 条、红香葱中枢 3.55 → 3.54/3.69/3.89/3.97/4.0/3.46、data/sources 5 任务 19437 报价（12-05 五任务已落盘）；全量校验通过（接口明细 42 行、多源 19483 行）。
+- 提交 `7b13240`；pull 合并 CI `88b26c7`（data/market_quotes.json 自动合并）得 `add5ae7`，推送成功（88b26c7..add5ae7）。后续每日任务会继续使用 climate 模块，注意 12-31 前需更新快照或确认降级文案。
