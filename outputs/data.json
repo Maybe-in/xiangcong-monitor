@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 08:53（北京时间）",
+  "generated_at": "2026-12-06 09:07（北京时间）",
   "price_source": "人工录入实测观测点（122 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -193,8 +193,8 @@
       "precip": 0,
       "pop": 23,
       "wind": 25.1,
-      "code": 45,
-      "weather": "雾"
+      "code": 0,
+      "weather": "晴"
     },
     {
       "date": "2026-12-21",
@@ -212,46 +212,42 @@
     "hazard_stats": [
       [
         "大风",
+        27
+      ],
+      [
+        "寒潮",
         23
       ],
       [
         "大雾",
-        22
-      ],
-      [
-        "寒潮",
-        20
+        15
       ],
       [
         "道路结冰",
-        13
-      ],
-      [
-        "其他",
-        9
+        14
       ],
       [
         "暴雪",
-        3
+        8
+      ],
+      [
+        "其他",
+        4
       ],
       [
         "强对流",
         3
       ],
       [
-        "海上大风",
-        2
-      ],
-      [
         "海区大风",
         2
       ],
       [
-        "暴雨",
-        1
+        "雷暴大风",
+        2
       ],
       [
-        "雷暴大风",
+        "暴雨",
         1
       ],
       [
@@ -275,28 +271,56 @@
         "risk_score": 8
       },
       {
-        "region": "内蒙古自治区呼和浩特市托克托县",
-        "province": "内蒙古",
-        "city": "自治",
+        "region": "山西省忻州市",
+        "province": "山西",
+        "city": "省忻州",
         "hazard": "暴雪",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/06 07:57",
-        "url": "http://www.nmc.cn/publish/alarm/15012241600000_20261206075707.html",
+        "issuetime": "2026/12/06 08:53",
+        "url": "http://www.nmc.cn/publish/alarm/14090041600000_20261206085300.html",
         "weight": 3,
         "impact": "运输中断、设施受压",
         "is_production_area": false,
         "risk_score": 6
       },
       {
-        "region": "内蒙古自治区呼和浩特市清水河",
-        "province": "内蒙古",
-        "city": "自治",
+        "region": "山西省忻州市五寨县",
+        "province": "山西",
+        "city": "省忻州",
         "hazard": "暴雪",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/06 08:01",
-        "url": "http://www.nmc.cn/publish/alarm/15012441600000_20261206080138.html",
+        "issuetime": "2026/12/06 08:57",
+        "url": "http://www.nmc.cn/publish/alarm/14092841600000_20261206085700.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "山西省忻州市代县",
+        "province": "山西",
+        "city": "省忻州",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/06 08:57",
+        "url": "http://www.nmc.cn/publish/alarm/14092341600000_20261206085700.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "山西省忻州市繁峙县",
+        "province": "山西",
+        "city": "省忻州",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/06 08:59",
+        "url": "http://www.nmc.cn/publish/alarm/14092441600000_20261206085900.html",
         "weight": 3,
         "impact": "运输中断、设施受压",
         "is_production_area": false,
@@ -317,32 +341,46 @@
         "risk_score": 6
       },
       {
-        "region": "内蒙古自治区呼和浩特市托克托县",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
+        "region": "山西省朔州市山阴县",
+        "province": "山西",
+        "city": "省朔州",
+        "hazard": "暴雪",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/06 07:58",
-        "url": "http://www.nmc.cn/publish/alarm/15012241600000_20261206075830.html",
-        "weight": 2,
-        "impact": "运输受阻",
+        "issuetime": "2026/12/06 09:00",
+        "url": "http://www.nmc.cn/publish/alarm/14062141600000_20261206090000.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
         "is_production_area": false,
-        "risk_score": 4
+        "risk_score": 6
       },
       {
-        "region": "内蒙古自治区呼和浩特市清水河",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
+        "region": "山西省朔州市应县",
+        "province": "山西",
+        "city": "省朔州",
+        "hazard": "暴雪",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/06 08:04",
-        "url": "http://www.nmc.cn/publish/alarm/15012441600000_20261206080415.html",
-        "weight": 2,
-        "impact": "运输受阻",
+        "issuetime": "2026/12/06 08:53",
+        "url": "http://www.nmc.cn/publish/alarm/14062241600000_20261206085300.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
         "is_production_area": false,
-        "risk_score": 4
+        "risk_score": 6
+      },
+      {
+        "region": "山西省朔州市怀仁市",
+        "province": "山西",
+        "city": "省朔州",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/06 08:52",
+        "url": "http://www.nmc.cn/publish/alarm/14068141600000_20261206085200.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
       },
       {
         "region": "内蒙古自治区锡林郭勒盟东乌珠穆沁旗",
@@ -401,6 +439,20 @@
         "risk_score": 4
       },
       {
+        "region": "内蒙古自治区锡林郭勒盟正镶白旗",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/06 08:49",
+        "url": "http://www.nmc.cn/publish/alarm/15252941600000_20261206084933.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
         "region": "内蒙古自治区锡林郭勒盟苏尼特右旗",
         "province": "内蒙古",
         "city": "自治",
@@ -429,20 +481,6 @@
         "risk_score": 4
       },
       {
-        "region": "内蒙古自治区锡林郭勒盟西乌珠穆沁旗",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/06 07:58",
-        "url": "http://www.nmc.cn/publish/alarm/15252641600000_20261206075854.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
         "region": "内蒙古自治区锡林郭勒盟镶黄旗",
         "province": "内蒙古",
         "city": "自治",
@@ -451,6 +489,20 @@
         "rank": 2,
         "issuetime": "2026/12/06 08:20",
         "url": "http://www.nmc.cn/publish/alarm/15252841600000_20261206082005.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "内蒙古自治区锡林郭勒盟阿巴嘎旗",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/06 08:49",
+        "url": "http://www.nmc.cn/publish/alarm/15252241600000_20261206084903.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
@@ -471,74 +523,18 @@
         "risk_score": 4
       },
       {
-        "region": "贵州省贵阳市开阳县",
-        "province": "贵州",
-        "city": "省贵阳",
+        "region": "河北省沧州市",
+        "province": "河北",
+        "city": "省沧州",
         "hazard": "大风",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/06 08:10",
-        "url": "http://www.nmc.cn/publish/alarm/52012141600000_20261206081033.html",
+        "issuetime": "2026/12/06 09:00",
+        "url": "http://www.nmc.cn/publish/alarm/13090041600000_20261206090009.html",
         "weight": 2,
         "impact": "设施受损、蒸腾加剧",
         "is_production_area": false,
         "risk_score": 4
-      },
-      {
-        "region": "辽宁省辽阳市灯塔市",
-        "province": "辽宁",
-        "city": "省辽阳",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/06 08:17",
-        "url": "http://www.nmc.cn/publish/alarm/21108141600000_20261206081300.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "辽宁省辽阳市辽阳县",
-        "province": "辽宁",
-        "city": "省辽阳",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/06 07:58",
-        "url": "http://www.nmc.cn/publish/alarm/21102141600000_20261206075700.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "辽宁省鞍山市台安县",
-        "province": "辽宁",
-        "city": "省鞍山",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/06 08:42",
-        "url": "http://www.nmc.cn/publish/alarm/21032141600000_20261206084000.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "内蒙古自治区呼和浩特市",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "寒潮",
-        "level": "蓝色",
-        "rank": 1,
-        "issuetime": "2026/12/06 08:34",
-        "url": "http://www.nmc.cn/publish/alarm/15010041600000_20261206083407.html",
-        "weight": 3,
-        "impact": "生长停滞，但常推高菜价（双刃剑）",
-        "is_production_area": false,
-        "risk_score": 3
       }
     ]
   },
