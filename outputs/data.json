@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07 09:07（北京时间）",
+  "generated_at": "2026-12-07 09:25（北京时间）",
   "price_source": "人工录入实测观测点（122 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -211,32 +211,32 @@
     "total": 100,
     "hazard_stats": [
       [
-        "道路结冰",
-        34
+        "大风",
+        30
       ],
       [
-        "大风",
+        "道路结冰",
         29
       ],
       [
         "寒潮",
-        17
-      ],
-      [
-        "大雾",
-        6
+        19
       ],
       [
         "其他",
-        6
+        10
       ],
       [
         "暴雪",
-        5
+        4
+      ],
+      [
+        "大雾",
+        4
       ],
       [
         "海区大风",
-        2
+        3
       ],
       [
         "道路冰雪",
@@ -267,20 +267,6 @@
         "rank": 4,
         "issuetime": "2026/12/07 08:39",
         "url": "http://www.nmc.cn/publish/alarm/14022241600000_20261207083900.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 8
-      },
-      {
-        "region": "山西省大同市广灵县",
-        "province": "山西",
-        "city": "省大同",
-        "hazard": "道路结冰",
-        "level": "红色",
-        "rank": 4,
-        "issuetime": "2026/12/07 08:16",
-        "url": "http://www.nmc.cn/publish/alarm/14022341600000_20261207081600.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
@@ -469,20 +455,6 @@
         "risk_score": 6
       },
       {
-        "region": "内蒙古自治区乌兰察布市丰镇市",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/07 08:21",
-        "url": "http://www.nmc.cn/publish/alarm/15098141600000_20261207082129.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
         "region": "内蒙古自治区乌兰察布市兴和县",
         "province": "内蒙古",
         "city": "自治",
@@ -511,14 +483,42 @@
         "risk_score": 4
       },
       {
-        "region": "内蒙古自治区乌兰察布市卓资县",
+        "region": "内蒙古自治区赤峰市巴林左旗",
         "province": "内蒙古",
         "city": "自治",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/07 08:14",
-        "url": "http://www.nmc.cn/publish/alarm/15092141600000_20261207081459.html",
+        "issuetime": "2026/12/07 09:01",
+        "url": "http://www.nmc.cn/publish/alarm/15042241600000_20261207090141.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "内蒙古自治区赤峰市林西县",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/07 09:12",
+        "url": "http://www.nmc.cn/publish/alarm/15042441600000_20261207091239.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "内蒙古自治区赤峰市红山区",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/07 09:14",
+        "url": "http://www.nmc.cn/publish/alarm/15040241600000_20261207091426.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
