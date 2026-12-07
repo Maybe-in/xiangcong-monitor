@@ -1530,6 +1530,56 @@
       "places": "辽",
       "unit": "元/公斤",
       "source": "xinfadi"
+    },
+    {
+      "item": "大葱",
+      "date": "2026-12-06",
+      "low": 1.2,
+      "high": 2.0,
+      "mid": 1.55,
+      "places": "冀蒙鲁",
+      "unit": "元/公斤",
+      "source": "xinfadi"
+    },
+    {
+      "item": "小葱",
+      "date": "2026-12-06",
+      "low": 5.0,
+      "high": 5.6,
+      "mid": 5.3,
+      "places": "辽",
+      "unit": "元/公斤",
+      "source": "xinfadi"
+    },
+    {
+      "item": "大葱",
+      "date": "2026-12-07",
+      "low": 1.2,
+      "high": 2.0,
+      "mid": 1.55,
+      "places": "冀蒙鲁",
+      "unit": "元/公斤",
+      "source": "xinfadi"
+    },
+    {
+      "item": "小葱",
+      "date": "2026-12-07",
+      "low": 5.0,
+      "high": 5.6,
+      "mid": 5.3,
+      "places": "辽",
+      "unit": "元/公斤",
+      "source": "xinfadi"
+    },
+    {
+      "item": "香葱",
+      "date": "2026-12-07",
+      "low": 7.0,
+      "high": 9.0,
+      "mid": 8.0,
+      "places": "",
+      "unit": "元/公斤",
+      "source": "xinfadi"
     }
   ],
   "cnhnb_history": [
@@ -3281,6 +3331,66 @@
       "high": 5.14,
       "mid": 5.14,
       "ton": 5140,
+      "unit": "元/公斤",
+      "unit_ton": "元/吨",
+      "source": "cnhnb"
+    },
+    {
+      "item": "四季葱",
+      "date": "2026-12-06",
+      "origin": "云南大理白族自治州宾川县",
+      "low": 5.1,
+      "high": 5.1,
+      "mid": 5.1,
+      "ton": 5100,
+      "unit": "元/公斤",
+      "unit_ton": "元/吨",
+      "source": "cnhnb"
+    },
+    {
+      "item": "火葱",
+      "date": "2026-12-06",
+      "origin": "云南大理白族自治州弥渡县",
+      "low": 7.02,
+      "high": 7.02,
+      "mid": 7.02,
+      "ton": 7020,
+      "unit": "元/公斤",
+      "unit_ton": "元/吨",
+      "source": "cnhnb"
+    },
+    {
+      "item": "四季葱",
+      "date": "2026-12-06",
+      "origin": "云南曲靖市沾益区",
+      "low": 6.8,
+      "high": 6.8,
+      "mid": 6.8,
+      "ton": 6800,
+      "unit": "元/公斤",
+      "unit_ton": "元/吨",
+      "source": "cnhnb"
+    },
+    {
+      "item": "火葱",
+      "date": "2026-12-06",
+      "origin": "云南曲靖市沾益区",
+      "low": 4.2,
+      "high": 4.2,
+      "mid": 4.2,
+      "ton": 4200,
+      "unit": "元/公斤",
+      "unit_ton": "元/吨",
+      "source": "cnhnb"
+    },
+    {
+      "item": "香葱",
+      "date": "2026-12-06",
+      "origin": "云南红河哈尼族彝族自治州泸西县",
+      "low": 4.36,
+      "high": 4.36,
+      "mid": 4.36,
+      "ton": 4360,
       "unit": "元/公斤",
       "unit_ton": "元/吨",
       "source": "cnhnb"
