@@ -1,0 +1,647 @@
+{
+  "generated_at": "2026-12-07 14:57:27",
+  "total": 100,
+  "top": [
+    {
+      "region": "吉林省通化市集安市",
+      "province": "吉林",
+      "city": "省通化",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:01",
+      "url": "http://www.nmc.cn/publish/alarm/22058241600000_20261207140846.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:19",
+      "url": "http://www.nmc.cn/publish/alarm/61030041600000_20261207141919.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市凤县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:45",
+      "url": "http://www.nmc.cn/publish/alarm/61033041600000_20261207144530.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市千阳县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:37",
+      "url": "http://www.nmc.cn/publish/alarm/61032841600000_20261207143727.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市岐山县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:33",
+      "url": "http://www.nmc.cn/publish/alarm/61032341600000_20261207143326.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市扶风县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:30",
+      "url": "http://www.nmc.cn/publish/alarm/61032441600000_20261207143023.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市渭滨区",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:32",
+      "url": "http://www.nmc.cn/publish/alarm/61030241600000_20261207143225.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市陇县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:30",
+      "url": "http://www.nmc.cn/publish/alarm/61032741600000_20261207143024.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市陈仓区",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:36",
+      "url": "http://www.nmc.cn/publish/alarm/61030441600000_20261207143628.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市麟游县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:27",
+      "url": "http://www.nmc.cn/publish/alarm/61032941600000_20261207142722.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "北京市昌平区",
+      "province": "北京",
+      "city": "市昌平区",
+      "hazard": "道路结冰",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:45",
+      "url": "http://www.nmc.cn/publish/alarm/11011441600000_20261207144330.html",
+      "weight": 2,
+      "impact": "运输受阻",
+      "is_production_area": false,
+      "risk_score": 4
+    },
+    {
+      "region": "四川省甘孜藏族自治州甘孜县",
+      "province": "四川",
+      "city": "省甘孜藏族自治州甘孜",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 13:48",
+      "url": "http://www.nmc.cn/publish/alarm/51332841600000_20261207134824.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "山东省潍坊市诸城市",
+      "province": "山东",
+      "city": "省潍坊",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:34",
+      "url": "http://www.nmc.cn/publish/alarm/37078241600000_20261207143552.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "新疆维吾尔自治区伊犁哈萨克自治州伊宁市",
+      "province": "新疆",
+      "city": "维吾尔自治",
+      "hazard": "道路结冰",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 13:04",
+      "url": "http://www.nmc.cn/publish/alarm/65400241600000_20261207130424.html",
+      "weight": 2,
+      "impact": "运输受阻",
+      "is_production_area": false,
+      "risk_score": 4
+    },
+    {
+      "region": "新疆维吾尔自治区伊犁哈萨克自治州察布查尔锡伯自治县",
+      "province": "新疆",
+      "city": "维吾尔自治",
+      "hazard": "道路结冰",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 13:33",
+      "url": "http://www.nmc.cn/publish/alarm/65402241600000_20261207133335.html",
+      "weight": 2,
+      "impact": "运输受阻",
+      "is_production_area": false,
+      "risk_score": 4
+    },
+    {
+      "region": "新疆维吾尔自治区伊犁哈萨克自治州新源县",
+      "province": "新疆",
+      "city": "维吾尔自治",
+      "hazard": "道路结冰",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 13:22",
+      "url": "http://www.nmc.cn/publish/alarm/65402541600000_20261207132226.html",
+      "weight": 2,
+      "impact": "运输受阻",
+      "is_production_area": false,
+      "risk_score": 4
+    },
+    {
+      "region": "新疆维吾尔自治区伊犁哈萨克自治州霍尔果斯市",
+      "province": "新疆",
+      "city": "维吾尔自治",
+      "hazard": "道路结冰",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 13:23",
+      "url": "http://www.nmc.cn/publish/alarm/65400441600000_20261207132312.html",
+      "weight": 2,
+      "impact": "运输受阻",
+      "is_production_area": false,
+      "risk_score": 4
+    },
+    {
+      "region": "河南省三门峡市灵宝市",
+      "province": "河南",
+      "city": "省三门峡",
+      "hazard": "道路结冰",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:33",
+      "url": "http://www.nmc.cn/publish/alarm/41128241600000_20261207143403.html",
+      "weight": 2,
+      "impact": "运输受阻",
+      "is_production_area": false,
+      "risk_score": 4
+    },
+    {
+      "region": "河南省郑州市",
+      "province": "河南",
+      "city": "省郑州",
+      "hazard": "道路结冰",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:43",
+      "url": "http://www.nmc.cn/publish/alarm/41010041600000_20261207144516.html",
+      "weight": 2,
+      "impact": "运输受阻",
+      "is_production_area": false,
+      "risk_score": 4
+    },
+    {
+      "region": "浙江省宁波市象山县",
+      "province": "浙江",
+      "city": "省宁波",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 13:51",
+      "url": "http://www.nmc.cn/publish/alarm/33022541600000_20261207135331.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    }
+  ],
+  "production_area": [
+    {
+      "region": "四川省甘孜藏族自治州甘孜县",
+      "province": "四川",
+      "city": "省甘孜藏族自治州甘孜",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 13:48",
+      "url": "http://www.nmc.cn/publish/alarm/51332841600000_20261207134824.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "山东省潍坊市诸城市",
+      "province": "山东",
+      "city": "省潍坊",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:34",
+      "url": "http://www.nmc.cn/publish/alarm/37078241600000_20261207143552.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "浙江省宁波市象山县",
+      "province": "浙江",
+      "city": "省宁波",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 13:51",
+      "url": "http://www.nmc.cn/publish/alarm/33022541600000_20261207135331.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "浙江省杭州市富阳区",
+      "province": "浙江",
+      "city": "省杭州",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:25",
+      "url": "http://www.nmc.cn/publish/alarm/33011141600000_20261207142504.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "浙江省杭州市萧山区",
+      "province": "浙江",
+      "city": "省杭州",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:38",
+      "url": "http://www.nmc.cn/publish/alarm/33010941600000_20261207144027.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "浙江省杭州市钱塘区",
+      "province": "浙江",
+      "city": "省杭州",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 13:10",
+      "url": "http://www.nmc.cn/publish/alarm/33011441600000_20261207130914.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "浙江省绍兴市嵊州市",
+      "province": "浙江",
+      "city": "省绍兴",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:10",
+      "url": "http://www.nmc.cn/publish/alarm/33068341600000_20261207140902.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "浙江省绍兴市新昌县",
+      "province": "浙江",
+      "city": "省绍兴",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:22",
+      "url": "http://www.nmc.cn/publish/alarm/33062441600000_20261207142140.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "浙江省绍兴市诸暨市",
+      "province": "浙江",
+      "city": "省绍兴",
+      "hazard": "大风",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:00",
+      "url": "http://www.nmc.cn/publish/alarm/33068141600000_20261207140223.html",
+      "weight": 2,
+      "impact": "设施受损、蒸腾加剧",
+      "is_production_area": true,
+      "risk_score": 4
+    },
+    {
+      "region": "广西壮族自治区桂林市兴安县",
+      "province": "广西",
+      "city": "壮族自治",
+      "hazard": "寒潮",
+      "level": "蓝色",
+      "rank": 1,
+      "issuetime": "2026/12/07 14:39",
+      "url": "http://www.nmc.cn/publish/alarm/45032541600000_20261207143858.html",
+      "weight": 3,
+      "impact": "生长停滞，但常推高菜价（双刃剑）",
+      "is_production_area": true,
+      "risk_score": 3
+    }
+  ],
+  "sales_area": [
+    {
+      "region": "吉林省通化市集安市",
+      "province": "吉林",
+      "city": "省通化",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:01",
+      "url": "http://www.nmc.cn/publish/alarm/22058241600000_20261207140846.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:19",
+      "url": "http://www.nmc.cn/publish/alarm/61030041600000_20261207141919.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市凤县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:45",
+      "url": "http://www.nmc.cn/publish/alarm/61033041600000_20261207144530.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市千阳县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:37",
+      "url": "http://www.nmc.cn/publish/alarm/61032841600000_20261207143727.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市岐山县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:33",
+      "url": "http://www.nmc.cn/publish/alarm/61032341600000_20261207143326.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市扶风县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:30",
+      "url": "http://www.nmc.cn/publish/alarm/61032441600000_20261207143023.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市渭滨区",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:32",
+      "url": "http://www.nmc.cn/publish/alarm/61030241600000_20261207143225.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市陇县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:30",
+      "url": "http://www.nmc.cn/publish/alarm/61032741600000_20261207143024.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市陈仓区",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:36",
+      "url": "http://www.nmc.cn/publish/alarm/61030441600000_20261207143628.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    },
+    {
+      "region": "陕西省宝鸡市麟游县",
+      "province": "陕西",
+      "city": "省宝鸡",
+      "hazard": "暴雪",
+      "level": "黄色",
+      "rank": 2,
+      "issuetime": "2026/12/07 14:27",
+      "url": "http://www.nmc.cn/publish/alarm/61032941600000_20261207142722.html",
+      "weight": 3,
+      "impact": "运输中断、设施受压",
+      "is_production_area": false,
+      "risk_score": 6
+    }
+  ],
+  "hazard_stats": [
+    [
+      "大风",
+      41
+    ],
+    [
+      "道路结冰",
+      27
+    ],
+    [
+      "暴雪",
+      13
+    ],
+    [
+      "道路冰雪",
+      11
+    ],
+    [
+      "寒潮",
+      4
+    ],
+    [
+      "大雾",
+      2
+    ],
+    [
+      "海区大风",
+      1
+    ],
+    [
+      "其他",
+      1
+    ]
+  ],
+  "province_stats": [
+    [
+      "陕西",
+      28
+    ],
+    [
+      "江西",
+      12
+    ],
+    [
+      "黑龙江",
+      10
+    ],
+    [
+      "浙江",
+      7
+    ],
+    [
+      "吉林",
+      6
+    ],
+    [
+      "贵州",
+      6
+    ],
+    [
+      "新疆",
+      4
+    ],
+    [
+      "辽宁",
+      4
+    ],
+    [
+      "云南",
+      4
+    ],
+    [
+      "四川",
+      3
+    ]
+  ],
+  "red_orange": []
+}
