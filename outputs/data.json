@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09 12:04（北京时间）",
+  "generated_at": "2026-12-09 12:16（北京时间）",
   "price_source": "人工录入实测观测点（128 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -212,19 +212,19 @@
     "hazard_stats": [
       [
         "道路结冰",
-        50
+        52
       ],
       [
         "大雾",
-        13
+        12
       ],
       [
         "大风",
-        11
+        10
       ],
       [
         "雷电",
-        6
+        7
       ],
       [
         "其他",
@@ -235,12 +235,12 @@
         5
       ],
       [
-        "暴雨",
+        "霾",
         3
       ],
       [
-        "霾",
-        3
+        "暴雨",
+        2
       ],
       [
         "严寒",
@@ -267,20 +267,6 @@
         "risk_score": 16
       },
       {
-        "region": "广东省惠州市博罗县",
-        "province": "广东",
-        "city": "省惠州",
-        "hazard": "暴雨",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/09 09:25",
-        "url": "http://www.nmc.cn/publish/alarm/44132241600000_20261209092625.html",
-        "weight": 4,
-        "impact": "田间渍涝、采收受阻、损耗与病害风险上升",
-        "is_production_area": true,
-        "risk_score": 8
-      },
-      {
         "region": "江西省赣州市寻乌县",
         "province": "江西",
         "city": "省赣州",
@@ -293,6 +279,20 @@
         "impact": "田间渍涝、采收受阻、损耗与病害风险上升",
         "is_production_area": false,
         "risk_score": 8
+      },
+      {
+        "region": "内蒙古自治区乌兰察布市察哈尔右翼后旗",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/09 11:55",
+        "url": "http://www.nmc.cn/publish/alarm/15092841600000_20261209115523.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
       },
       {
         "region": "内蒙古自治区赤峰市巴林右旗",
@@ -323,20 +323,6 @@
         "risk_score": 4
       },
       {
-        "region": "内蒙古自治区赤峰市林西县",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/09 09:30",
-        "url": "http://www.nmc.cn/publish/alarm/15042441600000_20261209093037.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
         "region": "内蒙古自治区通辽市内蒙古通辽市奈曼旗",
         "province": "内蒙古",
         "city": "自治",
@@ -345,20 +331,6 @@
         "rank": 2,
         "issuetime": "2026/12/09 09:39",
         "url": "http://www.nmc.cn/publish/alarm/15052541600000_20261209093901.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "内蒙古自治区通辽市内蒙古通辽市库伦旗",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/09 09:29",
-        "url": "http://www.nmc.cn/publish/alarm/15052441600000_20261209092934.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
@@ -477,20 +449,6 @@
         "risk_score": 4
       },
       {
-        "region": "四川省甘孜藏族自治州白玉县",
-        "province": "四川",
-        "city": "省甘孜藏族自治州白玉",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/09 09:28",
-        "url": "http://www.nmc.cn/publish/alarm/51333141600000_20261209092802.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
         "region": "四川省阿坝藏族羌族自治州阿坝县",
         "province": "四川",
         "city": "省阿坝藏族羌族自治州阿坝",
@@ -502,6 +460,20 @@
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "山西省长治市平顺县",
+        "province": "山西",
+        "city": "省长治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/09 11:54",
+        "url": "http://www.nmc.cn/publish/alarm/14042541600000_20261209115400.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
         "risk_score": 4
       },
       {
@@ -530,6 +502,34 @@
         "weight": 2,
         "impact": "设施受损、蒸腾加剧",
         "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "湖北省宜昌市长阳土家族自治县",
+        "province": "湖北",
+        "city": "省宜昌",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/09 10:48",
+        "url": "http://www.nmc.cn/publish/alarm/42052841600000_20261209104854.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "湖南省益阳市桃江县",
+        "province": "湖南",
+        "city": "省益阳",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/09 09:47",
+        "url": "http://www.nmc.cn/publish/alarm/43092241600000_20261209094758.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
         "risk_score": 4
       }
     ]
