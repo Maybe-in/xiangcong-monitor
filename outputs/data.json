@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11 00:06（北京时间）",
+  "generated_at": "2026-12-11 00:18（北京时间）",
   "price_source": "人工录入实测观测点（137 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -212,15 +212,15 @@
     "hazard_stats": [
       [
         "道路结冰",
-        36
+        34
       ],
       [
         "大雾",
-        20
+        21
       ],
       [
         "雷电",
-        18
+        19
       ],
       [
         "大风",
@@ -231,12 +231,12 @@
         7
       ],
       [
-        "雷雨大风",
-        4
+        "暴雨",
+        3
       ],
       [
-        "暴雨",
-        2
+        "雷雨大风",
+        3
       ],
       [
         "霜冻",
@@ -277,18 +277,18 @@
         "risk_score": 12
       },
       {
-        "region": "内蒙古自治区乌兰察布市察哈尔右翼中旗",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/10 20:54",
-        "url": "http://www.nmc.cn/publish/alarm/15092741600000_20261210205425.html",
-        "weight": 2,
-        "impact": "运输受阻",
+        "region": "海南省文昌市",
+        "province": "海南",
+        "city": "省文昌",
+        "hazard": "暴雨",
+        "level": "橙色",
+        "rank": 3,
+        "issuetime": "2026/12/11 00:11",
+        "url": "http://www.nmc.cn/publish/alarm/46900541600000_20261211001139.html",
+        "weight": 4,
+        "impact": "田间渍涝、采收受阻、损耗与病害风险上升",
         "is_production_area": false,
-        "risk_score": 4
+        "risk_score": 12
       },
       {
         "region": "内蒙古自治区包头市",
@@ -292734,6 +292734,6 @@
     "task_count": 5,
     "window_days": 3,
     "files_scanned": 229,
-    "dir": "C:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
+    "dir": "/home/runner/work/xiangcong-monitor/xiangcong-monitor/data/sources"
   }
 }
