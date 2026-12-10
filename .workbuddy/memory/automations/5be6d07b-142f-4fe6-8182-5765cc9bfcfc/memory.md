@@ -315,3 +315,9 @@
 - 全量校验（merge 前后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/tasks/` 合计 21486 `<tr>` = 21440 报价 + 36 预测 + 10 表头。
 - 提交日报 `5431630`；本次 GitHub SSH 443/22 通道长时间不稳定（多轮 Connection reset/timeout，HTTPS 直连与本地代理均不可用），经多轮有限重试后单分支 fetch 成功（远端 CI `66170f7`），`git merge --no-ff -X ours` 得 `0191e0c`，`git push origin main` 首次成功；推送后 HEAD=origin/main=0191e0c。
 - 经验：SSH 认证测试（`ssh -T`）成功不代表 `git-upload-pack` 可用；长时段瞬断时改用精简单分支 fetch（`+refs/heads/main:refs/remotes/origin/main`）并做较长重试序列最终有效。工作区残留其余定时任务新落盘文件属正常。
+
+## 2026-12-10 17:26（北京时间）执行
+- 流水线后台 1m 成功，生成 `outputs/香葱行情日报_2026-12-10.html`（112881 bytes）；天气接口 1 次 WinError 10060 超时后重试恢复 16 天/15 观测点、灾害预警 100 条、新发地接口 41 条（最新 12-10 当日，「接口全部明细」42 个 `<tr>` 不截断）。
+- 红香葱六档中枢 4.15 → 4.17/4.28/4.41/4.43/4.32/3.87；data/sources 5 任务/21699 报价/36 预测（扫描 224 文件，window_days=3；五个任务均为 12-09 快照，无 12-10 源文件落盘）。接口与数据源均非空。
+- 全量校验（merge 前后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/tasks/` 合计 21745 `<tr>` = 21699 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=21699` 对齐。
+- 提交日报 `b36c58d`；`git pull -X ours origin main` 按惯例因分叉需显式 reconcile → `git pull --no-rebase -X ours origin main`，远端 CI 已推进至 `6470fc0`（chore: 香葱预测 2026-12-10），ort 自动合并 13 个 outputs/data 文件无冲突，合并提交 `16a4ce2`；`git push origin main` 首次即成功（6470fc0..16a4ce2），推送后 HEAD=origin/main=16a4ce2、工作区干净。未走 rebase 分支，SSH 443 本次稳定。
