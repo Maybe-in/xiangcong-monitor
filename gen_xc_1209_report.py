@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""香葱行情分析 · 2026-12-08 报告生成（八章 / 8 SVG 图表），读取 xiangcong_2026-12-08.json（数据日 12-07）。"""
+"""香葱行情分析 · 2026-12-09 报告生成（八章 / 8 SVG 图表），读取 xiangcong_2026-12-09.json（数据日 12-08）。"""
 import json, os, sys
 from collections import Counter
 
@@ -8,11 +8,11 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(BASE, "data", "sources")
 DATA = os.path.join(BASE, "data")
 OUT = os.path.join(BASE, "outputs")
-D = json.load(open(os.path.join(SRC, "xiangcong_2026-12-08.json"), encoding="utf-8"))
+D = json.load(open(os.path.join(SRC, "xiangcong_2026-12-09.json"), encoding="utf-8"))
 TODAY = D["date"]
 GEN = D["generated_at"]
-CUR_RED, CUR_BLK = 3.55, 4.56
-DATA_DATE = "2026-12-07"
+CUR_RED, CUR_BLK = 4.15, 4.96
+DATA_DATE = "2026-12-08"
 
 # ---------------- 数据准备 ----------------
 # A. 泸西 红香葱 近20日
@@ -35,13 +35,12 @@ yoy = [("2022", 4.95), ("2023", 4.35), ("2024", 7.05), ("2025", 5.65), ("2026", 
 # C. 价格结构对比（本期实际采集样本）
 struct = [
     ("长治紫坊香葱零售(单点)", 12.00), ("长治紫坊香葱一级(单点)", 10.00),
-    ("武汉白沙洲小葱(单点)", 6.75), ("川内零售小香葱(单点)", 6.40),
-    ("苏州南环桥小葱(单点)", 6.00), ("北京新发地小葱(单点)", 5.30),
-    ("川内批发小香葱(单点)", 4.90), ("全国28种蔬菜(12-07)", 4.27),
-    ("泸西产地黑香葱", CUR_BLK), ("全省综合黑葱", 4.50),
-    ("通海黑葱", 4.50), ("川内产地小香葱(单点)", 3.40),
+    ("天长永福小葱(单点)", 6.15), ("汕头小葱(单点)", 4.80),
+    ("全国28种蔬菜(12-08)", 4.34), ("华磷黑葱(专报)", 4.85),
+    ("泸西产地黑香葱", CUR_BLK), ("通海黑葱", 4.90), ("全省综合黑葱", 4.50),
+    ("四川一亩田销地小葱(单点)", 3.50),
     ("泸西产地红香葱", CUR_RED), ("全省综合红香葱", 3.55),
-    ("王旗营销地小葱", 3.20),
+    ("王旗营销地小葱", 2.50),
 ]
 
 
@@ -49,10 +48,10 @@ order = ["未来3天", "未来7天", "未来15天", "未来1个月", "未来2个
 fc = sorted(D["forecasts"], key=lambda f: order.index(f["horizon"]))
 
 # E. 天气 14 天 + 窗口 + 距平
-_wxp = os.path.join(DATA, "weather_2026-12-08.json")
+_wxp = os.path.join(DATA, "weather_2026-12-09.json")
 WX_FRESH = os.path.exists(_wxp)
 if not WX_FRESH:
-    _wxp = os.path.join(DATA, "weather_2026-12-07.json")
+    _wxp = os.path.join(DATA, "weather_2026-12-08.json")
 wx = json.load(open(_wxp, encoding="utf-8"))
 core = wx["core"]
 wdays = core["daily"][:14]
@@ -75,10 +74,10 @@ RAIN16 = round(sum((d.get("precip") or 0) for d in all16), 1)
 RAIND16 = sum(1 for d in all16 if (d.get("precip") or 0) >= 1)
 
 # F. 灾害
-_dzp = os.path.join(DATA, "disaster_2026-12-08.json")
+_dzp = os.path.join(DATA, "disaster_2026-12-09.json")
 DZ_FRESH = os.path.exists(_dzp)
 if not DZ_FRESH:
-    _dzp = os.path.join(DATA, "disaster_2026-12-07.json")
+    _dzp = os.path.join(DATA, "disaster_2026-12-08.json")
 dz = json.load(open(_dzp, encoding="utf-8"))
 HAZ = "; ".join("%s %d" % (h, n) for h, n in dz.get("hazard_stats", [])[:6])
 PROD_HITS = dz.get("production_area", [])
@@ -254,12 +253,12 @@ for x in PROD_HITS[:10]:
 
 risk_html = ("<table style='border-collapse:collapse;width:100%;font-size:13px'>"
     "<tr style='background:#f3f6fb'><th style='padding:6px 8px;border:1px solid #e3e8ef'>分项</th><th style='padding:6px 8px;border:1px solid #e3e8ef'>等级</th><th style='padding:6px 8px;border:1px solid #e3e8ef'>说明</th></tr>"
-    "<tr><td style='padding:6px 8px;border:1px solid #e3e8ef'>价格</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#e0533d;font-weight:700'>高</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>红 3.55 低于 5.0 成本线 29%、黑 4.56 低约 9%；12-07 红持平（企稳第九日）、黑第五次跳涨 +7.0%</td></tr>"
-    "<tr><td style='padding:6px 8px;border:1px solid #e3e8ef'>需求侧</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#d98a00;font-weight:700'>中-高</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>王旗营小葱 3.00→3.20（+6.7%；同文多号非独立双源），报表前一日量 35 吨对应 12-06 实际成交（上期30吨系12-05口径，按惯例不跨报表日直接比）；销地-产地价差由-0.55收窄至-0.35（仍倒挂），同比-36.0%，需求侧风险由「高」下调「中-高」，roundup 未发布</td></tr>"
-    "<tr><td style='padding:6px 8px;border:1px solid #e3e8ef'>天气/生产</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#d98a00;font-weight:700'>中-高</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>近端距平 @@ANOM3@@℃ 偏暖 + 3 天降水 @@P3@@mm（首日毛毛雨），预报期累计大风 @@GALE16@@ 天，蒸腾加剧需防失水；16 天累计 @@RAIN16@@mm、无强降水过程</td></tr>"
-    "<tr><td style='padding:6px 8px;border:1px solid #e3e8ef'>低温霜冻</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#2e8b57;font-weight:700'>低</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>全程最低 @@COLD_DATE@@ @@COLD_TMIN@@℃（>0℃ 无本地霜冻）；12-08 鲜抓灾害以实际快照为准，云南/红河州/泸西本县如有预警按原文如实登记，主产区相关条目按实际省份判定</td></tr>"
-    "<tr><td style='padding:6px 8px;border:1px solid #e3e8ef'>流通传导</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#d98a00;font-weight:700'>中-高</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>挂牌-成交价差宽、销地价回升至3.20而产地3.55，产销价差由-0.55收窄至-0.35（仍倒挂）；全国小葱 roundup 本期未发布，9 家新增实际命中销地/单点（3.20~12.00），不发布全国加权均价</td></tr>"
-    "<tr style='background:#fff4f2'><td style='padding:6px 8px;border:1px solid #e3e8ef;font-weight:700'>综合</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#e0533d;font-weight:800;font-size:15px'>高</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>价格单高 + 黑葱五跳 + 销地倒挂收窄（连续第 44 期）</td></tr>"
+    "<tr><td style='padding:6px 8px;border:1px solid #e3e8ef'>价格</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#e0533d;font-weight:700'>高</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>红 4.15 低于 5.0 成本线 17%、黑 4.96 距成本线约 1%；12-08 红大幅跳涨 +16.9%（上破4元）、黑第六次跳涨 +8.8%</td></tr>"
+    "<tr><td style='padding:6px 8px;border:1px solid #e3e8ef'>需求侧</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#e0533d;font-weight:700'>高</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>王旗营小葱 3.20→2.50（-21.9%；双源互证），报表前一日量 30 吨对应 12-07 实际成交（上期35吨系12-06口径，按惯例不跨报表日直接比）；销地-产地价差由-0.35扩大至-1.65（近月最大倒挂），同比-50.0%，需求侧风险由「中-高」上调「高」，roundup 未发布</td></tr>"
+    "<tr><td style='padding:6px 8px;border:1px solid #e3e8ef'>天气/生产</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#d98a00;font-weight:700'>中-高</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>近端距平 @@ANOM3@@℃ 偏暖 + 3 天降水 @@P3@@mm（中阵雨），预报期累计大风 @@GALE16@@ 天，蒸腾加剧需防失水；16 天累计 @@RAIN16@@mm、无强降水过程</td></tr>"
+    "<tr><td style='padding:6px 8px;border:1px solid #e3e8ef'>低温霜冻</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#2e8b57;font-weight:700'>低</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>全程最低 @@COLD_DATE@@ @@COLD_TMIN@@℃（>0℃ 无本地霜冻）；12-09 鲜抓灾害以实际快照为准，云南/红河州/泸西本县如有预警按原文如实登记，主产区相关条目按实际省份判定</td></tr>"
+    "<tr><td style='padding:6px 8px;border:1px solid #e3e8ef'>流通传导</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#e0533d;font-weight:700'>高</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>挂牌-成交价差宽、销地价骤降至2.50而产地4.15，产销价差由-0.35扩大至-1.65（近月最大倒挂）；全国小葱 roundup 本期未发布，5 家新增实际命中销地/单点（2.50~12.00），不发布全国加权均价</td></tr>"
+    "<tr style='background:#fff4f2'><td style='padding:6px 8px;border:1px solid #e3e8ef;font-weight:700'>综合</td><td style='padding:6px 8px;border:1px solid #e3e8ef;color:#e0533d;font-weight:800;font-size:15px'>高</td><td style='padding:6px 8px;border:1px solid #e3e8ef'>价格双跳 + 黑葱六跳 + 销地倒挂扩大（连续第 45 期）</td></tr>"
     "</table>")
 
 risk_html = (risk_html.replace("@@ANOM3@@", "%+.1f" % ANOM3)
@@ -297,23 +296,23 @@ HTML = r"""<!DOCTYPE html>
 
 <h2>一、今日核心摘要</h2>
 <div class="kpi">
- <div><b>3.55</b><small>泸西 红香葱 元/公斤（较 12-06 持平·企稳第九日）</small></div>
- <div><b>4.56</b><small>泸西 黑香葱 元/公斤（较 12-06 跳涨 +7.0%·第五次跳涨）</small></div>
- <div><b>3.20</b><small>王旗营 小葱 元/公斤（+6.7%·销地倒挂收窄至 -0.35）</small></div>
- <div><b>高</b><small>综合风险等级（价格单高·黑葱五跳·销地仍倒挂）</small></div>
+ <div><b>4.15</b><small>泸西 红香葱 元/公斤（较 12-07 跳涨 +16.9%·上破4元）</small></div>
+ <div><b>4.96</b><small>泸西 黑香葱 元/公斤（较 12-07 跳涨 +8.8%·第六次跳涨）</small></div>
+ <div><b>2.50</b><small>王旗营 小葱 元/公斤（-21.9%·销地倒挂扩大至 -1.65）</small></div>
+ <div><b>高</b><small>综合风险等级（价格双跳·黑葱六跳·销地倒挂扩大）</small></div>
 </div>
 <div class="card">
-<p>① <b>价格</b>：数据日 12-07 泸西红香葱 3.3-3.7 / 均价 <span class="hl">3.55</span>，与 12-06 完全持平（企稳第九日）；★黑香葱 4.3-4.7 / 均价 <span class="hl">4.56</span>，较 12-06 的 4.26 <span class="hl">跳涨 +7.0%</span>（11-29、12-02、12-05、12-06 之后第五次跳涨），当日总评「大利油麦高位持平、上青春菜微掉、奶白上涨、香菜再涨1元、红珊瑚苦菊上涨价高、松花小瓜下滑、黑香葱连续小涨」。红仍低于 5.0 成本线 <span class="hl">29%</span>、黑低约 9%。通海红 3.3-3.7 持平、黑同步上移至 4.3-4.7；全省综合红 3.4-3.7 / 黑 4.3-4.7（中值 3.55/4.50）与泸西/通海对齐，三家公众号同表互证。华磷专报 12-07 恢复刷新：黑葱 4.3-4.6（表内「0.2↑」与区间中值 4.45 存在 OCR 歧义，<span class="hl">冲突只并列不修正</span>）、白铁杆 3.1-3.3、红香葱精品 4.1-4.3；黑葱包地价 6400-6800 元/亩（昨中值 6500）继续上修，元/亩不入 quotes。</p>
+<p>① <b>价格</b>：数据日 12-08 泸西红香葱 3.9-4.3 / 均价标签 <span class="hl">4.15</span>，较 12-07 的 3.55 <span class="hl">大幅跳涨 +16.9%</span>（首次上破 4 元、结束九日平台）；★黑香葱 4.7-5.1 / 均价 <span class="hl">4.96</span>，较 12-07 的 4.56 <span class="hl">跳涨 +8.8%</span>（11-29、12-02、12-05、12-06、12-07 之后第六次跳涨），当日总评「大利油麦上涨价位高、上青微掉、奶白回升；小菜类平稳；花菜平淡平稳；豆类平稳；小香葱上涨；小瓜回升」。红仍低于 5.0 成本线 <span class="hl">17%</span>、黑距成本线仅约 1%。通海红 3.9-4.3、黑 4.7-5.1 同步上移；全省综合红 3.4-3.7 / 黑 4.3-4.7（中值 3.55/4.50）<span class="hl">未跟上、与泸西/通海显著背离</span>，按冲突只并列不平均、不并入同比。华磷专报 12-08：黑葱 4.7-5.0（表内「0.4t」与区间中值 4.85 存在 OCR 歧义，<span class="hl">冲突只并列不修正</span>）、白铁杆 3.1-3.3、红香葱精品 4.5-4.8；黑葱包地价 7000-7400 元/亩（昨 6800，OCR 歧义）继续上修，元/亩不入 quotes。</p>
 
-<p>② <b>需求侧</b>：<span class="hl">王旗营小葱 3.00→3.20（+6.7%，结束单日骤降）</span>，12-07 报表「前一日交易量」<span class="hl">35 吨</span>（对应 12-06 实际成交；上期报表 30 吨系 12-05 口径，按惯例不跨报表日计算量环比），综合平均价 4.97 / 总吨位 3046；省级表与云南菜价公众号同文转载，非独立双源。销地-产地价差由 -0.55 <span class="hl">收窄至 -0.35 元/公斤</span>（仍倒挂，但较上期明显修复）。全国小葱 roundup 本期<span class="hl">未发布</span> → 不沿用上期家数/均值、不虚构全国加权均价，改用 9 家新增实际命中销地/单点（白沙洲 6.75 / 南环桥 6.00 / 新发地 5.30 / 川内批发 4.90 / 长治一级 10.00 / 长治零售 12.00 / 川内产地 3.40 / 川内零售 6.40 / 王旗营 3.20）。宏观 12-07 二十八种蔬菜均价 <span class="hl">4.27</span>（较上周五 -0.2%；200 指数 113.86 / 菜篮子 113.90）；第 49 周（11/30-12/06）19 种蔬菜均价 3.63（环比 +3.4%、同比 -30.5%）、200 指数 113.40。供给端：宾川县宾居镇 5500 亩冬早小葱 12 月集中上市、日发货 10 吨以上，云南小葱供应增量对近端价格形成压制。</p>
+<p>② <b>需求侧</b>：<span class="hl">王旗营小葱 3.20→2.50（-21.9%，单日大幅回落）</span>，12-08 报表「前一日交易量」<span class="hl">30 吨</span>（对应 12-07 实际成交；上期报表 35 吨系 12-06 口径，按惯例不跨报表日计算量环比），综合平均价 / 总吨位本期报表<span class="hl">未完整披露 → 按缺失不插补</span>；省级表与证券之星 IG2026120800019333 双源互证。销地-产地价差由 -0.35 <span class="hl">扩大至 -1.65 元/公斤</span>（近月最大倒挂）。全国小葱 roundup 本期<span class="hl">未发布</span> → 不沿用上期家数/均值、不虚构全国加权均价，改用 5 家新增实际命中销地/单点（汕头 4.80 / 天长永福 6.15 / 长治一级 10.00 / 长治零售 12.00 / 王旗营 2.50）。宏观 12-08 二十八种蔬菜均价 <span class="hl">4.34</span>（较昨日 +1.6%；200 指数 114.19 / 菜篮子 114.29）；第 49 周（11/30-12/06）19 种蔬菜均价 3.63（环比 +3.4%、同比 -30.5%）、200 指数 113.40。供给端：宾川县宾居镇 5500 亩冬早小葱 12 月集中上市、日发货 10 吨以上，云南小葱供应增量对近端价格形成压制。</p>
 
 <p>③ <b>天气/灾害</b>：__WXTEXT__。__DZTEXT__</p>
-<p>④ <b>预测</b>：六档中枢（红）__FCLINE__ 元/公斤，模型锚定 3.55、近端距平 __ANOM3__℃；红葱企稳而黑葱第五次跳涨、销地回暖（+6.7%），近端供应增量仍压制，综合风险维持<span class="hl">高</span>（连续第 44 期），需求侧风险由「高」下调「中-高」。</p>
+<p>④ <b>预测</b>：六档中枢（红）__FCLINE__ 元/公斤，模型锚定 4.15、近端距平 __ANOM3__℃；红葱大幅跳涨上破 4 元、黑葱第六次跳涨、销地骤降（-21.9%），近端供应增量仍压制但产地成本支撑上移，综合风险维持<span class="hl">高</span>（连续第 45 期），需求侧风险由「中-高」上调「高」。</p>
 </div>
 
 <h2>二、全国与泸西天气 / 灾害概况</h2>
 <div class="card">
-<p><b>泸西（12-08 起 16 天）</b>：__WXTEXT__；16 天累计 __RAIN16__mm / __RAIND16__ 雨日，峰值 __PEAK_MM__mm（__PEAK_DATE__），__HEAVYDESC__。距平基准取近 31 日实测最高温均值 __CLIM__℃（窗口 __CLIMWIN__，本轮 climatology 子接口按实际返回，非沿用快照）。</p>
+<p><b>泸西（12-09 起 16 天）</b>：__WXTEXT__；16 天累计 __RAIN16__mm / __RAIND16__ 雨日，峰值 __PEAK_MM__mm（__PEAK_DATE__），__HEAVYDESC__。距平基准取近 31 日实测最高温均值 __CLIM__℃（窗口 __CLIMWIN__，本轮 climatology 子接口按实际返回，非沿用快照）。</p>
 <p><b>全国灾害</b>：__DZTEXT__。__HAZTEXT__</p>
 <p><b>定性补充</b>：__WXQUAL__</p>
 </div>
@@ -326,9 +325,9 @@ __DZROWS__
 
 <h2>三、历史价格走势（12/24/36 月 → 10 年）</h2>
 <div class="card">
-<p><b>近 20 日</b>：泸西红香葱自 9 月末 7.0 高位，10 月下旬急跌至 3.8，10-31 起锁定 3.45 平台，11-14 上破至 3.65、11-15 至 11-28 连续持平确认（平台十五日），11-29 回落至 3.55，11-30 至 12-07 连续八日持平企稳（平台终结后第九日）；黑香葱 2.5-2.9 长期横盘后 11-29 跳涨至 3.1-3.5 / 均价 3.36，12-02 上移至 3.3-3.7 / 均价 3.56，12-05 第三次跳涨至 3.6-4.0 / 均价 3.86，12-06 第四次跳涨至 4.0-4.4 / 均价 4.26，12-07 <span class="hl">第五次跳涨至 4.3-4.7 / 均价 4.56（+7.0%）</span>，全省综合黑葱 4.3-4.7 与通海 4.3-4.7 同步上修。</p>
+<p><b>近 20 日</b>：泸西红香葱自 9 月末 7.0 高位，10 月下旬急跌至 3.8，10-31 起锁定 3.45 平台，11-14 上破至 3.65、11-15 至 11-28 连续持平确认（平台十五日），11-29 回落至 3.55，11-30 至 12-07 连续八日持平企稳（平台终结后第九日），12-08 <span class="hl">大幅跳涨至 3.9-4.3 / 均价 4.15（+16.9%，首次上破 4 元）</span>；黑香葱 2.5-2.9 长期横盘后 11-29 跳涨至 3.1-3.5 / 均价 3.36，12-02 上移至 3.3-3.7 / 均价 3.56，12-05 第三次跳涨至 3.6-4.0 / 均价 3.86，12-06 第四次跳涨至 4.0-4.4 / 均价 4.26，12-07 第五次跳涨至 4.3-4.7 / 均价 4.56，12-08 <span class="hl">第六次跳涨至 4.7-5.1 / 均价 4.96（+8.8%）</span>，全省综合黑葱 4.3-4.7 未跟上、与泸西 4.96 背离（冲突并列）。</p>
 
-<p><b>五年同期</b>：2026 年 11 月中旬 3.65 曾为近五年（2022-2026）<span class="hl">绝对最低</span>，11-29 起进一步回落至 3.55 并延续至 12-07；对隔年精确同日 2025-12-07 泸西红 5.00 同比 <span class="hl">-29.0%</span>、黑 8.00 同比 <span class="hl">-43.0%</span>（另有 8.05 渲染口径并列，去年异常高位基数，冲突只并列不平均），王旗营小葱 5.00→3.20 同比 <span class="hl">-36.0%</span>（五年同期图沿用 11 月中旬 5.65 口径，与隔年精确同日 12-07 的 5.00 属不同口径，不混用）。</p>
+<p><b>五年同期</b>：2026 年 11 月中旬 3.65 曾为近五年（2022-2026）<span class="hl">绝对最低</span>，11-29 起回落至 3.55 并延续至 12-07，12-08 上破至 4.15；对隔年精确同日 2025-12-08 泸西红 5.60 同比 <span class="hl">-25.9%</span>、黑 8.00 同比 <span class="hl">-38.0%</span>（另有 8.05 渲染口径并列，去年异常高位基数，冲突只并列不平均），王旗营小葱 5.00→2.50 同比 <span class="hl">-50.0%</span>（五年同期图沿用 11 月中旬 5.65 口径，与隔年精确同日 12-08 的 5.60 属不同口径，不混用）。</p>
 
 <p><b>长周期（模型重建）</b>：香葱无官方长期月度序列，下图为通货毛葱口径（×1.66 = 精品净葱），与预测中枢不可横比；近十年呈震荡下行，2024-08 峰值后回落，2026 年处历史低位。</p>
 </div>
@@ -342,12 +341,12 @@ __WINROWS__
 <div class="note">长周期主序列用通货毛葱（元/kg）；预测与「当前中枢」用精品净葱/集散价，两者相差约 1.66 倍，报告中禁止横向混用比较。</div>
 
 <h2>四、价格结构对比</h2>
-<div class="card"><p>本期采集的泸西产地红香葱 3.55，低于全国 28 种蔬菜参考 4.27、销地单点长治一级 10.00 / 长治零售 12.00 / 武汉白沙洲 6.75 / 南环桥 6.00；全省综合红 3.55 与泸西一致，黑葱全省综合 4.50 与泸西 4.56、通海 4.50 同步上移（华磷 4.45 口径并列）。全国小葱 roundup 本期未发布，9 家新增销地/单点离散约 3.8 倍（12.00/3.20，单点非全国样本、不发布加权均价）；王旗营 3.00→3.20 回暖、销地-产地价差由 -0.55 收窄至 -0.35，叠加宾川 5500 亩冬早小葱集中上市，需求回暖持续性仍需下一交易日省级表与小葱 roundup 确认。</p>
+<div class="card"><p>本期采集的泸西产地红香葱 4.15，仍低于全国 28 种蔬菜参考 4.34、销地单点长治零售 12.00 / 长治一级 10.00 / 天长永福 6.15 / 汕头 4.80；全省综合红 3.55 与泸西 4.15 背离（冲突并列），黑葱全省综合 4.50 与泸西 4.96、通海 4.90 背离（华磷 4.85 口径并列）。全国小葱 roundup 本期未发布，5 家新增销地/单点离散约 4.8 倍（12.00/2.50，单点非全国样本、不发布加权均价）；王旗营 3.20→2.50 骤降、销地-产地价差由 -0.35 扩大至 -1.65，叠加宾川 5500 亩冬早小葱集中上市，需求走弱持续性仍需下一交易日省级表与小葱 roundup 确认。</p>
 </div>
 __CHARTC__
 
 <h2>五、未来行情预测（3天 / 7天 / 半月 / 1月 / 2月 / 3月）</h2>
-<div class="card"><p><b>方法</b>：P(h) = P₀ × 季节比 × (1+天气冲击×衰减) × (1+动量) × (1+节日脉冲)，P₀=3.55（12-07 一手核验锚定），天气冲击取 __DATE2__ 鲜抓 16 天逐日预报（近端距平 __ANOM3__℃、3 天降水 __P3__mm 驱动），超出预报期用气候态推演。红黑按比价折算。</p>
+<div class="card"><p><b>方法</b>：P(h) = P₀ × 季节比 × (1+天气冲击×衰减) × (1+动量) × (1+节日脉冲)，P₀=4.15（12-08 一手核验锚定），天气冲击取 __DATE2__ 鲜抓 16 天逐日预报（近端距平 __ANOM3__℃、3 天降水 __P3__mm 驱动），超出预报期用气候态推演。红黑按比价折算。</p>
 <table style="border-collapse:collapse;width:100%;font-size:13px">
 <tr style="background:#f3f6fb"><th style="padding:5px 8px;border:1px solid #e3e8ef">档位</th><th style="padding:5px 8px;border:1px solid #e3e8ef">目标日</th><th style="padding:5px 8px;border:1px solid #e3e8ef">中枢</th><th style="padding:5px 8px;border:1px solid #e3e8ef">区间(低~高)</th><th style="padding:5px 8px;border:1px solid #e3e8ef">较当前</th><th style="padding:5px 8px;border:1px solid #e3e8ef">置信度</th></tr>
 __FCROWS__
@@ -369,16 +368,16 @@ __CHARTH__
 
 <h2>八、泸西县专项结论与风险提示</h2>
 <div class="card">
-<p><b>本地结论</b>：① 11-14 红香葱上破 3.45→3.65 后，11-15 至 11-28 连续持平（平台十五日），11-29 回落至 3.55，11-30 至 12-07 连续八日持平 <span class="hl">（平台终结后企稳第九日）</span>；② 黑葱 11-29 跳涨至 3.1-3.5 / 均价 3.36，12-02 上移至 3.3-3.7 / 均价 3.56，12-05 第三次跳涨至 3.6-4.0 / 均价 3.86，12-06 第四次跳涨至 4.0-4.4 / 均价 4.26，12-07 <span class="hl">第五次跳涨至 4.3-4.7 / 均价 4.56（+7.0%）</span>，通海 4.3-4.7、全省综合 4.3-4.7 同步上修（华磷 4.3-4.6 口径并列）；③ <span class="hl">王旗营销地小葱 3.00→3.20（+6.7%）</span>，报表前一日量 35 吨对应 12-06 实际成交（上期 30 吨系 12-05 口径、按惯例不跨报表日混算），销地-产地价差由 -0.55 收窄至 -0.35；④ 隔年精确同日 2025-12-07 泸西红 5.00 / 黑 8.00 / 王旗营 5.00，本期红同比 -29.0%、黑 -43.0%、王旗营 <span class="hl">-36.0%</span>；⑤ 本地近端距平 __ANOM3__℃、3 天降水 __P3__mm，最低温 __COLD_DATE__ __COLD_TMIN__℃（>0℃ 无本地霜冻）；⑥ 宾川 5500 亩冬早小葱 12 月集中上市、日发货 10 吨以上，近端供应增量压制价格。</p>
+<p><b>本地结论</b>：① 11-14 红香葱上破 3.45→3.65 后，11-15 至 11-28 连续持平（平台十五日），11-29 回落至 3.55，11-30 至 12-07 连续八日持平，12-08 <span class="hl">大幅跳涨至 4.15（+16.9%，上破 4 元）</span>；② 黑葱 11-29 跳涨至 3.36，12-02 至 3.56，12-05 至 3.86，12-06 至 4.26，12-07 至 4.56，12-08 <span class="hl">第六次跳涨至 4.96（+8.8%）</span>，通海 4.90、全省综合 4.50 未跟上（冲突并列）；③ <span class="hl">王旗营销地小葱 3.20→2.50（-21.9%）</span>，报表前一日量 30 吨对应 12-07 成交（上期 35 吨系 12-06 口径、按惯例不跨报表日混算），销地-产地价差由 -0.35 扩大至 -1.65；④ 隔年精确同日 2025-12-08 泸西红 5.60 / 黑 8.00 / 王旗营 5.00，本期红同比 -25.9%、黑 -38.0%、王旗营 <span class="hl">-50.0%</span>；⑤ 本地近端距平 __ANOM3__℃、3 天降水 __P3__mm，最低温 __COLD_DATE__ __COLD_TMIN__℃（>0℃ 无本地霜冻）；⑥ 宾川 5500 亩冬早小葱 12 月集中上市、日发货 10 吨以上，近端供应增量压制价格。</p>
 泸西 46.8 万亩次、118.5 万吨、产值 36 亿元、5 万余人就业、日加工转运数千吨，为全国最大小香葱单品基地。</p>
-<p><b>风险预警</b>：综合风险等级 <span class="hl">高（第 44 期）</span>。价格单高（3.55 低于成本线 29%，黑 4.56 第五次跳涨后距成本线仅约 9%）、需求侧「中-高」（王旗营 3.20 回暖 +6.7%、同比 -36.0%，同文转载待独立复核）；天气/生产按本期鲜抓快照判定（近端距平 __ANOM3__℃、3 天降水 __P3__mm、大风 __GALE3__ 天、预报期累计 __GALE16__ 天）；流通传导「中-高」（销地-产地价差由 -0.55 收窄至 -0.35、仍倒挂，roundup 未发布）。</p>
+<p><b>风险预警</b>：综合风险等级 <span class="hl">高（第 45 期）</span>。价格双跳（红 4.15 距成本线 17%、黑 4.96 距成本线约 1%）、需求侧「高」（王旗营 2.50 单日 -21.9%、同比 -50.0%，双源互证但产销倒挂扩大）；天气/生产按本期鲜抓快照判定（近端距平 __ANOM3__℃、3 天降水 __P3__mm、大风 __GALE3__ 天、预报期累计 __GALE16__ 天）；流通传导「高」（销地-产地价差由 -0.35 扩大至 -1.65、近月最大倒挂，roundup 未发布）。</p>
 
 __RISK__
-<p class="warn"><b>建议措施</b>：种植端按本报告 16 天预报安排采收与入库预冷（16 天累计 __RAIN16__mm、__RAIND16__ 雨日，__HEAVYDESC__，最冷 __COLD_DATE__ 仍 >0℃ 无本地霜冻，田间采收窗口按实际天气判定；预报期大风 __GALE16__ 天需加固设施、减少失水与机械损伤）；黑葱 12-07 第五次跳涨至 4.56、包地价 6400-6800 元/亩继续上修，可分批出货锁定利润、不宜追高扩种；流通端对王旗营 3.20 的回暖按「单日反弹待复核」跟踪，下一交易日省级表与农业农村部小葱 roundup 若回落至 3.00 以下则应下调销地预期、若站上 3.60 以上则倒挂有望修复；产地端红葱 3.55 已连续八日企稳，叠加宾川 5500 亩冬早小葱集中上市，近端不宜追涨、按订单排采。</p>
+<p class="warn"><b>建议措施</b>：种植端按本报告 16 天预报安排采收与入库预冷（16 天累计 __RAIN16__mm、__RAIND16__ 雨日，__HEAVYDESC__，最冷 __COLD_DATE__ 仍 >0℃ 无本地霜冻，田间采收窗口按实际天气判定；预报期大风 __GALE16__ 天需加固设施、减少失水与机械损伤）；黑葱 12-08 第六次跳涨至 4.96、包地价 7000-7400 元/亩继续上修，可分批出货锁定利润、不宜追高扩种；流通端对王旗营 2.50 的骤降按「单日大幅回落待复核」跟踪，下一交易日省级表与农业农村部小葱 roundup 若继续低于 2.50 则应下调销地预期、若反弹回 3.20 以上则倒挂可修复；产地端红葱 4.15 已上破 4 元但仍低于成本线 17%，叠加宾川 5500 亩冬早小葱集中上市，近端不宜追涨、按订单排采。</p>
 
 </div>
 
-<div class="foot">本报告由 WorkBuddy 自动化任务（376dffed）生成，仅供参考，不构成投资建议。口径、估算与风险等级详见正文与 xiangcong_2026-12-08.json。<b>本次假设回执</b>：①数据日取 2026-12-07 一手核验（当日价表已发布）；②近 31 日气候态基准取本轮鲜抓快照（子接口按实际返回）；③元/斤报价按×2换算、包地价（元/亩）不入 quotes；④同文转载不作独立双源、roundup 缺失不发布全国加权均价；⑤华磷专报 12-07 黑葱 4.3-4.6 与表内升跌 0.2↑ 歧义按冲突并列不修正；⑥隔年 2025-12-07 泸西/通海黑葱 8.00/8.05 双口径按冲突只并列不平均。预测含置信度说明，需滚动修正。</div>
+<div class="foot">本报告由 WorkBuddy 自动化任务（376dffed）生成，仅供参考，不构成投资建议。口径、估算与风险等级详见正文与 xiangcong_2026-12-09.json。<b>本次假设回执</b>：①数据日取 2026-12-08 一手核验（当日价表已发布）；②近 31 日气候态基准取本轮鲜抓快照（子接口按实际返回）；③元/斤报价按×2换算、包地价（元/亩）不入 quotes；④同文转载不作独立双源、roundup 缺失不发布全国加权均价；⑤华磷专报 12-08 黑葱 4.7-5.0 与表内升跌 0.4t 歧义按冲突并列不修正；⑥全省综合红 3.4-3.7/黑 4.3-4.7 与泸西 4.15/4.96 背离、隔年 2025-12-08 黑葱 8.00/8.05 双口径均按冲突只并列不平均；⑦王旗营综合均价/总吨位本期未完整披露按缺失不插补。预测含置信度说明，需滚动修正。</div>
 </div></body></html>"""
 
 _d1 = wdays[0]
@@ -398,8 +397,8 @@ HAZTEXT = ("本轮预警以<span class='hl'>%s</span>主导（%s 条居前）；
     "/".join(sorted(set(x.get("province", "") for x in PROD_HITS))[:4]) or "无",
     _yn_desc))
 WX_SRC = (("%s 中央气象台/Open-Meteo 鲜抓快照（generated_at %s）" % (TODAY, wx.get("generated_at", ""))) if WX_FRESH
-          else "天气接口本轮重试超时，沿用 12-07 中央气象台/Open-Meteo 快照（generated_at %s），未虚构新数据" % wx.get("generated_at", ""))
-DZ_SRC = ("中央气象台 findAlarm 鲜抓（generated_at %s）" % dz.get("generated_at", "")) if DZ_FRESH else "12-07 中央气象台快照（本轮 findAlarm 重试超时，未虚构条数）"
+          else "天气接口本轮重试超时，沿用 12-08 中央气象台/Open-Meteo 快照（generated_at %s），未虚构新数据" % wx.get("generated_at", ""))
+DZ_SRC = ("中央气象台 findAlarm 鲜抓（generated_at %s）" % dz.get("generated_at", "")) if DZ_FRESH else "12-08 中央气象台快照（本轮 findAlarm 重试超时，未虚构条数）"
 MAP = {
  "__TODAY__": TODAY, "__DATA_DATE__": DATA_DATE, "__GEN__": GEN, "__DATE2__": TODAY,
  "__WXSRC__": WX_SRC, "__DZSRC__": DZ_SRC, "__CLIMWIN__": CLIMWIN,

@@ -308,3 +308,10 @@
 - 全量校验（commit 前与 merge 后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/tasks/` 六页合计 20993 `<tr>` = 20947 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=20947` 对齐；`outputs/sources.html` 五任务齐全且标注全量展示。
 - 提交日报 `fc7b1a3`（22 文件）；远端 CI 已推进至 `f28bf0c`，`git pull --no-rebase -X ours origin main` ort 自动合并（仅 12-07 报告 HTML 有远端变更，无冲突），合并提交 `2ac22dd`；`git push origin main` 首次即成功（f28bf0c..2ac22dd），推送后 HEAD=origin/main=2ac22dd、工作区干净。
 - 经验：校验脚本写到 `/tmp/` 在 Windows Git Bash 下会被 python 解析到 AppData/Temp 而找不到，改为先复制进仓库目录再执行；清理后不污染 git。本次网络与天气接口均顺畅。
+
+## 2026-12-09 15:05（北京时间）执行
+- 流水线成功（58s），生成 `outputs/香葱行情日报_2026-12-09.html`；天气 16 天/15 观测点、预警 100 条、新发地接口 41 条（最新 12-09 当日）；红香葱六档中枢 3.55 → 3.59/3.73/3.91/3.98/3.93/3.47；data/sources 5 任务/21440 报价/36 预测（222 文件）。
+- 说明：14:43 触发时 12-09 源已落盘 chatgpt/grok/gemini 三个，national/xiangcong 用 12-08 快照；沿用惯例不二次等待重跑；接口与数据源均正常。
+- 全量校验（merge 前后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/tasks/` 合计 21486 `<tr>` = 21440 报价 + 36 预测 + 10 表头。
+- 提交日报 `5431630`；本次 GitHub SSH 443/22 通道长时间不稳定（多轮 Connection reset/timeout，HTTPS 直连与本地代理均不可用），经多轮有限重试后单分支 fetch 成功（远端 CI `66170f7`），`git merge --no-ff -X ours` 得 `0191e0c`，`git push origin main` 首次成功；推送后 HEAD=origin/main=0191e0c。
+- 经验：SSH 认证测试（`ssh -T`）成功不代表 `git-upload-pack` 可用；长时段瞬断时改用精简单分支 fetch（`+refs/heads/main:refs/remotes/origin/main`）并做较长重试序列最终有效。工作区残留其余定时任务新落盘文件属正常。
