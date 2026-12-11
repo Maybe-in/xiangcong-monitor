@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11 17:40（北京时间）",
+  "generated_at": "2026-12-11 17:50（北京时间）",
   "price_source": "人工录入实测观测点（137 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -212,11 +212,11 @@
     "hazard_stats": [
       [
         "道路结冰",
-        48
+        54
       ],
       [
         "大风",
-        25
+        20
       ],
       [
         "大雾",
@@ -224,7 +224,7 @@
       ],
       [
         "其他",
-        5
+        4
       ],
       [
         "严寒",
@@ -313,6 +313,20 @@
         "risk_score": 6
       },
       {
+        "region": "山西省大同市浑源县",
+        "province": "山西",
+        "city": "省大同",
+        "hazard": "道路结冰",
+        "level": "橙色",
+        "rank": 3,
+        "issuetime": "2026/12/11 17:39",
+        "url": "http://www.nmc.cn/publish/alarm/14022541600000_20261211173900.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
         "region": "山西省大同市灵丘县",
         "province": "山西",
         "city": "省大同",
@@ -380,6 +394,20 @@
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "山西省吕梁市临县",
+        "province": "山西",
+        "city": "省吕梁",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/11 17:44",
+        "url": "http://www.nmc.cn/publish/alarm/14112441600000_20261211174400.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
         "risk_score": 4
       },
       {
@@ -503,34 +531,6 @@
         "rank": 2,
         "issuetime": "2026/12/11 17:01",
         "url": "http://www.nmc.cn/publish/alarm/14092141600000_20261211170100.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "山西省忻州市岢岚县",
-        "province": "山西",
-        "city": "省忻州",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/11 17:18",
-        "url": "http://www.nmc.cn/publish/alarm/14092941600000_20261211171800.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "山西省忻州市忻府区",
-        "province": "山西",
-        "city": "省忻州",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/11 17:36",
-        "url": "http://www.nmc.cn/publish/alarm/14090241600000_20261211173600.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
