@@ -16,3 +16,8 @@ Thumbs.db
 
 # 注意：outputs/ 与 data/ 需要提交入库，
 # 以便 GitHub Actions 每次运行后把报告与历史价格写回仓库。
+
+# 数据不准确的定时任务（2026-12-13 起暂停）：新增落盘数据不再入库。
+# src/sources.py 白名单已从日报/任务页中排除这两个任务；历史已跟踪文件保留不动。
+data/sources/chatgpt_*.json
+data/sources/national_*.json

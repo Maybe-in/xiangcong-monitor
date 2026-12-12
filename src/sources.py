@@ -43,6 +43,13 @@ SOURCES_DIR = os.path.join(ROOT, "data", "sources")
 # 汇总窗口（天）：覆盖「当日 + 前 N-1 天」，防止某个生成任务当天漏跑导致数据缺席
 DEFAULT_WINDOW_DAYS = 3
 
+# 日报纳入的定时任务白名单（2026-12-13 起生效）。
+# 仅纳入数据准确的三份：Gemini 每日香葱行情分析与预测报告(gemini) /
+# grok香葱(grok) / 香葱行情(xiangcong)。
+# chatgpt（香葱行情监测chat gpt）与 national（全国香葱行情监测与泸西县价格预测）
+# 两份数据不准确，自动化任务已暂停，故从日报多源汇总与任务页中排除。
+ALLOWED_SLUGS = {"gemini", "grok", "xiangcong"}
+
 
 def _f(v):
     """宽松转 float，失败返回 None。"""
@@ -153,6 +160,9 @@ def load_sources(window_days: int = DEFAULT_WINDOW_DAYS) -> dict:
     scanned = 0
     for path in sorted(glob.glob(os.path.join(SOURCES_DIR, "*.json"))):
         scanned += 1
+        # 白名单过滤：仅纳入数据准确的三份定时任务，数据不准确的 chatgpt/national 排除
+        if _slug_from_filename(os.path.basename(path)) not in ALLOWED_SLUGS:
+            continue
         one = _read_one(path)
         if not one:
             continue

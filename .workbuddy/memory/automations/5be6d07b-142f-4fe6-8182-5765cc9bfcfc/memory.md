@@ -341,3 +341,10 @@
 - 流水线后台 2m8s 成功，生成 `outputs/香葱行情日报_2026-12-12.html`；天气 16 天/15 观测点（SSL 握手超时重试后降级恢复）、预警 100 条、新发地 41 条（最新 12-11）；红香葱六档中枢 5.05→5.01/5.16/5.21/5.18/4.93/4.52；data/sources 5 任务/23322 报价/36 预测（239 文件）。12-12 四源（chatgpt/grok/national/xiangcong）已落盘，报价较 08:46 轮的 22706 增加 616 条，二次运行有增量价值。
 - 全量校验（merge 前后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/tasks/` 合计 23368 `<tr>` = 23322 报价 + 36 预测 + 10 表头；`outputs/sources.html` 五任务齐全且标注全量展示。
 - 提交日报 `f743c73`；SSH 私钥仍缺失、代理 10809 可用 → 临时 https_tmp remote fetch 到远端 CI `3624ba6` → `git merge --no-ff -X ours FETCH_HEAD` ort 自动合并无冲突，合并提交 `dbbb077` → 复核 PASS → push 成功（3624ba6..dbbb077），远端 main=dbbb077，工作区干净，临时 remote 已移除。日志 run_1212b.log 被 .gitignore 忽略。
+
+## 2026-12-13 00:17（北京时间）执行
+- 流水线后台 48s 成功，生成 `outputs/香葱行情日报_2026-12-13.html`；天气 16 天/15 观测点、预警 100 条、新发地接口 41 条（最新 12-12，「接口全部明细」42 行）。
+- 红香葱六档中枢 5.05 → 5.02/5.18/5.23/5.19/4.87/4.53；data/sources 5 任务/23322 报价/36 预测（扫描 239 文件，均为 12-12 快照，00:15 触发时 12-13 源未落盘）。data/sources 非空、接口未全部失败。
+- 全量校验（merge 前后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/tasks/` 合计 23368 `<tr>` = 23322 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 对齐；sources.html 五任务齐全。
+- 提交日报 `0c93177`。推送通道：SSH 私钥仍缺失、`ssh -T` Permission denied；本地代理端口全不通（10809/7890 等），但 github.com:443 直连 curl 200、git HTTPS + credential manager 可用（无需代理）。走临时 https_tmp remote：fetch 到远端 CI `40b456f`（chore 香葱预测 12-12）→ `git merge --no-ff -X ours FETCH_HEAD` ort 自动合并无冲突（仅 12-12 报告 HTML 远端变更），合并提交 `fcdead9` → 复核 PASS → push 第 1 次遇 21s 连接超时、第 2 次成功（40b456f..fcdead9），远端 main=fcdead9。工作区残留 data/disaster_2026-12-13.json、data/weather_2026-12-13.json（其余定时任务落盘），属正常。
+- 经验：本次无需代理，HTTPS 直连 + Windows credential manager 即可推送；SSH 443 仍不可用。git push 偶发 443 连接超时，有限重试（≤6 次）第 2 次即通。
