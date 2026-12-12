@@ -4,27 +4,27 @@
     "file": "香葱行情日报_2026-12-12.html",
     "red_current": 5.05,
     "black_current": 5.7,
-    "generated_at": "2026-12-12 08:44（北京时间）",
+    "generated_at": "2026-12-12 08:53（北京时间）",
     "task_prices": [
-      {
-        "name": "全国监测",
-        "price": 2.52
-      },
-      {
-        "name": "Gemini",
-        "price": 5.6
-      },
       {
         "name": "ChatGPT",
         "price": 2.52
       },
       {
         "name": "香葱行情",
-        "price": 5.03
+        "price": 5.02
+      },
+      {
+        "name": "全国监测",
+        "price": 2.52
       },
       {
         "name": "grok",
         "price": 5.0
+      },
+      {
+        "name": "Gemini",
+        "price": 5.6
       }
     ]
   },
