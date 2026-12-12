@@ -1368,6 +1368,14 @@
       "price": 5.05,
       "source": "model",
       "note": "模型基准值"
+    },
+    {
+      "date": "2026-12-13",
+      "variety": "红香葱",
+      "market": "云南产地（模型估算）",
+      "price": 5.05,
+      "source": "model",
+      "note": "模型基准值"
     }
   ],
   "spot_quotes": [

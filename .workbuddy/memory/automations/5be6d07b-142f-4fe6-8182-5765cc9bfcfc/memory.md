@@ -336,3 +336,8 @@
 - 全量校验（merge 前后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/sources.html` 五任务齐全且标注全量展示；`outputs/tasks/` 合计 22752 `<tr>` = 22706 报价 + 36 预测 + 10 表头，与 `outputs/data.json` 的 `sources.total_quotes=22706` 对齐。
 - 提交日报 `c6cf611`（28 文件）。推送通道：SSH 私钥仍缺失、`ssh -T` Permission denied，HTTPS 直连 github.com:443 超时（codeload 正常）→ 发现本地代理 `127.0.0.1:10809` 可用（`curl -x` 返回 200），加 `-c http.proxy=http://127.0.0.1:10809` 后 `git ls-remote` 成功。走临时 https_tmp remote：fetch 到远端 CI `84366fd` → `git merge --no-ff -X ours FETCH_HEAD` ort 自动合并无冲突，合并提交 `1927de1` → 复核全量 PASS → push 成功（84366fd..1927de1），HEAD=origin/main=1927de1，工作区干净。
 - 经验：SSH 私钥持续缺失，HTTPS 直连不通但本地代理 10809 可用；后续优先用 `git -c http.proxy=http://127.0.0.1:10809` + 临时 https remote 推送；确认 codeload 可达不代表 github.com 主域可达，需实测代理。
+
+## 2026-12-12 08:55（北京时间）执行（当日第二次）
+- 流水线后台 2m8s 成功，生成 `outputs/香葱行情日报_2026-12-12.html`；天气 16 天/15 观测点（SSL 握手超时重试后降级恢复）、预警 100 条、新发地 41 条（最新 12-11）；红香葱六档中枢 5.05→5.01/5.16/5.21/5.18/4.93/4.52；data/sources 5 任务/23322 报价/36 预测（239 文件）。12-12 四源（chatgpt/grok/national/xiangcong）已落盘，报价较 08:46 轮的 22706 增加 616 条，二次运行有增量价值。
+- 全量校验（merge 前后各一次，均 PASS）：接口明细表 42 `<tr>`；`outputs/tasks/` 合计 23368 `<tr>` = 23322 报价 + 36 预测 + 10 表头；`outputs/sources.html` 五任务齐全且标注全量展示。
+- 提交日报 `f743c73`；SSH 私钥仍缺失、代理 10809 可用 → 临时 https_tmp remote fetch 到远端 CI `3624ba6` → `git merge --no-ff -X ours FETCH_HEAD` ort 自动合并无冲突，合并提交 `dbbb077` → 复核 PASS → push 成功（3624ba6..dbbb077），远端 main=dbbb077，工作区干净，临时 remote 已移除。日志 run_1212b.log 被 .gitignore 忽略。
