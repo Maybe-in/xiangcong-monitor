@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12 18:04（北京时间）",
+  "generated_at": "2026-12-12 18:15（北京时间）",
   "price_source": "人工录入实测观测点（143 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -212,15 +212,15 @@
     "hazard_stats": [
       [
         "道路结冰",
-        60
+        65
       ],
       [
         "大雾",
-        17
+        16
       ],
       [
         "大风",
-        14
+        9
       ],
       [
         "雷电",
@@ -228,7 +228,7 @@
       ],
       [
         "其他",
-        2
+        3
       ],
       [
         "地质灾害",
@@ -236,20 +236,6 @@
       ]
     ],
     "top": [
-      {
-        "region": "山西省大同市",
-        "province": "山西",
-        "city": "省大同",
-        "hazard": "道路结冰",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/12 17:19",
-        "url": "http://www.nmc.cn/publish/alarm/14020041600000_20261212171900.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 6
-      },
       {
         "region": "山西省大同市云州区",
         "province": "山西",
@@ -293,20 +279,6 @@
         "risk_score": 6
       },
       {
-        "region": "山西省大同市灵丘县",
-        "province": "山西",
-        "city": "省大同",
-        "hazard": "道路结冰",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/12 17:21",
-        "url": "http://www.nmc.cn/publish/alarm/14022441600000_20261212172100.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
         "region": "山西省大同市阳高县",
         "province": "山西",
         "city": "省大同",
@@ -319,6 +291,20 @@
         "impact": "运输受阻",
         "is_production_area": false,
         "risk_score": 6
+      },
+      {
+        "region": "山东省",
+        "province": "山东",
+        "city": "省",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/12 18:01",
+        "url": "http://www.nmc.cn/publish/alarm/37000041600000_20261212180215.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": true,
+        "risk_score": 4
       },
       {
         "region": "山东省日照市",
@@ -335,14 +321,14 @@
         "risk_score": 4
       },
       {
-        "region": "山东省济南市平阴县",
+        "region": "山东省泰安市",
         "province": "山东",
-        "city": "省济南",
+        "city": "省泰安",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/12 17:15",
-        "url": "http://www.nmc.cn/publish/alarm/37012441600000_20261212171512.html",
+        "issuetime": "2026/12/12 18:00",
+        "url": "http://www.nmc.cn/publish/alarm/37090041600000_20261212175658.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
@@ -357,20 +343,6 @@
         "rank": 2,
         "issuetime": "2026/12/12 17:26",
         "url": "http://www.nmc.cn/publish/alarm/37011541600000_20261212172709.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
-        "region": "山东省济南市章丘区",
-        "province": "山东",
-        "city": "省济南",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/12 17:20",
-        "url": "http://www.nmc.cn/publish/alarm/37011441600000_20261212170907.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
@@ -419,6 +391,34 @@
         "risk_score": 4
       },
       {
+        "region": "山东省淄博市沂源县",
+        "province": "山东",
+        "city": "省淄博",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/12 17:55",
+        "url": "http://www.nmc.cn/publish/alarm/37032341600000_20261212175822.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "山东省淄博市淄川区",
+        "province": "山东",
+        "city": "省淄博",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/12 18:04",
+        "url": "http://www.nmc.cn/publish/alarm/37030241600000_20261212180517.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": true,
+        "risk_score": 4
+      },
+      {
         "region": "山西省",
         "province": "山西",
         "city": "省",
@@ -427,6 +427,20 @@
         "rank": 2,
         "issuetime": "2026/12/12 17:55",
         "url": "http://www.nmc.cn/publish/alarm/14000041600000_20261212175500.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "山西省临汾市",
+        "province": "山西",
+        "city": "省临汾",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/12 18:04",
+        "url": "http://www.nmc.cn/publish/alarm/14100041600000_20261212180400.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
@@ -483,20 +497,6 @@
         "rank": 2,
         "issuetime": "2026/12/12 17:49",
         "url": "http://www.nmc.cn/publish/alarm/14090041600000_20261212174900.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "山西省忻州市五寨县",
-        "province": "山西",
-        "city": "省忻州",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/12 17:20",
-        "url": "http://www.nmc.cn/publish/alarm/14092841600000_20261212172000.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
