@@ -1,12 +1,12 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12 08:53（北京时间）",
+  "generated_at": "2026-12-12 08:57（北京时间）",
   "price_source": "人工录入实测观测点（143 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
     "d3": {
       "tmax_avg": 20.3,
-      "tmin_avg": 10.2,
+      "tmin_avg": 10.1,
       "precip_total": 0.8,
       "rainy_days": 0,
       "heavy_rain_days": 0,
@@ -59,7 +59,7 @@
     {
       "date": "2026-12-13",
       "tmax": 20.8,
-      "tmin": 10.6,
+      "tmin": 10.3,
       "precip": 0,
       "pop": 2,
       "wind": 28.5,
@@ -69,7 +69,7 @@
     {
       "date": "2026-12-14",
       "tmax": 20.7,
-      "tmin": 10.0,
+      "tmin": 9.9,
       "precip": 0,
       "pop": 8,
       "wind": 32.3,
@@ -79,7 +79,7 @@
     {
       "date": "2026-12-15",
       "tmax": 19.3,
-      "tmin": 10.3,
+      "tmin": 10.1,
       "precip": 0.6,
       "pop": 62,
       "wind": 32.1,
@@ -89,7 +89,7 @@
     {
       "date": "2026-12-16",
       "tmax": 19.2,
-      "tmin": 8.9,
+      "tmin": 9.8,
       "precip": 0.3,
       "pop": 19,
       "wind": 26.0,
@@ -99,7 +99,7 @@
     {
       "date": "2026-12-17",
       "tmax": 19.6,
-      "tmin": 8.7,
+      "tmin": 8.4,
       "precip": 0,
       "pop": 19,
       "wind": 27.9,
@@ -304770,6 +304770,6 @@
     "task_count": 5,
     "window_days": 3,
     "files_scanned": 239,
-    "dir": "c:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
+    "dir": "/home/runner/work/xiangcong-monitor/xiangcong-monitor/data/sources"
   }
 }
