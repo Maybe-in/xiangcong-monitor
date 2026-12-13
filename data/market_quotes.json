@@ -1720,6 +1720,26 @@
       "places": "辽",
       "unit": "元/公斤",
       "source": "xinfadi"
+    },
+    {
+      "item": "大葱",
+      "date": "2026-12-13",
+      "low": 1.2,
+      "high": 2.0,
+      "mid": 1.55,
+      "places": "冀蒙鲁",
+      "unit": "元/公斤",
+      "source": "xinfadi"
+    },
+    {
+      "item": "小葱",
+      "date": "2026-12-13",
+      "low": 6.0,
+      "high": 7.0,
+      "mid": 6.5,
+      "places": "辽",
+      "unit": "元/公斤",
+      "source": "xinfadi"
     }
   ],
   "cnhnb_history": [
