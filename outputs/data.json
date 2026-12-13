@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13 15:56（北京时间）",
+  "generated_at": "2026-12-13 16:06（北京时间）",
   "price_source": "人工录入实测观测点（146 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -211,20 +211,20 @@
     "total": 100,
     "hazard_stats": [
       [
-        "道路结冰",
+        "大风",
         35
       ],
       [
-        "大风",
-        34
-      ],
-      [
-        "暴雪",
-        14
+        "道路结冰",
+        33
       ],
       [
         "海区大风",
-        8
+        12
+      ],
+      [
+        "暴雪",
+        11
       ],
       [
         "大雾",
@@ -232,10 +232,14 @@
       ],
       [
         "低温冰冻",
-        3
+        2
       ],
       [
-        "雷电",
+        "寒潮",
+        1
+      ],
+      [
+        "海上大风",
         1
       ],
       [
@@ -273,48 +277,6 @@
         "risk_score": 6
       },
       {
-        "region": "安徽省阜阳市",
-        "province": "安徽",
-        "city": "省阜阳",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/13 13:50",
-        "url": "http://www.nmc.cn/publish/alarm/34120041600000_20261213135050.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "安徽省阜阳市阜南县",
-        "province": "安徽",
-        "city": "省阜阳",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/13 14:03",
-        "url": "http://www.nmc.cn/publish/alarm/34122541600000_20261213140302.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "四川省凉山彝族自治州会东县",
-        "province": "四川",
-        "city": "省凉山彝族自治州会东",
-        "hazard": "大风",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/13 13:55",
-        "url": "http://www.nmc.cn/publish/alarm/51342641600000_20261213135532.html",
-        "weight": 2,
-        "impact": "设施受损、蒸腾加剧",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
         "region": "四川省凉山彝族自治州宁南县",
         "province": "四川",
         "city": "省凉山彝族自治州宁南",
@@ -325,6 +287,48 @@
         "url": "http://www.nmc.cn/publish/alarm/51342741600000_20261213150901.html",
         "weight": 2,
         "impact": "设施受损、蒸腾加剧",
+        "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "山东省威海市文登区",
+        "province": "山东",
+        "city": "省威海",
+        "hazard": "大风",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/13 16:00",
+        "url": "http://www.nmc.cn/publish/alarm/37100341600000_20261213160001.html",
+        "weight": 2,
+        "impact": "设施受损、蒸腾加剧",
+        "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "山东省威海市荣成市",
+        "province": "山东",
+        "city": "省威海",
+        "hazard": "大风",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/13 16:00",
+        "url": "http://www.nmc.cn/publish/alarm/37108241600000_20261213160220.html",
+        "weight": 2,
+        "impact": "设施受损、蒸腾加剧",
+        "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "山东省枣庄市",
+        "province": "山东",
+        "city": "省枣庄",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/13 15:50",
+        "url": "http://www.nmc.cn/publish/alarm/37040041600000_20261213155512.html",
+        "weight": 2,
+        "impact": "运输受阻",
         "is_production_area": true,
         "risk_score": 4
       },
@@ -413,17 +417,17 @@
         "risk_score": 4
       },
       {
-        "region": "山西省长治市上党区",
-        "province": "山西",
-        "city": "省长治",
-        "hazard": "道路结冰",
+        "region": "山东省青岛市",
+        "province": "山东",
+        "city": "省青岛",
+        "hazard": "大风",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/13 14:09",
-        "url": "http://www.nmc.cn/publish/alarm/14040441600000_20261213140900.html",
+        "issuetime": "2026/12/13 16:00",
+        "url": "http://www.nmc.cn/publish/alarm/37020041600000_20261213155445.html",
         "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
+        "impact": "设施受损、蒸腾加剧",
+        "is_production_area": true,
         "risk_score": 4
       },
       {
@@ -483,20 +487,6 @@
         "risk_score": 4
       },
       {
-        "region": "河南省周口市商水县",
-        "province": "河南",
-        "city": "省周口",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/13 14:05",
-        "url": "http://www.nmc.cn/publish/alarm/41162341600000_20261213140556.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
         "region": "河南省周口市太康县",
         "province": "河南",
         "city": "省周口",
@@ -519,6 +509,20 @@
         "rank": 2,
         "issuetime": "2026/12/13 14:43",
         "url": "http://www.nmc.cn/publish/alarm/41162141600000_20261213144551.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "河南省周口市沈丘县",
+        "province": "河南",
+        "city": "省周口",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/13 14:43",
+        "url": "http://www.nmc.cn/publish/alarm/41162441600000_20261213144105.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
