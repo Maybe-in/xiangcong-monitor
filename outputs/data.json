@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15 01:01（北京时间）",
+  "generated_at": "2026-12-15 01:26（北京时间）",
   "price_source": "人工录入实测观测点（146 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -212,15 +212,15 @@
     "hazard_stats": [
       [
         "暴雪",
-        30
-      ],
-      [
-        "大雾",
-        28
+        37
       ],
       [
         "道路结冰",
-        22
+        27
+      ],
+      [
+        "大雾",
+        18
       ],
       [
         "低温凝冻",
@@ -228,7 +228,7 @@
       ],
       [
         "大风",
-        8
+        6
       ],
       [
         "其他",
@@ -240,6 +240,20 @@
       ]
     ],
     "top": [
+      {
+        "region": "湖北省",
+        "province": "湖北",
+        "city": "省",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 01:12",
+        "url": "http://www.nmc.cn/publish/alarm/42000041600000_20261215011243.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
       {
         "region": "湖北省宜昌市五峰土家族自治县",
         "province": "湖北",
@@ -263,6 +277,20 @@
         "rank": 2,
         "issuetime": "2026/12/14 23:19",
         "url": "http://www.nmc.cn/publish/alarm/42058141600000_20261214231917.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省宜昌市秭归县",
+        "province": "湖北",
+        "city": "省宜昌",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 01:20",
+        "url": "http://www.nmc.cn/publish/alarm/42052741600000_20261215012047.html",
         "weight": 3,
         "impact": "运输中断、设施受压",
         "is_production_area": false,
@@ -367,6 +395,76 @@
         "risk_score": 6
       },
       {
+        "region": "湖北省荆州市",
+        "province": "湖北",
+        "city": "省荆州",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 01:14",
+        "url": "http://www.nmc.cn/publish/alarm/42100041600000_20261215011437.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省荆州市公安县",
+        "province": "湖北",
+        "city": "省荆州",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 01:14",
+        "url": "http://www.nmc.cn/publish/alarm/42102241600000_20261215011442.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省荆州市松滋市",
+        "province": "湖北",
+        "city": "省荆州",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 01:14",
+        "url": "http://www.nmc.cn/publish/alarm/42108741600000_20261215011451.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省荆州市江陵县",
+        "province": "湖北",
+        "city": "省荆州",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 01:14",
+        "url": "http://www.nmc.cn/publish/alarm/42102441600000_20261215011446.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省荆州市荆州区",
+        "province": "湖北",
+        "city": "省荆州",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 01:14",
+        "url": "http://www.nmc.cn/publish/alarm/42100341600000_20261215011440.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
         "region": "湖北省黄冈市",
         "province": "湖北",
         "city": "省黄冈",
@@ -417,104 +515,6 @@
         "rank": 2,
         "issuetime": "2026/12/15 00:57",
         "url": "http://www.nmc.cn/publish/alarm/42112241600000_20261215005735.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "湖北省黄冈市罗田县",
-        "province": "湖北",
-        "city": "省黄冈",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/15 00:59",
-        "url": "http://www.nmc.cn/publish/alarm/42112341600000_20261215005910.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "湖北省黄冈市英山县",
-        "province": "湖北",
-        "city": "省黄冈",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/15 00:59",
-        "url": "http://www.nmc.cn/publish/alarm/42112441600000_20261215005914.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "湖北省黄冈市麻城市",
-        "province": "湖北",
-        "city": "省黄冈",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/15 00:59",
-        "url": "http://www.nmc.cn/publish/alarm/42118141600000_20261215005920.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "湖南省张家界市慈利县",
-        "province": "湖南",
-        "city": "省张家界",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/15 00:10",
-        "url": "http://www.nmc.cn/publish/alarm/43082141600000_20261215001113.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "重庆市县奉节县",
-        "province": "重庆",
-        "city": "市县奉节县",
-        "hazard": "道路结冰",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/15 00:08",
-        "url": "http://www.nmc.cn/publish/alarm/50023641600000_20261215000808.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "陕西省咸阳市彬州市",
-        "province": "陕西",
-        "city": "省咸阳",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/14 22:44",
-        "url": "http://www.nmc.cn/publish/alarm/61048241600000_20261214224411.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "陕西省榆林市定边县",
-        "province": "陕西",
-        "city": "省榆林",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/14 23:01",
-        "url": "http://www.nmc.cn/publish/alarm/61082541600000_20261214230113.html",
         "weight": 3,
         "impact": "运输中断、设施受压",
         "is_production_area": false,
@@ -9934,6 +9934,6 @@
     "task_count": 5,
     "window_days": 3,
     "files_scanned": 250,
-    "dir": "C:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
+    "dir": "/home/runner/work/xiangcong-monitor/xiangcong-monitor/data/sources"
   }
 }
