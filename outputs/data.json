@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15 00:52（北京时间）",
+  "generated_at": "2026-12-15 01:10（北京时间）",
   "price_source": "人工录入实测观测点（146 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -211,24 +211,24 @@
     "total": 100,
     "hazard_stats": [
       [
-        "大雾",
-        31
-      ],
-      [
         "暴雪",
-        23
+        30
       ],
       [
         "道路结冰",
-        23
+        29
+      ],
+      [
+        "大雾",
+        22
       ],
       [
         "低温凝冻",
-        11
+        9
       ],
       [
         "大风",
-        9
+        7
       ],
       [
         "其他",
@@ -367,6 +367,104 @@
         "risk_score": 6
       },
       {
+        "region": "湖北省黄冈市",
+        "province": "湖北",
+        "city": "省黄冈",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 00:59",
+        "url": "http://www.nmc.cn/publish/alarm/42110041600000_20261215005904.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省黄冈市团风县",
+        "province": "湖北",
+        "city": "省黄冈",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 00:59",
+        "url": "http://www.nmc.cn/publish/alarm/42112141600000_20261215005907.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省黄冈市浠水县",
+        "province": "湖北",
+        "city": "省黄冈",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 00:59",
+        "url": "http://www.nmc.cn/publish/alarm/42112541600000_20261215005917.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省黄冈市红安县",
+        "province": "湖北",
+        "city": "省黄冈",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 00:57",
+        "url": "http://www.nmc.cn/publish/alarm/42112241600000_20261215005735.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省黄冈市罗田县",
+        "province": "湖北",
+        "city": "省黄冈",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 00:59",
+        "url": "http://www.nmc.cn/publish/alarm/42112341600000_20261215005910.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省黄冈市英山县",
+        "province": "湖北",
+        "city": "省黄冈",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 00:59",
+        "url": "http://www.nmc.cn/publish/alarm/42112441600000_20261215005914.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
+        "region": "湖北省黄冈市麻城市",
+        "province": "湖北",
+        "city": "省黄冈",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/15 00:59",
+        "url": "http://www.nmc.cn/publish/alarm/42118141600000_20261215005920.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
         "region": "湖南省张家界市慈利县",
         "province": "湖南",
         "city": "省张家界",
@@ -421,104 +519,6 @@
         "impact": "运输中断、设施受压",
         "is_production_area": false,
         "risk_score": 6
-      },
-      {
-        "region": "云南省大理白族自治州大理市",
-        "province": "云南",
-        "city": "省大理白族自治州大理",
-        "hazard": "暴雨",
-        "level": "蓝色",
-        "rank": 1,
-        "issuetime": "2026/12/14 23:37",
-        "url": "http://www.nmc.cn/publish/alarm/53290141600000_20261214233958.html",
-        "weight": 4,
-        "impact": "田间渍涝、采收受阻、损耗与病害风险上升",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
-        "region": "内蒙古自治区",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/14 22:39",
-        "url": "http://www.nmc.cn/publish/alarm/15000041600000_20261214223951.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "内蒙古自治区乌海市",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/14 22:18",
-        "url": "http://www.nmc.cn/publish/alarm/15030041600000_20261214221853.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "内蒙古自治区阿拉善盟",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/14 22:14",
-        "url": "http://www.nmc.cn/publish/alarm/15290041600000_20261214221442.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "内蒙古自治区阿拉善盟阿拉善左旗",
-        "province": "内蒙古",
-        "city": "自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/14 22:27",
-        "url": "http://www.nmc.cn/publish/alarm/15292141600000_20261214222733.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "四川省乐山市峨边县",
-        "province": "四川",
-        "city": "省乐山",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/14 23:13",
-        "url": "http://www.nmc.cn/publish/alarm/51111341600000_20261214231306.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
-        "region": "四川省乐山市峨边县",
-        "province": "四川",
-        "city": "省乐山",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/14 23:09",
-        "url": "http://www.nmc.cn/publish/alarm/51113241600000_20261214230956.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
       }
     ]
   },
