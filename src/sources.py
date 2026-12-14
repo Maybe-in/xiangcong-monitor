@@ -43,12 +43,11 @@ SOURCES_DIR = os.path.join(ROOT, "data", "sources")
 # 汇总窗口（天）：覆盖「当日 + 前 N-1 天」，防止某个生成任务当天漏跑导致数据缺席
 DEFAULT_WINDOW_DAYS = 3
 
-# 日报纳入的定时任务白名单（2026-12-13 起生效）。
-# 仅纳入数据准确的三份：Gemini 每日香葱行情分析与预测报告(gemini) /
-# grok香葱(grok) / 香葱行情(xiangcong)。
-# chatgpt（香葱行情监测chat gpt）与 national（全国香葱行情监测与泸西县价格预测）
-# 两份数据不准确，自动化任务已暂停，故从日报多源汇总与任务页中排除。
-ALLOWED_SLUGS = {"gemini", "grok", "xiangcong"}
+# 日报纳入的定时任务白名单（2026-12-15 恢复为全量 5 份，与 12-12 展示口径一致）。
+# 五份定时任务全部纳入：gemini / chatgpt / national / grok / xiangcong。
+# 说明：2026-12-13 曾临时将 chatgpt/national 排除（当时判定数据不准确），
+# 根据用户要求恢复 GitHub 推送与 12-12 全量展示口径，重新纳入全部五份任务。
+ALLOWED_SLUGS = {"gemini", "chatgpt", "national", "grok", "xiangcong"}
 
 
 def _f(v):
