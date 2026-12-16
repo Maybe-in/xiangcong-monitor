@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16 16:58（北京时间）",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17 00:43（北京时间）",
   "price_source": "人工录入实测观测点（146 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
     "d3": {
-      "tmax_avg": 18.5,
-      "tmin_avg": 8.5,
-      "precip_total": 2.1,
+      "tmax_avg": 15.8,
+      "tmin_avg": 5.5,
+      "precip_total": 2.2,
       "rainy_days": 1,
       "heavy_rain_days": 0,
-      "gale_days": 3,
-      "wind_max": 28.3,
+      "gale_days": 2,
+      "wind_max": 28.5,
       "dominant": "毛毛雨"
     },
     "w1": {
       "tmax_avg": 15.2,
-      "tmin_avg": 5.0,
-      "precip_total": 3.0,
+      "tmin_avg": 4.8,
+      "precip_total": 2.2,
       "rainy_days": 1,
       "heavy_rain_days": 0,
       "gale_days": 5,
-      "wind_max": 28.3,
+      "wind_max": 28.5,
       "dominant": "毛毛雨"
     },
     "h1": {
-      "tmax_avg": 14.8,
-      "tmin_avg": 3.3,
+      "tmax_avg": 14.7,
+      "tmin_avg": 2.5,
       "precip_total": 0,
       "rainy_days": 0,
       "heavy_rain_days": 0,
@@ -36,83 +36,73 @@
     },
     "m1": {
       "tmax_avg": 14.9,
-      "tmin_avg": 4.0,
-      "precip_total": 3.0,
+      "tmin_avg": 3.6,
+      "precip_total": 2.2,
       "rainy_days": 1,
       "heavy_rain_days": 0,
       "gale_days": 8,
-      "wind_max": 28.3,
+      "wind_max": 28.5,
       "dominant": "阴"
     }
   },
   "weather_daily": [
     {
-      "date": "2026-12-16",
-      "tmax": 18.8,
-      "tmin": 9.0,
-      "precip": 0,
-      "pop": 26,
-      "wind": 23.9,
-      "code": 45,
-      "weather": "雾"
-    },
-    {
       "date": "2026-12-17",
-      "tmax": 18.8,
-      "tmin": 8.9,
+      "tmax": 19.1,
+      "tmin": 8.4,
       "precip": 0,
-      "pop": 6,
-      "wind": 28.3,
+      "pop": 2,
+      "wind": 28.5,
       "code": 45,
       "weather": "雾"
     },
     {
       "date": "2026-12-18",
-      "tmax": 17.9,
-      "tmin": 7.6,
-      "precip": 2.1,
-      "pop": 87,
-      "wind": 28.0,
+      "tmax": 18.3,
+      "tmin": 7.1,
+      "precip": 1.4,
+      "pop": 90,
+      "wind": 28.5,
       "code": 53,
       "weather": "毛毛雨"
     },
     {
       "date": "2026-12-19",
-      "tmax": 9.8,
-      "tmin": 1.1,
-      "precip": 0.9,
-      "pop": 54,
-      "wind": 12.7,
+      "tmax": 10.0,
+      "tmin": 1.0,
+      "precip": 0.8,
+      "pop": 45,
+      "wind": 13.7,
       "code": 51,
       "weather": "毛毛雨"
     },
     {
       "date": "2026-12-20",
       "tmax": 11.8,
-      "tmin": 0.5,
+      "tmin": 0.4,
       "precip": 0,
-      "pop": 6,
-      "wind": 11.5,
+      "pop": 4,
+      "wind": 12.2,
       "code": 3,
       "weather": "阴"
     },
     {
       "date": "2026-12-21",
-      "tmax": 14.2,
-      "tmin": 0.9,
+      "tmax": 14.5,
+      "tmin": 1.2,
       "precip": 0,
-      "pop": 8,
-      "wind": 21.7,
+      "pop": 4,
+      "wind": 22.1,
       "code": 3,
       "weather": "阴"
     },
     {
       "date": "2026-12-22",
       "tmax": 15.3,
-      "tmin": 7.2,
+      "tmin": 7.7,
       "precip": 0,
-      "pop": 0,
-      "wind": 24.0,
+      "pop": 4,
+      "wind": 23.7,
       "code": 45,
       "weather": "雾"
     },
@@ -121,7 +111,7 @@
       "tmax": 17.4,
       "tmin": 8.0,
       "precip": 0,
-      "pop": 1,
+      "pop": 0,
       "wind": 17.1,
       "code": 45,
       "weather": "雾"
@@ -131,7 +121,7 @@
       "tmax": 12.9,
       "tmin": 4.4,
       "precip": 0,
-      "pop": 2,
+      "pop": 0,
       "wind": 12.1,
       "code": 45,
       "weather": "雾"
@@ -191,345 +181,347 @@
       "tmax": 11.5,
       "tmin": 1.5,
       "precip": 0,
-      "pop": 8,
+      "pop": 2,
       "wind": 10.7,
       "code": 3,
       "weather": "阴"
     },
     {
       "date": "2026-12-31",
-      "tmax": 13.5,
+      "tmax": 16.2,
       "tmin": 1.8,
       "precip": 0,
-      "pop": 11,
-      "wind": 10.5,
+      "pop": 10,
+      "wind": 21.6,
       "code": 3,
       "weather": "阴"
+    },
+    {
+      "date": "2027-01-01",
+      "tmax": null,
+      "tmin": null,
+      "precip": 0,
+      "pop": 18,
+      "wind": 0,
+      "code": null,
+      "weather": "—"
     }
   ],
   "disaster": {
     "total": 100,
     "hazard_stats": [
       [
+        "大雾",
+        45
+      ],
+      [
         "道路结冰",
-        51
-      ],
-      [
-        "大风",
-        29
-      ],
-      [
-        "道路冰雪",
-        6
-      ],
-      [
-        "霜冻",
-        3
-      ],
-      [
-        "寒冷",
-        3
+        39
       ],
       [
         "低温凝冻",
-        3
+        6
       ],
       [
-        "其他",
+        "大风",
+        4
+      ],
+      [
+        "霜冻",
         2
       ],
       [
-        "暴雨",
-        1
-      ],
-      [
-        "大雾",
-        1
-      ],
-      [
         "雷电",
+        2
+      ],
+      [
+        "寒冷",
+        1
+      ],
+      [
+        "低温",
         1
       ]
     ],
     "top": [
       {
-        "region": "四川省甘孜藏族自治州甘孜县",
-        "province": "四川",
-        "city": "省甘孜藏族自治州甘孜",
-        "hazard": "霜冻",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/16 15:50",
-        "url": "http://www.nmc.cn/publish/alarm/51332841600000_20261216155020.html",
-        "weight": 3,
-        "impact": "叶片冻伤，商品率下降",
-        "is_production_area": true,
-        "risk_score": 9
-      },
-      {
-        "region": "广西壮族自治区贺州市",
-        "province": "广西",
-        "city": "壮族自治",
-        "hazard": "暴雨",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/16 16:08",
-        "url": "http://www.nmc.cn/publish/alarm/45110041600000_20261216161026.html",
-        "weight": 4,
-        "impact": "田间渍涝、采收受阻、损耗与病害风险上升",
-        "is_production_area": true,
-        "risk_score": 8
-      },
-      {
-        "region": "山西省大同市",
-        "province": "山西",
-        "city": "省大同",
+        "region": "湖南省湘西土家族苗族自治州凤凰县",
+        "province": "湖南",
+        "city": "省湘西土家族苗族自治州凤凰",
         "hazard": "道路结冰",
         "level": "橙色",
         "rank": 3,
-        "issuetime": "2026/12/16 16:38",
-        "url": "http://www.nmc.cn/publish/alarm/14020041600000_20261216163800.html",
+        "issuetime": "2026/12/16 21:59",
+        "url": "http://www.nmc.cn/publish/alarm/43312341600000_20261216220024.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
         "risk_score": 6
       },
       {
-        "region": "山西省大同市浑源县",
-        "province": "山西",
-        "city": "省大同",
+        "region": "湖南省湘西土家族苗族自治州龙山县",
+        "province": "湖南",
+        "city": "省湘西土家族苗族自治州龙山",
         "hazard": "道路结冰",
         "level": "橙色",
         "rank": 3,
-        "issuetime": "2026/12/16 16:46",
-        "url": "http://www.nmc.cn/publish/alarm/14022541600000_20261216164600.html",
+        "issuetime": "2026/12/16 22:23",
+        "url": "http://www.nmc.cn/publish/alarm/43313041600000_20261216222403.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
         "risk_score": 6
       },
       {
-        "region": "内蒙古自治区乌兰察布市",
+        "region": "内蒙古自治区巴彦淖尔市五原县",
         "province": "内蒙古",
         "city": "自治",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/16 16:10",
-        "url": "http://www.nmc.cn/publish/alarm/15090041600000_20261216161006.html",
+        "issuetime": "2026/12/16 22:23",
+        "url": "http://www.nmc.cn/publish/alarm/15082141600000_20261216222347.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
         "risk_score": 4
       },
       {
-        "region": "内蒙古自治区乌兰察布市兴和县",
+        "region": "内蒙古自治区巴彦淖尔市杭锦后旗",
         "province": "内蒙古",
         "city": "自治",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/16 16:33",
-        "url": "http://www.nmc.cn/publish/alarm/15092441600000_20261216163312.html",
+        "issuetime": "2026/12/16 22:05",
+        "url": "http://www.nmc.cn/publish/alarm/15082641600000_20261216220559.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
         "risk_score": 4
       },
       {
-        "region": "内蒙古自治区乌兰察布市卓资县",
+        "region": "内蒙古自治区锡林郭勒盟",
         "province": "内蒙古",
         "city": "自治",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/16 16:16",
-        "url": "http://www.nmc.cn/publish/alarm/15092141600000_20261216161640.html",
+        "issuetime": "2026/12/16 22:24",
+        "url": "http://www.nmc.cn/publish/alarm/15250041600000_20261216222447.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
         "risk_score": 4
       },
       {
-        "region": "内蒙古自治区乌兰察布市察哈尔右翼中旗",
+        "region": "内蒙古自治区锡林郭勒盟多伦县",
         "province": "内蒙古",
         "city": "自治",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/16 16:18",
-        "url": "http://www.nmc.cn/publish/alarm/15092741600000_20261216161805.html",
+        "issuetime": "2026/12/16 23:12",
+        "url": "http://www.nmc.cn/publish/alarm/15253141600000_20261216231203.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
         "risk_score": 4
       },
       {
-        "region": "四川省甘孜藏族自治州石渠县",
+        "region": "内蒙古自治区锡林郭勒盟太仆寺旗",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/16 22:42",
+        "url": "http://www.nmc.cn/publish/alarm/15252741600000_20261216224228.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "内蒙古自治区锡林郭勒盟正蓝旗",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/16 22:39",
+        "url": "http://www.nmc.cn/publish/alarm/15253041600000_20261216223929.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "内蒙古自治区锡林郭勒盟正镶白旗",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/16 23:05",
+        "url": "http://www.nmc.cn/publish/alarm/15252941600000_20261216230511.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "内蒙古自治区锡林郭勒盟锡林浩特市",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/16 22:45",
+        "url": "http://www.nmc.cn/publish/alarm/15250241600000_20261216224551.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "内蒙古自治区锡林郭勒盟镶黄旗",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/16 22:42",
+        "url": "http://www.nmc.cn/publish/alarm/15252841600000_20261216224245.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "内蒙古自治区锡林郭勒盟阿巴嘎旗",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/16 23:01",
+        "url": "http://www.nmc.cn/publish/alarm/15252241600000_20261216230135.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "四川省乐山市峨边县",
         "province": "四川",
-        "city": "省甘孜藏族自治州石渠",
+        "city": "省乐山",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/16 15:59",
-        "url": "http://www.nmc.cn/publish/alarm/51333241600000_20261216155904.html",
+        "issuetime": "2026/12/16 22:39",
+        "url": "http://www.nmc.cn/publish/alarm/51111341600000_20261216223956.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
         "risk_score": 4
       },
       {
-        "region": "山西省大同市广灵县",
-        "province": "山西",
-        "city": "省大同",
+        "region": "四川省乐山市峨边县",
+        "province": "四川",
+        "city": "省乐山",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/16 16:46",
-        "url": "http://www.nmc.cn/publish/alarm/14022341600000_20261216164600.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "山西省朔州市",
-        "province": "山西",
-        "city": "省朔州",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/16 16:31",
-        "url": "http://www.nmc.cn/publish/alarm/14060041600000_20261216163100.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "山西省朔州市右玉县",
-        "province": "山西",
-        "city": "省朔州",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/16 16:34",
-        "url": "http://www.nmc.cn/publish/alarm/14062341600000_20261216163400.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "山西省朔州市山阴县",
-        "province": "山西",
-        "city": "省朔州",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/16 16:35",
-        "url": "http://www.nmc.cn/publish/alarm/14062141600000_20261216163500.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "山西省朔州市平鲁区",
-        "province": "山西",
-        "city": "省朔州",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/16 16:41",
-        "url": "http://www.nmc.cn/publish/alarm/14060341600000_20261216164100.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "山西省朔州市应县",
-        "province": "山西",
-        "city": "省朔州",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/16 16:36",
-        "url": "http://www.nmc.cn/publish/alarm/14062241600000_20261216163600.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "山西省朔州市怀仁市",
-        "province": "山西",
-        "city": "省朔州",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/16 16:38",
-        "url": "http://www.nmc.cn/publish/alarm/14068141600000_20261216163800.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "山西省朔州市朔城区",
-        "province": "山西",
-        "city": "省朔州",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/16 16:19",
-        "url": "http://www.nmc.cn/publish/alarm/14060241600000_20261216161900.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "广西壮族自治区柳州市融水县",
-        "province": "广西",
-        "city": "壮族自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/16 16:31",
-        "url": "http://www.nmc.cn/publish/alarm/45022541600000_20261216164138.html",
+        "issuetime": "2026/12/16 22:37",
+        "url": "http://www.nmc.cn/publish/alarm/51113241600000_20261216223753.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
         "risk_score": 4
       },
       {
-        "region": "广西壮族自治区桂林市临桂区",
-        "province": "广西",
-        "city": "壮族自治",
+        "region": "四川省阿坝藏族羌族自治州理县",
+        "province": "四川",
+        "city": "省阿坝藏族羌族自治州理",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/16 16:30",
-        "url": "http://www.nmc.cn/publish/alarm/45031241600000_20261216163022.html",
+        "issuetime": "2026/12/16 22:34",
+        "url": "http://www.nmc.cn/publish/alarm/51322241600000_20261216223400.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
         "risk_score": 4
       },
       {
-        "region": "广西壮族自治区桂林市全州县",
-        "province": "广西",
-        "city": "壮族自治",
+        "region": "四川省阿坝藏族羌族自治州金川县",
+        "province": "四川",
+        "city": "省阿坝藏族羌族自治州金川",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/16 16:40",
-        "url": "http://www.nmc.cn/publish/alarm/45032441600000_20261216164028.html",
+        "issuetime": "2026/12/16 22:00",
+        "url": "http://www.nmc.cn/publish/alarm/51322641600000_20261216220058.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "四川省雅安市汉源县",
+        "province": "四川",
+        "city": "省雅安",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/16 22:31",
+        "url": "http://www.nmc.cn/publish/alarm/51182341600000_20261216223111.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "新疆维吾尔自治区喀什地区伽师县",
+        "province": "新疆",
+        "city": "维吾尔自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/17 00:10",
+        "url": "http://www.nmc.cn/publish/alarm/65312941600000_20261217001036.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "江西省九江市彭泽县",
+        "province": "江西",
+        "city": "省九江",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/16 23:02",
+        "url": "http://www.nmc.cn/publish/alarm/36043041600000_20261216230524.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "江西省九江市瑞昌市",
+        "province": "江西",
+        "city": "省九江",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/16 22:43",
+        "url": "http://www.nmc.cn/publish/alarm/36048141600000_20261216224501.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
         "risk_score": 4
       }
     ]
@@ -537,108 +529,109 @@
   "forecast": {
     "红香葱": {
       "current": 5.05,
-      "ma20": 3.96,
+      "ma20": 3.97,
       "rows": [
         {
           "key": "d3",
           "label": "未来3天",
           "days": 3,
-          "target_date": "2026-12-19",
-          "low": 4.86,
-          "high": 5.42,
-          "center": 5.14,
-          "delta_pct": 1.7,
+          "target_date": "2026-12-20",
+          "low": 4.97,
+          "high": 5.55,
+          "center": 5.26,
+          "delta_pct": 4.2,
           "band_pct": 5.5,
           "confidence": "高",
           "reasons": [
-            "大风(≥8级)3天",
-            "元旦前 13 天，备货需求抬升"
+            "大风(≥8级)2天",
+            "气温较常年偏低2.5℃，生长放缓供给延后",
+            "元旦前 12 天，备货需求抬升"
           ]
         },
         {
           "key": "w1",
           "label": "未来1周",
           "days": 7,
-          "target_date": "2026-12-23",
-          "low": 5.01,
-          "high": 5.71,
-          "center": 5.36,
-          "delta_pct": 6.1,
+          "target_date": "2026-12-24",
+          "low": 5.03,
+          "high": 5.72,
+          "center": 5.38,
+          "delta_pct": 6.4,
           "band_pct": 6.5,
           "confidence": "较高",
           "reasons": [
             "大风(≥8级)5天",
-            "气温较常年偏低3.2℃，生长放缓供给延后",
-            "元旦前 9 天，备货需求抬升"
+            "气温较常年偏低3.1℃，生长放缓供给延后",
+            "元旦前 8 天，备货需求抬升"
           ]
         },
         {
           "key": "h1",
           "label": "未来半月",
           "days": 15,
-          "target_date": "2026-12-31",
-          "low": 4.83,
-          "high": 5.73,
-          "center": 5.28,
-          "delta_pct": 4.6,
+          "target_date": "2027-01-01",
+          "low": 4.85,
+          "high": 5.75,
+          "center": 5.3,
+          "delta_pct": 4.9,
           "band_pct": 8.5,
           "confidence": "中",
           "reasons": [
             "大风(≥8级)8天",
             "气温较常年偏低3.4℃，生长放缓供给延后",
-            "元旦前 1 天，备货需求抬升"
+            "元旦前 0 天，备货需求抬升"
           ]
         },
         {
           "key": "m1",
           "label": "未来1月",
           "days": 30,
-          "target_date": "2027-01-15",
-          "low": 4.7,
-          "high": 5.81,
-          "center": 5.25,
-          "delta_pct": 4.0,
+          "target_date": "2027-01-16",
+          "low": 4.72,
+          "high": 5.83,
+          "center": 5.27,
+          "delta_pct": 4.4,
           "band_pct": 10.5,
           "confidence": "中低",
           "reasons": [
             "大风(≥8级)8天",
-            "气温较常年偏低3.5℃，生长放缓供给延后",
+            "气温较常年偏低3.4℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
-            "春节（丁未羊年）前 22 天，备货需求抬升"
+            "春节（丁未羊年）前 21 天，备货需求抬升"
           ]
         },
         {
           "key": "m2",
           "label": "未来2月",
           "days": 60,
-          "target_date": "2027-02-14",
-          "low": 4.11,
-          "high": 5.39,
-          "center": 4.75,
-          "delta_pct": -6.0,
+          "target_date": "2027-02-15",
+          "low": 4.07,
+          "high": 5.34,
+          "center": 4.71,
+          "delta_pct": -6.8,
           "band_pct": 13.5,
           "confidence": "低",
           "reasons": [
             "大风(≥8级)8天",
-            "气温较常年偏低3.5℃，生长放缓供给延后",
+            "气温较常年偏低3.4℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
-            "春节（丁未羊年）后 8 天，备货需求渐退"
+            "春节（丁未羊年）后 9 天，备货需求渐退"
           ]
         },
         {
           "key": "m3",
           "label": "未来3月",
           "days": 90,
-          "target_date": "2027-03-16",
-          "low": 3.83,
-          "high": 5.34,
-          "center": 4.58,
-          "delta_pct": -9.2,
+          "target_date": "2027-03-17",
+          "low": 3.85,
+          "high": 5.37,
+          "center": 4.61,
+          "delta_pct": -8.6,
           "band_pct": 16.5,
           "confidence": "低（情景推演）",
           "reasons": [
             "大风(≥8级)8天",
-            "气温较常年偏低3.5℃，生长放缓供给延后",
+            "气温较常年偏低3.4℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）"
           ]
         }
@@ -646,108 +639,109 @@
     },
     "黑葱": {
       "current": 5.7,
-      "ma20": 4.07,
+      "ma20": 4.15,
       "rows": [
         {
           "key": "d3",
           "label": "未来3天",
           "days": 3,
-          "target_date": "2026-12-19",
-          "low": 5.46,
-          "high": 6.1,
-          "center": 5.78,
-          "delta_pct": 1.4,
+          "target_date": "2026-12-20",
+          "low": 5.6,
+          "high": 6.25,
+          "center": 5.92,
+          "delta_pct": 3.9,
           "band_pct": 5.5,
           "confidence": "高",
           "reasons": [
-            "大风(≥8级)3天",
-            "元旦前 13 天，备货需求抬升"
+            "大风(≥8级)2天",
+            "气温较常年偏低2.5℃，生长放缓供给延后",
+            "元旦前 12 天，备货需求抬升"
           ]
         },
         {
           "key": "w1",
           "label": "未来1周",
           "days": 7,
-          "target_date": "2026-12-23",
-          "low": 5.61,
-          "high": 6.39,
-          "center": 6.0,
-          "delta_pct": 5.2,
+          "target_date": "2026-12-24",
+          "low": 5.63,
+          "high": 6.41,
+          "center": 6.02,
+          "delta_pct": 5.6,
           "band_pct": 6.5,
           "confidence": "较高",
           "reasons": [
             "大风(≥8级)5天",
-            "气温较常年偏低3.2℃，生长放缓供给延后",
-            "元旦前 9 天，备货需求抬升"
+            "气温较常年偏低3.1℃，生长放缓供给延后",
+            "元旦前 8 天，备货需求抬升"
           ]
         },
         {
           "key": "h1",
           "label": "未来半月",
           "days": 15,
-          "target_date": "2026-12-31",
-          "low": 5.35,
-          "high": 6.34,
-          "center": 5.84,
-          "delta_pct": 2.5,
+          "target_date": "2027-01-01",
+          "low": 5.38,
+          "high": 6.38,
+          "center": 5.88,
+          "delta_pct": 3.2,
           "band_pct": 8.5,
           "confidence": "中",
           "reasons": [
             "大风(≥8级)8天",
             "气温较常年偏低3.4℃，生长放缓供给延后",
-            "元旦前 1 天，备货需求抬升"
+            "元旦前 0 天，备货需求抬升"
           ]
         },
         {
           "key": "m1",
           "label": "未来1月",
           "days": 30,
-          "target_date": "2027-01-15",
-          "low": 5.17,
-          "high": 6.38,
-          "center": 5.77,
-          "delta_pct": 1.3,
+          "target_date": "2027-01-16",
+          "low": 5.21,
+          "high": 6.43,
+          "center": 5.82,
+          "delta_pct": 2.1,
           "band_pct": 10.5,
           "confidence": "中低",
           "reasons": [
             "大风(≥8级)8天",
-            "气温较常年偏低3.5℃，生长放缓供给延后",
+            "气温较常年偏低3.4℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
-            "春节（丁未羊年）前 22 天，备货需求抬升"
+            "春节（丁未羊年）前 21 天，备货需求抬升"
           ]
         },
         {
           "key": "m2",
           "label": "未来2月",
           "days": 60,
-          "target_date": "2027-02-14",
-          "low": 4.51,
-          "high": 5.92,
-          "center": 5.22,
-          "delta_pct": -8.4,
+          "target_date": "2027-02-15",
+          "low": 4.49,
+          "high": 5.89,
+          "center": 5.19,
+          "delta_pct": -8.9,
           "band_pct": 13.5,
           "confidence": "低",
           "reasons": [
             "大风(≥8级)8天",
-            "气温较常年偏低3.5℃，生长放缓供给延后",
+            "气温较常年偏低3.4℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
-            "春节（丁未羊年）后 8 天，备货需求渐退"
+            "春节（丁未羊年）后 9 天，备货需求渐退"
           ]
         },
         {
           "key": "m3",
           "label": "未来3月",
           "days": 90,
-          "target_date": "2027-03-16",
-          "low": 4.21,
-          "high": 5.87,
-          "center": 5.04,
-          "delta_pct": -11.6,
+          "target_date": "2027-03-17",
+          "low": 4.25,
+          "high": 5.93,
+          "center": 5.09,
+          "delta_pct": -10.7,
           "band_pct": 16.5,
           "confidence": "低（情景推演）",
           "reasons": [
             "大风(≥8级)8天",
-            "气温较常年偏低3.5℃，生长放缓供给延后",
+            "气温较常年偏低3.4℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）"
           ]
         }
@@ -1172,10 +1166,10 @@
       {
         "task": "香葱行情监测chat gpt",
         "task_id": "0a26a286-95dc-4caf-b14a-c4344b691c9b",
-        "date": "2026-12-16",
-        "generated_at": "2026-12-16 00:09",
+        "date": "2026-12-17",
+        "generated_at": "2026-12-17 00:37",
         "market_scope": "全国 / 云南 / 红河州 / 泸西县",
-        "file": "chatgpt_2026-12-16.json",
+        "file": "chatgpt_2026-12-17.json",
         "quotes": [
           {
             "date": "2025-12-29",
@@ -3971,22 +3965,529 @@
             "mid": 4.5,
             "source": "本报告估算（反推法）",
             "note": "估算值：由销地价扣除分级/包装/冷链/运输成本反推，非实测成交价"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "云南红河泸西县",
+            "province": "云南",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.52,
+            "high": 2.52,
+            "mid": 2.52,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "当日有效报价1.26元/斤×2；涨跌0.0；通货·大量上市"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "云南红河泸西县",
+            "province": "云南",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.18,
+            "high": 2.18,
+            "mid": 2.18,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；大量上市；今日涨跌0.0"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "河南平顶山汝州市",
+            "province": "河南",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 1.84,
+            "high": 1.84,
+            "mid": 1.84,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；大量上市；今日涨跌0.0"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "河南焦作武陟县",
+            "province": "河南",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 1.88,
+            "high": 1.88,
+            "mid": 1.88,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "河北邯郸永年区",
+            "province": "河北",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.32,
+            "high": 2.32,
+            "mid": 2.32,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；大量上市；今日涨跌0.0"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "广西柳州柳江区",
+            "province": "广西",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 3.38,
+            "high": 3.38,
+            "mid": 3.38,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "河北邯郸永年区",
+            "province": "河北",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.58,
+            "high": 2.58,
+            "mid": 2.58,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；大量上市；今日涨跌0.0"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "河南焦作武陟县",
+            "province": "河南",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.54,
+            "high": 2.54,
+            "mid": 2.54,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "江苏盐城大丰区",
+            "province": "江苏",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 3.12,
+            "high": 3.12,
+            "mid": 3.12,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "河南平顶山汝州市",
+            "province": "河南",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.2,
+            "high": 2.2,
+            "mid": 2.2,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；大量上市；今日涨跌0.0"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "山东临沂郯城县",
+            "province": "山东",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.84,
+            "high": 2.84,
+            "mid": 2.84,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "山东临沂郯城县",
+            "province": "山东",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.2,
+            "high": 2.2,
+            "mid": 2.2,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "广西柳州柳江区",
+            "province": "广西",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.92,
+            "high": 2.92,
+            "mid": 2.92,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "河北唐山滦南县",
+            "province": "河北",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.14,
+            "high": 2.14,
+            "mid": 2.14,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "河北唐山滦南县",
+            "province": "河北",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.8,
+            "high": 2.8,
+            "mid": 2.8,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "云南大理宾川县",
+            "province": "云南",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.74,
+            "high": 2.74,
+            "mid": 2.74,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "广东湛江徐闻县",
+            "province": "广东",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.96,
+            "high": 2.96,
+            "mid": 2.96,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "江苏盐城大丰区",
+            "province": "江苏",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.66,
+            "high": 2.66,
+            "mid": 2.66,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "云南大理宾川县",
+            "province": "云南",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 3.08,
+            "high": 3.08,
+            "mid": 3.08,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "广东湛江徐闻县",
+            "province": "广东",
+            "price_type": "产地货源价",
+            "unit": "元/公斤",
+            "low": 2.92,
+            "high": 2.92,
+            "mid": 2.92,
+            "source": "一亩田全国行情（今日8:00）",
+            "note": "元/斤×2；"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "北京京丰岳各庄",
+            "province": "全国",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 12.0,
+            "high": 12.0,
+            "mid": 12.0,
+            "source": "一亩田全国行情（本周均价）",
+            "note": "5-7元/斤"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "新疆乌鲁木齐北园春",
+            "province": "全国",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 7.5,
+            "high": 7.5,
+            "mid": 7.5,
+            "source": "一亩田全国行情（本周均价）",
+            "note": "3.25-4.25元/斤"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "河南郑州万邦国际",
+            "province": "全国",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 8.4,
+            "high": 8.4,
+            "mid": 8.4,
+            "source": "一亩田全国行情（本周均价）",
+            "note": "3.9-4.5元/斤，云南产"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "湖北武汉白沙洲",
+            "province": "全国",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 7.4,
+            "high": 7.4,
+            "mid": 7.4,
+            "source": "一亩田全国行情（本周均价）",
+            "note": "3.5-3.9元/斤"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "北京新发地",
+            "province": "全国",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 6.5,
+            "high": 6.5,
+            "mid": 6.5,
+            "source": "一亩田全国行情（本周均价）",
+            "note": "3-3.5元/斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "云南产地(地头中位)",
+            "province": "云南",
+            "price_type": "产地地头价",
+            "unit": "元/公斤",
+            "low": 1.41,
+            "high": 1.41,
+            "mid": 1.41,
+            "source": "云南蔬菜地头价日报",
+            "note": "12-16 14:49；元/斤×2；地头价=产地通货中位；信号:正常走量"
+          },
+          {
+            "date": "2026-12-15",
+            "item": "香葱",
+            "market": "昆明王旗营蔬菜批发市场",
+            "province": "云南",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 1.6,
+            "high": 1.6,
+            "mid": 1.6,
+            "source": "云南蔬菜地头价日报(批发行情日12-15)",
+            "note": "元/斤×2；地头/批发偏离-11.9%"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "云南产地(地头中位)",
+            "province": "云南",
+            "price_type": "产地地头价",
+            "unit": "元/公斤",
+            "low": 0.99,
+            "high": 0.99,
+            "mid": 0.99,
+            "source": "云南蔬菜地头价日报",
+            "note": "12-16 14:49；元/斤×2；地头价=产地通货中位；信号:货多压价"
+          },
+          {
+            "date": "2026-12-15",
+            "item": "香葱",
+            "market": "昆明王旗营蔬菜批发市场",
+            "province": "云南",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 2.8,
+            "high": 2.8,
+            "mid": 2.8,
+            "source": "云南蔬菜地头价日报(批发行情日12-15)",
+            "note": "元/斤×2；地头/批发偏离-64.6%"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "云南产地(地头中位)",
+            "province": "云南",
+            "price_type": "产地地头价",
+            "unit": "元/公斤",
+            "low": 1.81,
+            "high": 1.81,
+            "mid": 1.81,
+            "source": "云南蔬菜地头价日报",
+            "note": "12-16 14:49；元/斤×2；地头价=产地通货中位；信号:正常走量"
+          },
+          {
+            "date": "2026-12-15",
+            "item": "香葱",
+            "market": "昆明王旗营蔬菜批发市场",
+            "province": "云南",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 1.75,
+            "high": 1.75,
+            "mid": 1.75,
+            "source": "云南蔬菜地头价日报(批发行情日12-15)",
+            "note": "元/斤×2；地头/批发偏离2.9%"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "云南产地(地头中位)",
+            "province": "云南",
+            "price_type": "产地地头价",
+            "unit": "元/公斤",
+            "low": 1.28,
+            "high": 1.28,
+            "mid": 1.28,
+            "source": "云南蔬菜地头价日报",
+            "note": "12-16 14:49；元/斤×2；地头价=产地通货中位；信号:货多压价"
+          },
+          {
+            "date": "2026-12-15",
+            "item": "香葱",
+            "market": "昆明王旗营蔬菜批发市场",
+            "province": "云南",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 2.15,
+            "high": 2.15,
+            "mid": 2.15,
+            "source": "云南蔬菜地头价日报(批发行情日12-15)",
+            "note": "元/斤×2；地头/批发偏离-40.5%"
+          },
+          {
+            "date": "2026-12-06",
+            "item": "香葱",
+            "market": "昆明王旗营蔬菜批发市场",
+            "province": "云南",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 3.0,
+            "high": 3.0,
+            "mid": 3.0,
+            "source": "昆明市农业农村局",
+            "note": "官方价3.00元/公斤；前一日交易量30吨；综合均价5.19总吨位3026"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "北京新发地农产品批发市场",
+            "province": "北京",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 6.5,
+            "high": 6.5,
+            "mid": 6.5,
+            "source": "北京新发地蔬菜批发市场",
+            "note": "3.0-3.5元/斤，元/斤×2"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "北京新发地农产品批发市场",
+            "province": "北京",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 9.0,
+            "high": 9.0,
+            "mid": 9.0,
+            "source": "北京新发地蔬菜批发市场",
+            "note": "4.3-4.7元/斤，元/斤×2"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "北京新发地农产品批发市场",
+            "province": "北京",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 1.8,
+            "high": 1.8,
+            "mid": 1.8,
+            "source": "北京新发地蔬菜批发市场",
+            "note": "0.8-1.0元/斤，元/斤×2"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "北京高校联采中心",
+            "province": "北京",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 7.94,
+            "high": 7.94,
+            "mid": 7.94,
+            "source": "北京高校联采中心",
+            "note": "12-16 3.97元/斤×2；12-14/15为2.97，跳涨"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "泸西县产地(地头估算)",
+            "province": "云南",
+            "price_type": "产地地头价",
+            "unit": "元/公斤",
+            "low": 3.8,
+            "high": 5.2,
+            "mid": 4.5,
+            "source": "本报告估算（反推法）",
+            "note": "估算值：由销地价扣除分级/包装/冷链/运输成本反推，非实测成交价"
           }
         ],
         "forecasts": [
           {
             "horizon": "未来3天",
-            "target_date": "2026-12-16",
+            "target_date": "2026-12-17",
             "item": "香葱",
-            "center": 2.58,
+            "center": 2.56,
             "low": 2.44,
-            "high": 2.74,
-            "delta_pct": 2.4,
+            "high": 2.7,
+            "delta_pct": 1.6,
             "confidence": "中"
           },
           {
             "horizon": "未来7天",
-            "target_date": "2026-12-16",
+            "target_date": "2026-12-17",
             "item": "香葱",
             "center": 2.64,
             "low": 2.4,
@@ -3996,37 +4497,37 @@
           },
           {
             "horizon": "未来15天",
-            "target_date": "2026-12-16",
+            "target_date": "2026-12-17",
             "item": "香葱",
-            "center": 2.7,
-            "low": 2.32,
-            "high": 3.02,
-            "delta_pct": 7.1,
+            "center": 2.72,
+            "low": 2.34,
+            "high": 3.04,
+            "delta_pct": 7.9,
             "confidence": "中低"
           },
           {
             "horizon": "未来1个月",
-            "target_date": "2026-12-16",
+            "target_date": "2026-12-17",
             "item": "香葱",
-            "center": 2.76,
-            "low": 2.22,
-            "high": 3.16,
-            "delta_pct": 9.5,
+            "center": 2.78,
+            "low": 2.24,
+            "high": 3.18,
+            "delta_pct": 10.3,
             "confidence": "中低"
           },
           {
             "horizon": "未来2个月",
-            "target_date": "2026-12-16",
+            "target_date": "2026-12-17",
             "item": "香葱",
-            "center": 2.6,
-            "low": 2.08,
+            "center": 2.62,
+            "low": 2.1,
             "high": 3.2,
-            "delta_pct": 3.2,
+            "delta_pct": 4.0,
             "confidence": "低"
           },
           {
             "horizon": "未来3个月",
-            "target_date": "2026-12-16",
+            "target_date": "2026-12-17",
             "item": "香葱",
             "center": 2.48,
             "low": 1.96,
@@ -4035,15 +4536,15 @@
             "confidence": "低"
           }
         ],
-        "summary": "第2期：全国批发样本均价5.55元/公斤(12-05,n=41,同比-29.4%连续弱势)；泸西产地小葱1.26元/斤=2.52元/公斤(12-15最近有效价,同比-3.8%,涨跌0.0)。本期最重要变化：泸西县12/16-18寒潮提示(降10-12℃、18夜霜冻)，风险窗口较昨日提前约3天；六档预测短期受寒潮采收受阻支撑偏稳偏强，中长期节后回落风险上升。泸西当日独立公开报价未发布，已用最近有效价并标注；分级挂牌与地头反推价均标注估算/非成交价。"
+        "summary": "第3期：泸西小葱产地1.26元/斤=2.52元/公斤(12-17当日8:00报价，涨跌0.0，连续3日持平，同比-3.8%)；全国批发样本均价5.55元/公斤(12-05,n=41,同比-29.4%)；云南产地小葱地头价2.82元/公斤(12-16)。本期关键变化：①泸西当日独立报价恢复更新且持平，价格稳定性高于上期预期；②最新CMA预报12/19-20骤降至9/0℃、7/1℃，较上期更冷，但截至12-17 00:37无成灾证据；③红河州官方12月风险预测点名泸西低温雨雪冰冻防范；④全国28种蔬菜12-16日环比+2.0%企稳。六档预测中枢2.56/2.64/2.72/2.78/2.62/2.48元/公斤，短期震荡偏稳偏强、中长期节后回落；全部估算/预测值已标注。"
       },
       {
         "task": "香葱行情",
         "task_id": "376dffed-c5e4-4904-a77a-29193947212a",
-        "date": "2026-12-16",
-        "generated_at": "2026-12-16 00:10",
+        "date": "2026-12-17",
+        "generated_at": "2026-12-17 00:37",
         "market_scope": "全国 / 云南 / 泸西县（红河州）",
-        "file": "xiangcong_2026-12-16.json",
+        "file": "xiangcong_2026-12-17.json",
         "quotes": [
           {
             "date": "2026-12-07",
@@ -6072,142 +6573,259 @@
             "mid": 2.2,
             "source": "一亩田天机大数据",
             "note": "红葱/白葱1.00-1.20元/斤×2"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "安顺市重点农产品批发市场",
+            "province": "贵州",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 7.0,
+            "high": 7.0,
+            "mid": 7.0,
+            "source": "地市发改委/农业农村局价格监测",
+            "note": "小葱(新鲜一级)3.50元/斤×2=7.00元/公斤;2026年12月第三周批发价"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "铜仁市重点农产品批发市场",
+            "province": "贵州",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 11.0,
+            "high": 11.0,
+            "mid": 11.0,
+            "source": "地市发改委/农业农村局价格监测",
+            "note": "小葱(新鲜一级)5.50元/斤×2=11.00元/公斤;低温冻雨区,价格偏高"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "宁夏四季鲜农副产品批发市场",
+            "province": "宁夏",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 2.2,
+            "high": 2.6,
+            "mid": 2.4,
+            "source": "宁夏发改委价格监测中心",
+            "note": "白葱1.10-1.30元/500g×2=2.20-2.60元/公斤;非净重参考价,较昨日持平"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "大葱",
+            "market": "吴忠市鑫鲜农产品批发市场",
+            "province": "宁夏",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 2.2,
+            "high": 2.2,
+            "mid": 2.2,
+            "source": "宁夏发改委价格监测中心",
+            "note": "大葱1.10元/斤×2=2.20元/公斤;大葱口径,非香葱,仅作葱类参考"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "大葱",
+            "market": "宁夏海吉星农产品批发市场",
+            "province": "宁夏",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 1.8,
+            "high": 1.8,
+            "mid": 1.8,
+            "source": "宁夏发改委价格监测中心",
+            "note": "大葱0.90元/斤×2=1.80元/公斤;大葱口径,非香葱,仅作参考"
+          },
+          {
+            "date": "2026-12-06",
+            "item": "香葱",
+            "market": "昆明王旗营蔬菜批发市场",
+            "province": "云南",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 3.0,
+            "high": 3.0,
+            "mid": 3.0,
+            "source": "昆明市农业农村局(王旗营市场)",
+            "note": "小葱3.00元/公斤,前一日交易量30吨;云南产地近销地参考"
+          },
+          {
+            "date": "2026-12-04",
+            "item": "香葱",
+            "market": "两湖绿谷物流股份有限公司",
+            "province": "湖北",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 6.0,
+            "high": 6.0,
+            "mid": 6.0,
+            "source": "农业农村部信息中心(证券之星转载)",
+            "note": "小葱单项批发均价6.00元/公斤;数据日期2026-12-04"
+          },
+          {
+            "date": "2026-12-04",
+            "item": "香葱",
+            "market": "中国科学技术大学饮食服务集团",
+            "province": "安徽",
+            "price_type": "零售价",
+            "unit": "元/公斤",
+            "low": 7.0,
+            "high": 7.0,
+            "mid": 7.0,
+            "source": "中国科大饮食服务集团蔬菜价格信息(第7757期)",
+            "note": "小香葱3.50元/斤×2=7.00元/公斤;高校食堂采购价,非批发口径,仅作终端零售参考"
+          },
+          {
+            "date": "2026-12-17",
+            "item": "香葱",
+            "market": "云南红河泸西县",
+            "province": "云南",
+            "price_type": "产地收购价",
+            "unit": "元/公斤",
+            "low": 2.52,
+            "high": 2.52,
+            "mid": 2.52,
+            "source": "估算(基于2026-12-15一亩田1.26元/斤锚点+霜冻支撑)",
+            "note": "估算值:小葱1.26元/斤×2=2.52元/公斤持平;16-18日寒潮霜冻前暂无新挂牌,按上期锚点沿用"
           }
         ],
         "forecasts": [
           {
             "horizon": "未来3天",
-            "target_date": "2026-12-19",
+            "target_date": "2026-12-20",
             "item": "香葱(泸西产地)",
-            "center": 2.62,
-            "low": 2.46,
-            "high": 2.78,
-            "delta_pct": 4.0,
+            "center": 2.68,
+            "low": 2.49,
+            "high": 2.87,
+            "delta_pct": 6.3,
             "confidence": "高"
           },
           {
             "horizon": "未来3天",
-            "target_date": "2026-12-19",
+            "target_date": "2026-12-20",
             "item": "香葱(全国销地批发)",
-            "center": 6.2,
-            "low": 5.83,
-            "high": 6.57,
-            "delta_pct": 5.4,
+            "center": 6.35,
+            "low": 5.91,
+            "high": 6.79,
+            "delta_pct": 8.0,
             "confidence": "高"
           },
           {
             "horizon": "未来7天",
-            "target_date": "2026-12-23",
+            "target_date": "2026-12-24",
             "item": "香葱(泸西产地)",
-            "center": 2.72,
-            "low": 2.42,
-            "high": 3.02,
-            "delta_pct": 7.9,
+            "center": 2.82,
+            "low": 2.45,
+            "high": 3.19,
+            "delta_pct": 11.9,
             "confidence": "中高"
           },
           {
             "horizon": "未来7天",
-            "target_date": "2026-12-23",
+            "target_date": "2026-12-24",
             "item": "香葱(全国销地批发)",
-            "center": 6.48,
-            "low": 5.77,
-            "high": 7.19,
-            "delta_pct": 10.2,
+            "center": 6.62,
+            "low": 5.76,
+            "high": 7.48,
+            "delta_pct": 12.6,
             "confidence": "中高"
           },
           {
             "horizon": "未来15天",
-            "target_date": "2026-12-31",
+            "target_date": "2027-01-01",
             "item": "香葱(泸西产地)",
-            "center": 2.83,
-            "low": 2.35,
-            "high": 3.31,
-            "delta_pct": 12.3,
+            "center": 2.95,
+            "low": 2.39,
+            "high": 3.51,
+            "delta_pct": 17.1,
             "confidence": "中"
           },
           {
             "horizon": "未来15天",
-            "target_date": "2026-12-31",
+            "target_date": "2027-01-01",
             "item": "香葱(全国销地批发)",
-            "center": 6.82,
-            "low": 5.66,
-            "high": 7.98,
-            "delta_pct": 16.0,
+            "center": 7.0,
+            "low": 5.67,
+            "high": 8.33,
+            "delta_pct": 19.0,
             "confidence": "中"
           },
           {
             "horizon": "未来1个月",
-            "target_date": "2027-01-16",
+            "target_date": "2027-01-17",
             "item": "香葱(泸西产地)",
-            "center": 2.9,
-            "low": 2.2,
-            "high": 3.6,
-            "delta_pct": 15.1,
+            "center": 3.02,
+            "low": 2.3,
+            "high": 3.74,
+            "delta_pct": 19.8,
             "confidence": "中"
           },
           {
             "horizon": "未来1个月",
-            "target_date": "2027-01-16",
+            "target_date": "2027-01-17",
             "item": "香葱(全国销地批发)",
-            "center": 7.1,
-            "low": 5.4,
-            "high": 8.8,
-            "delta_pct": 20.7,
+            "center": 7.28,
+            "low": 5.53,
+            "high": 9.03,
+            "delta_pct": 23.8,
             "confidence": "中"
           },
           {
             "horizon": "未来2个月",
-            "target_date": "2027-02-16",
+            "target_date": "2027-02-17",
             "item": "香葱(泸西产地)",
-            "center": 2.58,
-            "low": 2.22,
-            "high": 2.94,
-            "delta_pct": 2.4,
+            "center": 2.66,
+            "low": 2.29,
+            "high": 3.03,
+            "delta_pct": 5.6,
             "confidence": "中低"
           },
           {
             "horizon": "未来2个月",
-            "target_date": "2027-02-16",
+            "target_date": "2027-02-17",
             "item": "香葱(全国销地批发)",
-            "center": 6.05,
-            "low": 5.2,
-            "high": 6.9,
-            "delta_pct": 2.9,
+            "center": 6.32,
+            "low": 5.44,
+            "high": 7.2,
+            "delta_pct": 7.5,
             "confidence": "中低"
           },
           {
             "horizon": "未来3个月",
-            "target_date": "2027-03-16",
+            "target_date": "2027-03-17",
             "item": "香葱(泸西产地)",
-            "center": 2.4,
-            "low": 2.16,
-            "high": 2.64,
-            "delta_pct": -4.8,
+            "center": 2.42,
+            "low": 2.18,
+            "high": 2.66,
+            "delta_pct": -4.0,
             "confidence": "低"
           },
           {
             "horizon": "未来3个月",
-            "target_date": "2027-03-16",
+            "target_date": "2027-03-17",
             "item": "香葱(全国销地批发)",
-            "center": 5.42,
-            "low": 4.88,
-            "high": 5.96,
-            "delta_pct": -7.8,
+            "center": 5.52,
+            "low": 4.97,
+            "high": 6.07,
+            "delta_pct": -6.1,
             "confidence": "低"
           }
         ],
-        "summary": "截至2026-12-16,全国44家主要批发市场小葱批发均价5.88元/公斤(12-07完整快照,区间2.4-15.0),最新单点:九江琵琶湖12-15报6.40、合肥周谷堆12-12报6.50;苏州南环桥12-11周报香葱均价6.13元/公斤、周环比+57.1%,低温供货偏紧信号明确。泸西产地一亩田小葱1.26元/斤(2.52元/公斤)持平、四季葱1.09元/斤,精品规格货挂牌3.5-4.5元/斤,仍处10-21阶段高点3.08回落后的震荡区间。中央气象台12-15 18时续发暴雪黄色+低温蓝色预警,17-19日还有新一轮大范围低温雨雪冰冻且与前期落区高度重叠,中东部气温偏低5-7℃;泸西12-19/20将降至0-2℃附近,霜冻风险中高,短期供给收紧支撑葱价。市面常见品种以四季小葱(国标GB/T 23967-2009香葱主原料)为主,另有红葱/黑葱/铁杆葱/德国米葱/兴葱21等;全国主产省为山东、江苏、云南、四川、河北、河南、辽宁、浙江、甘肃、广东等,泸西小香葱种植超40万亩。预测呈'先扬后抑':泸西元旦至春节前(1月)见高约2.90元/公斤(+15.1%),春季供应恢复后3月回落至约2.40元/公斤(-4.8%)。"
+        "summary": "截至2026-12-17，全国44家主要批发市场小葱完整快照(12-07)均价5.88元/公斤(区间2.4-15.0)；本期新增12-16多地实价：贵州安顺小葱7.00元/公斤、铜仁小葱11.00元/公斤(低温冻雨区高价)，宁夏四季鲜白葱2.20-2.60元/公斤、昆明王旗营小葱3.00元/公斤，区域价差因雨雪冰冻进一步拉大；12-16农产品批发价格200指数117.41(+0.51点)，28种蔬菜均价4.62元/公斤(+2.0%)。泸西产地基准维持2.52元/公斤(1.26元/斤)，中央气象台12-16 06时继续发布低温蓝色预警，17-19日黄河以南雨雪冰冻、最强降雪18日夜至19日白天；泸西本地气象提示12/16-18寒潮降温10-12℃、17-18日最高仅6℃左右、东部山区低于0℃、18夜至19晨有霜冻，短期采收与运输受阻，供给收紧支撑葱价。预测先扬后抑：泸西元旦至春节前(1月)见高约3.02元/公斤(+19.8%)、全国销地约7.28元/公斤(+23.8%)，春节后供应恢复，3月回落至2.42(-3.9%)/5.52(-6.1%)元/公斤。常见品种以四季小葱(GB/T 23967-2009香葱主原料)为主，另有红葱、黑葱、铁杆葱、德国米葱、兴葱21等；主产省为山东、江苏、云南、四川、河北、河南、辽宁、浙江、甘肃、广东、广西等，泸西小香葱种植超40万亩。"
       },
       {
         "task": "全国香葱行情监测与泸西县价格预测（每日）",
         "task_id": "83f1872b-7ec4-44d5-be6d-4599a5a011c4",
-        "date": "2026-12-16",
-        "generated_at": "2026-12-16 00:10",
-        "market_scope": "全国 / 云南 / 红河州泸西县（一亩田产地20+全国均价1+销地5、惠农网产地15+云南3、农业农村部重点市场4、替代关联品14、泸西锚点9+估算1）",
-        "file": "national_2026-12-16.json",
+        "date": "2026-12-17",
+        "generated_at": "2026-12-17 00:37",
+        "market_scope": "全国 / 云南 / 红河州泸西县（一亩田产地20+全国均价1+销地7、惠农网产地15+云南4+泸西近7日1、农业农村部市场4+葱类未分口径2、替代关联品17、泸西锚点10+估算1）",
+        "file": "national_2026-12-17.json",
         "quotes": [
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "云南红河泸西县",
             "province": "云南",
@@ -6217,10 +6835,10 @@
             "high": 2.52,
             "mid": 2.52,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.26元/斤×2换算；涨跌0.00（徐闻四季葱除外）；大量上市;主产地；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.26元/斤×2换算；涨跌0.00；大量上市;主产地；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "云南红河泸西县",
             "province": "云南",
@@ -6230,10 +6848,10 @@
             "high": 2.18,
             "mid": 2.18,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.09元/斤×2换算；涨跌0.00（徐闻四季葱除外）；大量上市;主产地；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.09元/斤×2换算；涨跌0.00；大量上市;主产地；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河南平顶山汝州市",
             "province": "河南",
@@ -6243,10 +6861,10 @@
             "high": 1.84,
             "mid": 1.84,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报0.92元/斤×2换算；涨跌0.00（徐闻四季葱除外）；大量上市；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报0.92元/斤×2换算；涨跌0.00；大量上市；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河南焦作武陟县",
             "province": "河南",
@@ -6256,10 +6874,10 @@
             "high": 1.88,
             "mid": 1.88,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报0.94元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报0.94元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河北邯郸永年区",
             "province": "河北",
@@ -6269,10 +6887,10 @@
             "high": 2.32,
             "mid": 2.32,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.16元/斤×2换算；涨跌0.00（徐闻四季葱除外）；大量上市；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.16元/斤×2换算；涨跌0.00；大量上市；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "广西柳州柳江区",
             "province": "广西",
@@ -6282,10 +6900,10 @@
             "high": 3.38,
             "mid": 3.38,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.69元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.69元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河北邯郸永年区",
             "province": "河北",
@@ -6295,10 +6913,10 @@
             "high": 2.58,
             "mid": 2.58,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.29元/斤×2换算；涨跌0.00（徐闻四季葱除外）；大量上市；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.29元/斤×2换算；涨跌0.00；大量上市；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河南焦作武陟县",
             "province": "河南",
@@ -6308,10 +6926,10 @@
             "high": 2.54,
             "mid": 2.54,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.27元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.27元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "江苏盐城大丰区",
             "province": "江苏",
@@ -6321,10 +6939,10 @@
             "high": 3.12,
             "mid": 3.12,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.56元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.56元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河南平顶山汝州市",
             "province": "河南",
@@ -6334,10 +6952,10 @@
             "high": 2.2,
             "mid": 2.2,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.10元/斤×2换算；涨跌0.00（徐闻四季葱除外）；大量上市；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.10元/斤×2换算；涨跌0.00；大量上市；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "山东临沂郯城县",
             "province": "山东",
@@ -6347,10 +6965,10 @@
             "high": 2.84,
             "mid": 2.84,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.42元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.42元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "山东临沂郯城县",
             "province": "山东",
@@ -6360,10 +6978,10 @@
             "high": 2.2,
             "mid": 2.2,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.10元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.10元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "广西柳州柳江区",
             "province": "广西",
@@ -6373,10 +6991,10 @@
             "high": 2.92,
             "mid": 2.92,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.46元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.46元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河北唐山滦南县",
             "province": "河北",
@@ -6386,10 +7004,10 @@
             "high": 2.14,
             "mid": 2.14,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.07元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.07元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河北唐山滦南县",
             "province": "河北",
@@ -6399,10 +7017,10 @@
             "high": 2.8,
             "mid": 2.8,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.40元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.40元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "云南大理宾川县",
             "province": "云南",
@@ -6412,23 +7030,10 @@
             "high": 2.74,
             "mid": 2.74,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.37元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.37元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
-            "item": "香葱",
-            "market": "广东湛江徐闻县",
-            "province": "广东",
-            "price_type": "产地批发价",
-            "unit": "元/公斤",
-            "low": 2.96,
-            "high": 2.96,
-            "mid": 2.96,
-            "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.48元/斤×2换算；涨跌0.00（徐闻四季葱除外）；较昨日-0.06元/斤（本期唯一变动）；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
-          },
-          {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "江苏盐城大丰区",
             "province": "江苏",
@@ -6438,10 +7043,10 @@
             "high": 2.66,
             "mid": 2.66,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.33元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.33元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "云南大理宾川县",
             "province": "云南",
@@ -6451,10 +7056,23 @@
             "high": 3.08,
             "mid": 3.08,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.54元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.54元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "广东湛江徐闻县",
+            "province": "广东",
+            "price_type": "产地批发价",
+            "unit": "元/公斤",
+            "low": 2.96,
+            "high": 2.96,
+            "mid": 2.96,
+            "source": "一亩田全国行情",
+            "note": "一亩田产地货源行情；原报1.48元/斤×2换算；涨跌0.00；本期涨跌0.00（上期为-0.06）；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
+          },
+          {
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "广东湛江徐闻县",
             "province": "广东",
@@ -6464,10 +7082,10 @@
             "high": 2.92,
             "mid": 2.92,
             "source": "一亩田全国行情",
-            "note": "一亩田产地货源行情；原报1.46元/斤×2换算；涨跌0.00（徐闻四季葱除外）；；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "一亩田产地货源行情；原报1.46元/斤×2换算；涨跌0.00；；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "全国(一亩田产地均价)",
             "province": "全国",
@@ -6477,49 +7095,36 @@
             "high": 2.94,
             "mid": 2.94,
             "source": "一亩田全国行情",
-            "note": "页面显示'今日均价1.47元/斤=2.94元/公斤，较昨日平稳0.0'；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "页面显示'今日均价1.47元/斤=2.94元/公斤，较昨日平稳0.0'；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "北京京丰岳各庄农副批发市场",
             "province": "北京",
             "price_type": "销地批发价",
             "unit": "元/公斤",
             "low": 10.0,
-            "high": 13.0,
-            "mid": 11.5,
+            "high": 14.0,
+            "mid": 12.0,
             "source": "一亩田全国行情（本周均价）",
-            "note": "本周均价5.0-6.5元/斤；当日5-7元/斤；原始元/斤×2换算；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "本周均价5-7元/斤；当日5-7元/斤；原始元/斤×2换算；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
-            "item": "香葱",
-            "market": "新疆乌鲁木齐北园春水果批发",
-            "province": "新疆",
-            "price_type": "销地批发价",
-            "unit": "元/公斤",
-            "low": 6.5,
-            "high": 8.5,
-            "mid": 7.5,
-            "source": "一亩田全国行情（本周均价）",
-            "note": "本周均价3.25-4.25元/斤；原始元/斤×2换算；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
-          },
-          {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河南郑州万邦国际市场",
             "province": "河南",
             "price_type": "销地批发价",
             "unit": "元/公斤",
-            "low": 6.8,
-            "high": 8.0,
-            "mid": 7.4,
+            "low": 7.8,
+            "high": 9.0,
+            "mid": 8.4,
             "source": "一亩田全国行情（本周均价）",
-            "note": "本周均价3.4-4.0元/斤；泸西葱主要销地之一；原始元/斤×2换算；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "本周均价3.9-4.5元/斤（上期3.4-4.0，上调）；泸西葱主要外销对标口径；原始元/斤×2换算；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "湖北武汉白沙洲果蔬市场",
             "province": "湖北",
@@ -6529,10 +7134,23 @@
             "high": 7.8,
             "mid": 7.4,
             "source": "一亩田全国行情（本周均价）",
-            "note": "本周均价3.5-3.9元/斤；原始元/斤×2换算；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "本周均价3.5-3.9元/斤（当日报价3-5元/斤）；原始元/斤×2换算；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "新疆乌鲁木齐北园春水果批发",
+            "province": "新疆",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 6.5,
+            "high": 8.5,
+            "mid": 7.5,
+            "source": "一亩田全国行情（本周均价）",
+            "note": "本周均价3.25-4.25元/斤；原始元/斤×2换算；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
+          },
+          {
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "北京新发地农产品批发市场",
             "province": "北京",
@@ -6542,10 +7160,36 @@
             "high": 7.0,
             "mid": 6.5,
             "source": "一亩田全国行情（本周均价）",
-            "note": "本周均价3.0-3.5元/斤；原始元/斤×2换算；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "本周均价3.0-3.5元/斤；原始元/斤×2换算；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "福建福州海峡蔬菜批发市场",
+            "province": "福建",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 2.0,
+            "high": 9.4,
+            "mid": 5.7,
+            "source": "一亩田全国行情（本周均价）",
+            "note": "本周均价1.0-4.7元/斤（本期新增市场，规格差大）；原始元/斤×2换算；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "全国(一亩田销地均价)",
+            "province": "全国",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 7.6,
+            "high": 7.6,
+            "mid": 7.6,
+            "source": "一亩田全国行情",
+            "note": "页面显示销地'今日均价3.80元/斤=7.60元/公斤，较昨日平稳'；与单市场本周均价为不同口径；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
+          },
+          {
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河北邯郸市丛台区",
             "province": "河北",
@@ -6555,10 +7199,10 @@
             "high": 2.16,
             "mid": 2.16,
             "source": "惠农网产地行情",
-            "note": "原报1.08元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报1.08元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河北邯郸市永年区",
             "province": "河北",
@@ -6568,10 +7212,10 @@
             "high": 1.7,
             "mid": 1.7,
             "source": "惠农网产地行情",
-            "note": "原报0.85元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报0.85元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "江苏盐城市大丰区",
             "province": "江苏",
@@ -6581,10 +7225,10 @@
             "high": 3.4,
             "mid": 3.4,
             "source": "惠农网产地行情",
-            "note": "原报1.70元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报1.70元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "安徽阜阳市临泉县",
             "province": "安徽",
@@ -6594,10 +7238,10 @@
             "high": 1.76,
             "mid": 1.76,
             "source": "惠农网产地行情",
-            "note": "原报0.88元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报0.88元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "山东潍坊市安丘市",
             "province": "山东",
@@ -6607,10 +7251,10 @@
             "high": 1.7,
             "mid": 1.7,
             "source": "惠农网产地行情",
-            "note": "原报0.85元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报0.85元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河南开封市杞县",
             "province": "河南",
@@ -6620,10 +7264,10 @@
             "high": 2.58,
             "mid": 2.58,
             "source": "惠农网产地行情",
-            "note": "原报1.29元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报1.29元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河南开封市通许县",
             "province": "河南",
@@ -6633,10 +7277,10 @@
             "high": 1.62,
             "mid": 1.62,
             "source": "惠农网产地行情",
-            "note": "原报0.81元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报0.81元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "河南焦作市博爱县",
             "province": "河南",
@@ -6646,23 +7290,10 @@
             "high": 1.7,
             "mid": 1.7,
             "source": "惠农网产地行情",
-            "note": "原报0.85元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报0.85元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
-            "item": "香葱",
-            "market": "河南焦作市武陟县",
-            "province": "河南",
-            "price_type": "产地收购价",
-            "unit": "元/公斤",
-            "low": 2.88,
-            "high": 2.88,
-            "mid": 2.88,
-            "source": "惠农网产地行情",
-            "note": "原报1.44元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
-          },
-          {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "湖北宜昌市当阳市",
             "province": "湖北",
@@ -6672,10 +7303,10 @@
             "high": 2.76,
             "mid": 2.76,
             "source": "惠农网产地行情",
-            "note": "原报1.38元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报1.38元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "广东广州市白云区",
             "province": "广东",
@@ -6685,23 +7316,23 @@
             "high": 7.3,
             "mid": 7.3,
             "source": "惠农网产地行情",
-            "note": "原报3.65元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报3.65元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "广东湛江市徐闻县",
             "province": "广东",
             "price_type": "产地收购价",
             "unit": "元/公斤",
-            "low": 5.44,
-            "high": 5.44,
-            "mid": 5.44,
+            "low": 3.4,
+            "high": 3.4,
+            "mid": 3.4,
             "source": "惠农网产地行情",
-            "note": "原报2.72元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报1.70元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "广西柳州市柳南区",
             "province": "广西",
@@ -6711,10 +7342,10 @@
             "high": 3.4,
             "mid": 3.4,
             "source": "惠农网产地行情",
-            "note": "原报1.70元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报1.70元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "广西柳州市柳江区",
             "province": "广西",
@@ -6724,10 +7355,10 @@
             "high": 2.98,
             "mid": 2.98,
             "source": "惠农网产地行情",
-            "note": "原报1.49元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报1.49元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "四川成都市金堂县",
             "province": "四川",
@@ -6737,10 +7368,23 @@
             "high": 3.58,
             "mid": 3.58,
             "source": "惠农网产地行情",
-            "note": "原报1.79元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验"
+            "note": "原报1.79元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "贵州毕节市威宁彝族回族苗族自治县",
+            "province": "贵州",
+            "price_type": "产地收购价",
+            "unit": "元/公斤",
+            "low": 4.5,
+            "high": 4.5,
+            "mid": 4.5,
+            "source": "惠农网产地行情",
+            "note": "原报2.25元/斤×2换算；涨跌'-'（持平）；产地挂牌/收购参考价，非实地成交核验；徐闻由上期2.72降至1.70；威宁为本期新增产地"
+          },
+          {
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "云南曲靖市麒麟区",
             "province": "云南",
@@ -6750,10 +7394,10 @@
             "high": 5.96,
             "mid": 5.96,
             "source": "惠农网云南小葱行情",
-            "note": "原报2.98元/斤×2换算；涨跌'-'；云南周边主产区参考，非泸西县报价"
+            "note": "原报2.98元/斤×2换算；涨跌'-'；产地挂牌/收购参考价，非实地成交核验；云南周边主产区参考"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "云南大理州宾川县",
             "province": "云南",
@@ -6763,10 +7407,10 @@
             "high": 5.1,
             "mid": 5.1,
             "source": "惠农网云南小葱行情",
-            "note": "原报2.55元/斤×2换算；涨跌'-'；云南周边主产区参考，非泸西县报价"
+            "note": "原报2.55元/斤×2换算；涨跌'-'；产地挂牌/收购参考价，非实地成交核验；云南周边主产区参考"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
             "market": "云南大理州弥渡县",
             "province": "云南",
@@ -6776,7 +7420,33 @@
             "high": 7.02,
             "mid": 7.02,
             "source": "惠农网云南小葱行情",
-            "note": "原报3.51元/斤×2换算；涨跌'-'；云南周边主产区参考，非泸西县报价"
+            "note": "原报3.51元/斤×2换算；涨跌'-'；产地挂牌/收购参考价，非实地成交核验；云南周边主产区参考"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "云南红河州泸西县",
+            "province": "云南",
+            "price_type": "产地收购价",
+            "unit": "元/公斤",
+            "low": 4.68,
+            "high": 4.68,
+            "mid": 4.68,
+            "source": "惠农网云南小葱行情",
+            "note": "原报2.34元/斤×2换算；涨跌'-'；产地挂牌/收购参考价，非实地成交核验；【泸西县本地可核实公开报价】品种标注为'香葱'，与一亩田'小葱'1.26元/斤为不同品种/等级口径，严禁混用或相互替代"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "云南红河州泸西县",
+            "province": "云南",
+            "price_type": "产地收购价",
+            "unit": "元/公斤",
+            "low": 4.36,
+            "high": 4.68,
+            "mid": 4.5,
+            "source": "惠农网泸西产地行情页",
+            "note": "页面'近7日最高2.34/最低2.18/均价2.25元/斤'×2换算；为统计区间与均价，非当日成交价；口径为'香葱'，与一亩田'小葱'2.52不可混用"
           },
           {
             "date": "2026-12-15",
@@ -6789,7 +7459,7 @@
             "high": 8.4,
             "mid": 8.4,
             "source": "农业农村部信息中心（证券之星转载）",
-            "note": "同市场大葱1.55元/公斤；小葱口径；单位元/公斤"
+            "note": "小葱口径；同市场大葱1.55；单位元/公斤；12-16未检索到小葱单列报价，此为最近有效"
           },
           {
             "date": "2026-12-15",
@@ -6802,7 +7472,7 @@
             "high": 6.4,
             "mid": 6.4,
             "source": "农业农村部信息中心（证券之星转载）",
-            "note": "同市场大葱3.60元/公斤；单位元/公斤"
+            "note": "小葱口径；同市场大葱3.60；单位元/公斤；12-16未检索到小葱单列报价，此为最近有效"
           },
           {
             "date": "2026-12-14",
@@ -6815,7 +7485,7 @@
             "high": 6.0,
             "mid": 6.0,
             "source": "农业农村部信息中心（证券之星转载）",
-            "note": "同市场大葱3.00元/公斤；单位元/公斤"
+            "note": "小葱口径；同市场大葱3.00；单位元/公斤；12-16未检索到小葱单列报价，此为最近有效"
           },
           {
             "date": "2026-12-11",
@@ -6828,26 +7498,52 @@
             "high": 3.2,
             "mid": 3.2,
             "source": "农业农村部信息中心（证券之星转载）",
-            "note": "产区省内市场，明显低于销区；泸西葱省内集散参考；单位元/公斤"
+            "note": "产区省内市场；泸西葱省内集散参考；单位元/公斤；12-16未检索到小葱单列报价，此为最近有效"
           },
           {
-            "date": "2026-12-15",
-            "item": "大葱",
-            "market": "江西九江琵琶湖农产品物流",
-            "province": "江西",
+            "date": "2026-12-16",
+            "item": "葱（未分小葱/大葱）",
+            "market": "黄淮农产品股份有限公司",
+            "province": "其他",
             "price_type": "销地批发价",
             "unit": "元/公斤",
-            "low": 3.6,
-            "high": 3.6,
-            "mid": 3.6,
+            "low": 2.1,
+            "high": 2.1,
+            "mid": 2.1,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "原文品种为'葱'2.10元/公斤，未区分小葱/大葱，不等同香葱报价，仅作葱类板块参考"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "葱（未分小葱/大葱）",
+            "market": "龙门实业(集团)西三街农副水产品市场",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 9.0,
+            "high": 9.0,
+            "mid": 9.0,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "原文品种为'葱'9.00元/公斤，未区分小葱/大葱，不等同香葱报价，仅作葱类板块参考"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "大葱",
+            "market": "徐州农副产品中心",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 1.7,
+            "high": 1.7,
+            "mid": 1.7,
             "source": "农业农村部信息中心（证券之星转载）",
             "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "葱头",
-            "market": "江西九江琵琶湖农产品物流",
-            "province": "江西",
+            "market": "徐州农副产品中心",
+            "province": "其他",
             "price_type": "销地批发价",
             "unit": "元/公斤",
             "low": 1.8,
@@ -6857,127 +7553,23 @@
             "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "韭菜",
-            "market": "江西九江琵琶湖农产品物流",
-            "province": "江西",
+            "market": "徐州农副产品中心",
+            "province": "其他",
             "price_type": "销地批发价",
             "unit": "元/公斤",
-            "low": 6.4,
-            "high": 6.4,
-            "mid": 6.4,
+            "low": 5.5,
+            "high": 5.5,
+            "mid": 5.5,
             "source": "农业农村部信息中心（证券之星转载）",
             "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "小白菜",
-            "market": "江西九江琵琶湖农产品物流",
-            "province": "江西",
-            "price_type": "销地批发价",
-            "unit": "元/公斤",
-            "low": 3.6,
-            "high": 3.6,
-            "mid": 3.6,
-            "source": "农业农村部信息中心（证券之星转载）",
-            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
-          },
-          {
-            "date": "2026-12-15",
-            "item": "生菜",
-            "market": "江西九江琵琶湖农产品物流",
-            "province": "江西",
-            "price_type": "销地批发价",
-            "unit": "元/公斤",
-            "low": 6.4,
-            "high": 6.4,
-            "mid": 6.4,
-            "source": "农业农村部信息中心（证券之星转载）",
-            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
-          },
-          {
-            "date": "2026-12-15",
-            "item": "菠菜",
-            "market": "江西九江琵琶湖农产品物流",
-            "province": "江西",
-            "price_type": "销地批发价",
-            "unit": "元/公斤",
-            "low": 7.6,
-            "high": 7.6,
-            "mid": 7.6,
-            "source": "农业农村部信息中心（证券之星转载）",
-            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
-          },
-          {
-            "date": "2026-12-15",
-            "item": "油麦菜",
-            "market": "江西九江琵琶湖农产品物流",
-            "province": "江西",
-            "price_type": "销地批发价",
-            "unit": "元/公斤",
-            "low": 5.4,
-            "high": 5.4,
-            "mid": 5.4,
-            "source": "农业农村部信息中心（证券之星转载）",
-            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
-          },
-          {
-            "date": "2026-12-15",
-            "item": "香菜",
-            "market": "江西九江琵琶湖农产品物流",
-            "province": "江西",
-            "price_type": "销地批发价",
-            "unit": "元/公斤",
-            "low": 13.0,
-            "high": 13.0,
-            "mid": 13.0,
-            "source": "农业农村部信息中心（证券之星转载）",
-            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
-          },
-          {
-            "date": "2026-12-15",
-            "item": "大葱",
-            "market": "河南万邦国际农产品物流",
-            "province": "河南",
-            "price_type": "销地批发价",
-            "unit": "元/公斤",
-            "low": 1.55,
-            "high": 1.55,
-            "mid": 1.55,
-            "source": "农业农村部信息中心（证券之星转载）",
-            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
-          },
-          {
-            "date": "2026-12-15",
-            "item": "葱头",
-            "market": "河南万邦国际农产品物流",
-            "province": "河南",
-            "price_type": "销地批发价",
-            "unit": "元/公斤",
-            "low": 1.55,
-            "high": 1.55,
-            "mid": 1.55,
-            "source": "农业农村部信息中心（证券之星转载）",
-            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
-          },
-          {
-            "date": "2026-12-15",
-            "item": "韭菜",
-            "market": "河南万邦国际农产品物流",
-            "province": "河南",
-            "price_type": "销地批发价",
-            "unit": "元/公斤",
-            "low": 4.6,
-            "high": 4.6,
-            "mid": 4.6,
-            "source": "农业农村部信息中心（证券之星转载）",
-            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
-          },
-          {
-            "date": "2026-12-15",
-            "item": "小白菜",
-            "market": "河南万邦国际农产品物流",
-            "province": "河南",
+            "market": "徐州农副产品中心",
+            "province": "其他",
             "price_type": "销地批发价",
             "unit": "元/公斤",
             "low": 3.5,
@@ -6987,35 +7579,191 @@
             "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "生菜",
-            "market": "河南万邦国际农产品物流",
-            "province": "河南",
+            "market": "徐州农副产品中心",
+            "province": "其他",
             "price_type": "销地批发价",
             "unit": "元/公斤",
-            "low": 7.35,
-            "high": 7.35,
-            "mid": 7.35,
+            "low": 9.0,
+            "high": 9.0,
+            "mid": 9.0,
             "source": "农业农村部信息中心（证券之星转载）",
             "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "菠菜",
-            "market": "河南万邦国际农产品物流",
-            "province": "河南",
+            "market": "徐州农副产品中心",
+            "province": "其他",
             "price_type": "销地批发价",
             "unit": "元/公斤",
-            "low": 6.0,
-            "high": 6.0,
-            "mid": 6.0,
+            "low": 5.7,
+            "high": 5.7,
+            "mid": 5.7,
             "source": "农业农村部信息中心（证券之星转载）",
             "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香菜",
+            "market": "徐州农副产品中心",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 4.7,
+            "high": 4.7,
+            "mid": 4.7,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "油麦菜",
+            "market": "徐州农副产品中心",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 9.0,
+            "high": 9.0,
+            "mid": 9.0,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "葱头",
+            "market": "黄淮农产品股份有限公司",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 2.2,
+            "high": 2.2,
+            "mid": 2.2,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "韭菜",
+            "market": "黄淮农产品股份有限公司",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 4.8,
+            "high": 4.8,
+            "mid": 4.8,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "生菜",
+            "market": "黄淮农产品股份有限公司",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 5.8,
+            "high": 5.8,
+            "mid": 5.8,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "菠菜",
+            "market": "黄淮农产品股份有限公司",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 5.3,
+            "high": 5.3,
+            "mid": 5.3,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "大葱",
+            "market": "龙门实业西三街农副产品市场",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 8.0,
+            "high": 8.0,
+            "mid": 8.0,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "韭菜",
+            "market": "龙门实业西三街农副产品市场",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 9.0,
+            "high": 9.0,
+            "mid": 9.0,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香菜",
+            "market": "龙门实业西三街农副产品市场",
+            "province": "其他",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 15.0,
+            "high": 15.0,
+            "mid": 15.0,
+            "source": "农业农村部信息中心（证券之星转载）",
+            "note": "葱类/叶菜类替代关联品参考；非香葱本身报价；元/公斤"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "大葱",
+            "market": "武汉白沙洲大市场",
+            "province": "湖北",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 3.4,
+            "high": 4.0,
+            "mid": 3.7,
+            "source": "武汉白沙洲大市场官网",
+            "note": "葱类/叶菜替代关联品；原文为最高/最低/均价；非香葱本身报价"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "葱头",
+            "market": "武汉白沙洲大市场",
+            "province": "湖北",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 2.4,
+            "high": 3.2,
+            "mid": 2.8,
+            "source": "武汉白沙洲大市场官网",
+            "note": "葱类/叶菜替代关联品；原文为最高/最低/均价；非香葱本身报价"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "菠菜",
+            "market": "武汉白沙洲大市场",
+            "province": "湖北",
+            "price_type": "销地批发价",
+            "unit": "元/公斤",
+            "low": 5.0,
+            "high": 7.0,
+            "mid": 6.0,
+            "source": "武汉白沙洲大市场官网",
+            "note": "葱类/叶菜替代关联品；原文为最高/最低/均价；非香葱本身报价"
           },
           {
             "date": "2025-10-23",
             "item": "香葱",
-            "market": "云南泸西县",
+            "market": "云南红河泸西县",
             "province": "云南",
             "price_type": "产地批发价",
             "unit": "元/公斤",
@@ -7028,7 +7776,7 @@
           {
             "date": "2025-12-19",
             "item": "香葱",
-            "market": "云南泸西县",
+            "market": "云南红河泸西县",
             "province": "云南",
             "price_type": "产地批发价",
             "unit": "元/公斤",
@@ -7041,7 +7789,7 @@
           {
             "date": "2025-12-31",
             "item": "香葱",
-            "market": "云南泸西县",
+            "market": "云南红河泸西县",
             "province": "云南",
             "price_type": "产地批发价",
             "unit": "元/公斤",
@@ -7052,9 +7800,9 @@
             "note": "原元/斤×2换算；12月全月1.31元/斤"
           },
           {
-            "date": "2026-02-01",
+            "date": "2026-01-26",
             "item": "香葱",
-            "market": "云南泸西县",
+            "market": "云南红河泸西县",
             "province": "云南",
             "price_type": "产地批发价",
             "unit": "元/公斤",
@@ -7062,12 +7810,25 @@
             "high": 2.58,
             "mid": 2.58,
             "source": "一亩田天机大数据",
-            "note": "原元/斤×2换算；近7日连续1.29元/斤"
+            "note": "原元/斤×2换算；1.26~02-01连续1.29元/斤（7日锚点）"
+          },
+          {
+            "date": "2026-02-01",
+            "item": "香葱",
+            "market": "云南红河泸西县",
+            "province": "云南",
+            "price_type": "产地批发价",
+            "unit": "元/公斤",
+            "low": 2.58,
+            "high": 2.58,
+            "mid": 2.58,
+            "source": "一亩田天机大数据",
+            "note": "原元/斤×2换算；近7日连续1.29元/斤；1月中旬高点1.31元/斤"
           },
           {
             "date": "2026-05-28",
             "item": "香葱",
-            "market": "云南泸西县",
+            "market": "云南红河泸西县",
             "province": "云南",
             "price_type": "产地批发价",
             "unit": "元/公斤",
@@ -7080,7 +7841,7 @@
           {
             "date": "2026-07-20",
             "item": "香葱",
-            "market": "云南泸西县",
+            "market": "云南红河泸西县",
             "province": "云南",
             "price_type": "产地批发价",
             "unit": "元/公斤",
@@ -7093,7 +7854,7 @@
           {
             "date": "2026-10-21",
             "item": "香葱",
-            "market": "云南泸西县",
+            "market": "云南红河泸西县",
             "province": "云南",
             "price_type": "产地批发价",
             "unit": "元/公斤",
@@ -7106,7 +7867,7 @@
           {
             "date": "2026-12-15",
             "item": "香葱",
-            "market": "云南泸西县",
+            "market": "云南红河泸西县",
             "province": "云南",
             "price_type": "产地批发价",
             "unit": "元/公斤",
@@ -7117,9 +7878,22 @@
             "note": "原元/斤×2换算；最近有效公开报价：1.26元/斤×2；较昨日持平"
           },
           {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "item": "香葱",
-            "market": "云南泸西县",
+            "market": "云南红河泸西县",
+            "province": "云南",
+            "price_type": "产地批发价",
+            "unit": "元/公斤",
+            "low": 2.52,
+            "high": 2.52,
+            "mid": 2.52,
+            "source": "一亩田全国行情",
+            "note": "原报1.26元/斤×2；最近有效公开报价（12-16快照）；平台报价非实地成交核验；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
+          },
+          {
+            "date": "2026-12-16",
+            "item": "香葱",
+            "market": "云南红河泸西县",
             "province": "云南",
             "price_type": "产地批发价",
             "unit": "元/公斤",
@@ -7127,145 +7901,145 @@
             "high": 2.18,
             "mid": 2.18,
             "source": "一亩田全国行情",
-            "note": "公开报价1.09元/斤×2=2.18元/公斤；与主栽'小葱'为不同品种，禁止混用；页面标注'最后更新今日8:00'，但本报告生成于12-16 00:07凌晨，数据实为12-15快照；平台报价非实地成交核验"
+            "note": "原报1.09元/斤×2=2.18；与主栽'小葱'为不同品种，禁止混用；一亩田页面标注'最后更新今日8:00'，本报告生成于12-17 00:37凌晨，实际为12-16快照；平台挂牌/行情价非实地成交核验"
           },
           {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "item": "香葱",
-            "market": "云南泸西县",
+            "market": "云南红河泸西县",
             "province": "云南",
             "price_type": "产地批发价",
             "unit": "元/公斤",
-            "low": 2.4,
-            "high": 2.65,
+            "low": 2.42,
+            "high": 2.66,
             "mid": 2.52,
-            "source": "本报告估算（基于12-15最近有效报价与天气）",
-            "note": "【估算值·非当日真实成交价】当日(12-16)公开数据缺失（凌晨生成，各源最新为12-15快照）；以最近有效报价2.52为中枢，参考一亩田全国产地均价2.94与规格价差给出2.40-2.65区间"
+            "source": "本报告估算（基于12-16最近有效报价与天气）",
+            "note": "【估算值·非当日真实成交价】当日(12-17)公开数据缺失（凌晨生成，各源最新为12-16快照）；以最近有效报价2.52为中枢，参考一亩田全国产地均价2.94、郑州万邦云南产到货上调及26日雨夹雪预报，给出2.42-2.66区间"
           }
         ],
         "forecasts": [
           {
             "horizon": "未来3天",
-            "target_date": "2026-12-19",
+            "target_date": "2026-12-20",
             "item": "香葱(泸西产地·产地批发价)",
-            "center": 2.58,
-            "low": 2.47,
-            "high": 2.69,
-            "delta_pct": 2.4,
+            "center": 2.6,
+            "low": 2.48,
+            "high": 2.72,
+            "delta_pct": 3.2,
             "confidence": "中高"
           },
           {
             "horizon": "未来7天",
-            "target_date": "2026-12-23",
+            "target_date": "2026-12-24",
             "item": "香葱(泸西产地·产地批发价)",
-            "center": 2.66,
-            "low": 2.49,
-            "high": 2.83,
-            "delta_pct": 5.6,
+            "center": 2.69,
+            "low": 2.51,
+            "high": 2.87,
+            "delta_pct": 6.7,
             "confidence": "中"
           },
           {
             "horizon": "未来15天",
-            "target_date": "2026-12-31",
+            "target_date": "2027-01-01",
             "item": "香葱(泸西产地·产地批发价)",
-            "center": 2.77,
-            "low": 2.53,
-            "high": 3.01,
-            "delta_pct": 9.9,
+            "center": 2.81,
+            "low": 2.56,
+            "high": 3.06,
+            "delta_pct": 11.5,
             "confidence": "中"
           },
           {
             "horizon": "未来1个月",
-            "target_date": "2027-01-16",
+            "target_date": "2027-01-17",
             "item": "香葱(泸西产地·产地批发价)",
-            "center": 2.9,
-            "low": 2.61,
-            "high": 3.19,
-            "delta_pct": 15.1,
+            "center": 2.94,
+            "low": 2.64,
+            "high": 3.24,
+            "delta_pct": 16.7,
             "confidence": "中"
           },
           {
             "horizon": "未来2个月",
-            "target_date": "2027-02-16",
+            "target_date": "2027-02-17",
             "item": "香葱(泸西产地·产地批发价)",
-            "center": 2.62,
-            "low": 2.32,
-            "high": 2.92,
+            "center": 2.65,
+            "low": 2.35,
+            "high": 2.95,
+            "delta_pct": 5.2,
+            "confidence": "中低"
+          },
+          {
+            "horizon": "未来3个月",
+            "target_date": "2027-03-17",
+            "item": "香葱(泸西产地·产地批发价)",
+            "center": 2.42,
+            "low": 2.12,
+            "high": 2.72,
+            "delta_pct": -4.0,
+            "confidence": "低"
+          },
+          {
+            "horizon": "未来3天",
+            "target_date": "2026-12-20",
+            "item": "香葱(全国销地批发)",
+            "center": 6.55,
+            "low": 6.32,
+            "high": 6.78,
+            "delta_pct": 4.0,
+            "confidence": "中高"
+          },
+          {
+            "horizon": "未来7天",
+            "target_date": "2026-12-24",
+            "item": "香葱(全国销地批发)",
+            "center": 6.8,
+            "low": 6.52,
+            "high": 7.08,
+            "delta_pct": 7.9,
+            "confidence": "中"
+          },
+          {
+            "horizon": "未来15天",
+            "target_date": "2027-01-01",
+            "item": "香葱(全国销地批发)",
+            "center": 7.12,
+            "low": 6.72,
+            "high": 7.52,
+            "delta_pct": 13.0,
+            "confidence": "中"
+          },
+          {
+            "horizon": "未来1个月",
+            "target_date": "2027-01-17",
+            "item": "香葱(全国销地批发)",
+            "center": 7.4,
+            "low": 6.88,
+            "high": 7.92,
+            "delta_pct": 17.5,
+            "confidence": "中"
+          },
+          {
+            "horizon": "未来2个月",
+            "target_date": "2027-02-17",
+            "item": "香葱(全国销地批发)",
+            "center": 6.55,
+            "low": 6.0,
+            "high": 7.1,
             "delta_pct": 4.0,
             "confidence": "中低"
           },
           {
             "horizon": "未来3个月",
-            "target_date": "2027-03-16",
-            "item": "香葱(泸西产地·产地批发价)",
-            "center": 2.4,
-            "low": 2.1,
-            "high": 2.7,
-            "delta_pct": -4.8,
-            "confidence": "低"
-          },
-          {
-            "horizon": "未来3天",
-            "target_date": "2026-12-19",
+            "target_date": "2027-03-17",
             "item": "香葱(全国销地批发)",
-            "center": 6.35,
-            "low": 6.12,
-            "high": 6.58,
-            "delta_pct": 4.1,
-            "confidence": "中高"
-          },
-          {
-            "horizon": "未来7天",
-            "target_date": "2026-12-23",
-            "item": "香葱(全国销地批发)",
-            "center": 6.6,
-            "low": 6.25,
-            "high": 6.95,
-            "delta_pct": 8.2,
-            "confidence": "中"
-          },
-          {
-            "horizon": "未来15天",
-            "target_date": "2026-12-31",
-            "item": "香葱(全国销地批发)",
-            "center": 6.92,
-            "low": 6.42,
-            "high": 7.42,
-            "delta_pct": 13.4,
-            "confidence": "中"
-          },
-          {
-            "horizon": "未来1个月",
-            "target_date": "2027-01-16",
-            "item": "香葱(全国销地批发)",
-            "center": 7.2,
-            "low": 6.58,
-            "high": 7.82,
-            "delta_pct": 18.0,
-            "confidence": "中"
-          },
-          {
-            "horizon": "未来2个月",
-            "target_date": "2027-02-16",
-            "item": "香葱(全国销地批发)",
-            "center": 6.35,
-            "low": 5.72,
-            "high": 6.98,
-            "delta_pct": 4.1,
-            "confidence": "中低"
-          },
-          {
-            "horizon": "未来3个月",
-            "target_date": "2027-03-16",
-            "item": "香葱(全国销地批发)",
-            "center": 5.72,
-            "low": 5.1,
-            "high": 6.34,
-            "delta_pct": -6.2,
+            "center": 5.9,
+            "low": 5.32,
+            "high": 6.48,
+            "delta_pct": -6.3,
             "confidence": "低"
           }
         ],
-        "summary": "截至2026-12-16（凌晨生成），各源最新可核实报价仍为12-15快照：全国主要批发市场小葱散点6.00-8.40元/公斤（万邦8.40、九江6.40、潼南6.00），产区昆明景臻3.20；全国产地通货一亩田均价1.47元/斤=2.94元/公斤。泸西县当日公开数据缺失，最近有效报价小葱1.26元/斤=2.52元/公斤（四季葱2.18），较昨日持平，估算区间2.40-2.65（已标注）。农业农村部12-15指数116.90(+0.89)、28种蔬菜均价4.53元/公斤(+1.1%)，寒潮推动销区走强、产地滞涨的剪刀差延续。中央气象台12-15多省暴雪/低温凝冻预警，泸西23-25日最低温降至2℃、29日预报雨夹雪，低温风险较上期预报更强更持久。预测泸西产地价1月见高约2.90元/公斤(+15.1%)、3月回落至2.40(-4.8%)，区间为情景判断非统计置信区间；上期全部预测窗口目标日未到期，回测MAE/MAPE/方向准确率/区间覆盖率N=0不适用。"
+        "summary": "截至2026-12-17（凌晨00:37生成），各源最新可核实报价为12-16快照：全国销地一亩田今日均价3.80元/斤=7.60元/公斤，郑州万邦云南产（泸西主要外销对标）本周3.9-4.5元/斤=7.8-9.0元/公斤，较上期3.4-4.0上调；农业农村部12-16指数117.41(+0.51)、28种蔬菜4.62元/公斤(+2.0%)。泸西当日公开数据缺失：一亩田小葱1.26元/斤=2.52元/公斤（持平），本期新增惠农网泸西本地'香葱'报价2.34元/斤=4.68元/公斤（近7日均2.25元/斤=4.50），两者为不同品种/等级口径，严禁混用；估算区间2.42-2.66已单独标注。中央气象台12-16多省道路结冰/低温雨雪冰冻/大风预警，泸西15天预报26日雨转雨夹雪6℃/-1℃、19-21日与27日最低1℃/0℃，两段低温风险延续。预测泸西产地1月见高约2.94元/公斤(+16.7%)、3月回落至2.42(-4.0%)，区间为情景判断非统计置信区间。回测：12-14期'未来3天'(目标12-17)2条已到期，按最近有效报价近似回填，MAE=0.77、MAPE=17.59%、方向准确率50%、区间覆盖率0%，样本N=2远不足30组，不宣称预测准确。"
       },
       {
         "task": "grok香葱",
@@ -9923,11 +10697,11 @@
         "summary": "12/15全国最新单市场样本九江小葱6.40元/公斤、南通零售10.24元/公斤；云南产地通货2.82、红香葱5.20、黑葱5.75，王旗营销地3.20-3.50，全国28种蔬菜均价4.53元/公斤且日涨1.1%，价格中枢延续偏强。中央气象台12/15 20时更新泸西站预报，把县城最冷时段修正到12/19-20（最低0℃/0.7℃），16-18日县城最高仍有19-20℃、18日阵雨、17日4-5级风；县级微信寒潮提示仍指向16-18日东部山区低于0℃与18夜-19晨霜冻，两种口径需并列看待。泸西地头价估算由4.50上调至4.70元/公斤，预计3天4.85、1周5.25、15天5.55、1月5.40、2月4.90（春节后回调）、3月5.70；估算值note已注明。"
       }
     ],
-    "total_quotes": 636,
+    "total_quotes": 696,
     "total_forecasts": 42,
     "task_count": 5,
     "window_days": 3,
-    "files_scanned": 255,
-    "dir": "/home/runner/work/xiangcong-monitor/xiangcong-monitor/data/sources"
+    "files_scanned": 258,
+    "dir": "C:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
   }
 }
