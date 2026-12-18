@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 00:17（北京时间）",
+  "generated_at": "2026-12-19 00:20（北京时间）",
   "price_source": "人工录入实测观测点（146 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -220,7 +220,7 @@
       ],
       [
         "大雾",
-        15
+        14
       ],
       [
         "雷电",
@@ -232,7 +232,7 @@
       ],
       [
         "低温凝冻",
-        5
+        6
       ],
       [
         "霜冻",
@@ -15905,7 +15905,7 @@
     "total_forecasts": 42,
     "task_count": 5,
     "window_days": 3,
-    "files_scanned": 270,
-    "dir": "C:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
+    "files_scanned": 268,
+    "dir": "/home/runner/work/xiangcong-monitor/xiangcong-monitor/data/sources"
   }
 }
