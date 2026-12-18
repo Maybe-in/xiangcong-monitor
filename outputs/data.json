@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 06:42（北京时间）",
+  "generated_at": "2026-12-19 06:59（北京时间）",
   "price_source": "人工录入实测观测点（146 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -212,19 +212,19 @@
     "hazard_stats": [
       [
         "暴雪",
-        46
-      ],
-      [
-        "大雾",
-        18
+        45
       ],
       [
         "道路结冰",
-        14
+        15
+      ],
+      [
+        "大雾",
+        15
       ],
       [
         "大风",
-        9
+        11
       ],
       [
         "雷电",
@@ -235,11 +235,11 @@
         5
       ],
       [
-        "海上雷雨大风",
-        1
+        "其他",
+        2
       ],
       [
-        "其他",
+        "海上雷雨大风",
         1
       ]
     ],
@@ -385,6 +385,20 @@
         "risk_score": 9
       },
       {
+        "region": "四川省阿坝藏族羌族自治州小金县",
+        "province": "四川",
+        "city": "省阿坝藏族羌族自治州小金",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/19 06:33",
+        "url": "http://www.nmc.cn/publish/alarm/51322741600000_20261219063343.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": true,
+        "risk_score": 6
+      },
+      {
         "region": "安徽省安庆市",
         "province": "安徽",
         "city": "省安庆",
@@ -441,6 +455,20 @@
         "risk_score": 6
       },
       {
+        "region": "安徽省池州市东至县",
+        "province": "安徽",
+        "city": "省池州",
+        "hazard": "暴雪",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/19 06:49",
+        "url": "http://www.nmc.cn/publish/alarm/34172141600000_20261219064944.html",
+        "weight": 3,
+        "impact": "运输中断、设施受压",
+        "is_production_area": false,
+        "risk_score": 6
+      },
+      {
         "region": "安徽省池州市青阳县",
         "province": "安徽",
         "city": "省池州",
@@ -469,6 +497,20 @@
         "risk_score": 6
       },
       {
+        "region": "浙江省台州市临海市",
+        "province": "浙江",
+        "city": "省台州",
+        "hazard": "大风",
+        "level": "橙色",
+        "rank": 3,
+        "issuetime": "2026/12/19 06:35",
+        "url": "http://www.nmc.cn/publish/alarm/33108241600000_20261219063718.html",
+        "weight": 2,
+        "impact": "设施受损、蒸腾加剧",
+        "is_production_area": true,
+        "risk_score": 6
+      },
+      {
         "region": "湖南省娄底市新化县",
         "province": "湖南",
         "city": "省娄底",
@@ -479,48 +521,6 @@
         "url": "http://www.nmc.cn/publish/alarm/43132241600000_20261219063052.html",
         "weight": 2,
         "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "湖南省岳阳市",
-        "province": "湖南",
-        "city": "省岳阳",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/19 03:34",
-        "url": "http://www.nmc.cn/publish/alarm/43061141600000_20261219033459.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "湖南省岳阳市",
-        "province": "湖南",
-        "city": "省岳阳",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/19 03:34",
-        "url": "http://www.nmc.cn/publish/alarm/43060341600000_20261219033459.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
-        "is_production_area": false,
-        "risk_score": 6
-      },
-      {
-        "region": "湖南省岳阳市临湘市",
-        "province": "湖南",
-        "city": "省岳阳",
-        "hazard": "暴雪",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/19 03:34",
-        "url": "http://www.nmc.cn/publish/alarm/43068241600000_20261219033502.html",
-        "weight": 3,
-        "impact": "运输中断、设施受压",
         "is_production_area": false,
         "risk_score": 6
       }
