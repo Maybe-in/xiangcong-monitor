@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21 06:16（北京时间）",
+  "generated_at": "2026-12-21 06:41（北京时间）",
   "price_source": "人工录入实测观测点（146 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -215,12 +215,16 @@
         81
       ],
       [
-        "霜冻",
-        10
+        "道路结冰",
+        14
       ],
       [
-        "道路结冰",
-        9
+        "霜冻",
+        4
+      ],
+      [
+        "大风",
+        1
       ]
     ],
     "top": [
@@ -351,18 +355,74 @@
         "risk_score": 4
       },
       {
-        "region": "云南省昭通市威信县",
-        "province": "云南",
-        "city": "省昭通",
-        "hazard": "霜冻",
-        "level": "蓝色",
-        "rank": 1,
-        "issuetime": "2026/12/20 23:55",
-        "url": "http://www.nmc.cn/publish/alarm/53062941600000_20261220235746.html",
-        "weight": 3,
-        "impact": "叶片冻伤，商品率下降",
-        "is_production_area": true,
-        "risk_score": 3
+        "region": "湖南省娄底市",
+        "province": "湖南",
+        "city": "省娄底",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/21 06:25",
+        "url": "http://www.nmc.cn/publish/alarm/43130241600000_20261221062537.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "湖南省娄底市冷水江市",
+        "province": "湖南",
+        "city": "省娄底",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/21 06:25",
+        "url": "http://www.nmc.cn/publish/alarm/43138141600000_20261221062541.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "湖南省娄底市双峰县",
+        "province": "湖南",
+        "city": "省娄底",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/21 06:25",
+        "url": "http://www.nmc.cn/publish/alarm/43132141600000_20261221062541.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "湖南省娄底市新化县",
+        "province": "湖南",
+        "city": "省娄底",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/21 06:24",
+        "url": "http://www.nmc.cn/publish/alarm/43132241600000_20261221062441.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "湖南省娄底市涟源市",
+        "province": "湖南",
+        "city": "省娄底",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/21 06:25",
+        "url": "http://www.nmc.cn/publish/alarm/43138241600000_20261221062537.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
       },
       {
         "region": "云南省昭通市绥江县",
@@ -373,20 +433,6 @@
         "rank": 1,
         "issuetime": "2026/12/21 00:23",
         "url": "http://www.nmc.cn/publish/alarm/53062641600000_20261221002539.html",
-        "weight": 3,
-        "impact": "叶片冻伤，商品率下降",
-        "is_production_area": true,
-        "risk_score": 3
-      },
-      {
-        "region": "云南省昭通市鲁甸县",
-        "province": "云南",
-        "city": "省昭通",
-        "hazard": "霜冻",
-        "level": "蓝色",
-        "rank": 1,
-        "issuetime": "2026/12/20 23:37",
-        "url": "http://www.nmc.cn/publish/alarm/53062141600000_20261220234001.html",
         "weight": 3,
         "impact": "叶片冻伤，商品率下降",
         "is_production_area": true,
@@ -457,48 +503,6 @@
         "rank": 3,
         "issuetime": "2026/12/21 02:08",
         "url": "http://www.nmc.cn/publish/alarm/34102441600000_20261221020849.html",
-        "weight": 1,
-        "impact": "高速封路，运输延迟",
-        "is_production_area": false,
-        "risk_score": 3
-      },
-      {
-        "region": "广东省韶关市仁化县",
-        "province": "广东",
-        "city": "省韶关",
-        "hazard": "大雾",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/21 01:48",
-        "url": "http://www.nmc.cn/publish/alarm/44022441600000_20261221014909.html",
-        "weight": 1,
-        "impact": "高速封路，运输延迟",
-        "is_production_area": true,
-        "risk_score": 3
-      },
-      {
-        "region": "江西省上饶市三清山",
-        "province": "江西",
-        "city": "省上饶",
-        "hazard": "大雾",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/21 00:09",
-        "url": "http://www.nmc.cn/publish/alarm/36112341600000_20261221001130.html",
-        "weight": 1,
-        "impact": "高速封路，运输延迟",
-        "is_production_area": false,
-        "risk_score": 3
-      },
-      {
-        "region": "江西省吉安市井冈山市",
-        "province": "江西",
-        "city": "省吉安",
-        "hazard": "大雾",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/21 03:29",
-        "url": "http://www.nmc.cn/publish/alarm/36088141600000_20261221033135.html",
         "weight": 1,
         "impact": "高速封路，运输延迟",
         "is_production_area": false,
