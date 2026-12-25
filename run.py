@@ -115,6 +115,9 @@ def build_context() -> dict:
     peak_price = peak_date = None
     # 基准价取自最新一条实测点，把它的日期写进正文，避免读者误以为用的是当天价
     obs_date = (sorted(_obs, key=lambda p: p['date'])[-1]['date'] if _obs else today)
+    obs_gap_days = (bjnow().date() - date.fromisoformat(obs_date)).days
+    stale_txt = ('（最新实测锚点距今已 {0} 天，期间为模型沿用值，'
+                 '当日行情请以第九章多源汇总为准）').format(obs_gap_days) if obs_gap_days >= 3 else ''
     if _obs:
         _recent = [p for p in _obs
                    if 0 <= (bjnow().date() - date.fromisoformat(p['date'])).days <= 45]
@@ -194,8 +197,8 @@ def build_context() -> dict:
 
     summary = (
         '当前全国香葱处于季节性供给高峰下的低位承压期。' + CORE_REGION['name'] +
-        '产区红香葱产地中枢报 ' + str(red['current']) + ' 元/公斤，黑葱报 ' +
-        blk_current(fc) + ' 元/公斤（{0} 实测）；'.format(obs_date) + dod_txt +
+        '产区最新实测中枢（{0}）红香葱报 '.format(obs_date) + '{:.2f}'.format(red['current']) +
+        ' 元/公斤，黑葱报 ' + blk_current(fc) + ' 元/公斤' + stale_txt + '；' + dod_txt +
         drop_txt +
         '主导逻辑是「天气利好→丰产不丰收」的反向传导：主产区温光适宜、茬口衔接顺畅，'
         '供给持续扩容，而终端仅有刚性需求，渠道按需补库、低库存周转，缺乏集中备货拉涨动力。' +

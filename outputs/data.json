@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26 00:51（北京时间）",
-  "price_source": "人工录入实测观测点（146 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
+  "generated_at": "2026-12-26 00:56（北京时间）",
+  "price_source": "人工录入实测观测点（158 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
     "d3": {
@@ -212,7 +212,7 @@
     "hazard_stats": [
       [
         "大风",
-        31
+        32
       ],
       [
         "大雾",
@@ -220,7 +220,7 @@
       ],
       [
         "道路结冰",
-        18
+        17
       ],
       [
         "霜冻",
@@ -441,20 +441,6 @@
         "risk_score": 4
       },
       {
-        "region": "四川省雅安市雨城区",
-        "province": "四川",
-        "city": "省雅安",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/25 21:06",
-        "url": "http://www.nmc.cn/publish/alarm/51180241600000_20261225210603.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
         "region": "山东省淄博市",
         "province": "山东",
         "city": "省淄博",
@@ -523,23 +509,37 @@
         "impact": "运输受阻",
         "is_production_area": true,
         "risk_score": 4
+      },
+      {
+        "region": "新疆维吾尔自治区巴音郭楞蒙古自治州焉耆回族自治县",
+        "province": "新疆",
+        "city": "维吾尔自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/25 21:28",
+        "url": "http://www.nmc.cn/publish/alarm/65282641600000_20261225212820.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
       }
     ]
   },
   "forecast": {
     "红香葱": {
-      "current": 5.05,
-      "ma20": 4.49,
+      "current": 5.4,
+      "ma20": 4.86,
       "rows": [
         {
           "key": "d3",
           "label": "未来3天",
           "days": 3,
           "target_date": "2026-12-29",
-          "low": 5.26,
-          "high": 5.88,
-          "center": 5.57,
-          "delta_pct": 10.3,
+          "low": 5.63,
+          "high": 6.29,
+          "center": 5.96,
+          "delta_pct": 10.4,
           "band_pct": 5.5,
           "confidence": "高",
           "reasons": [
@@ -553,10 +553,10 @@
           "label": "未来1周",
           "days": 7,
           "target_date": "2027-01-02",
-          "low": 5.13,
-          "high": 5.84,
-          "center": 5.49,
-          "delta_pct": 8.7,
+          "low": 5.49,
+          "high": 6.26,
+          "center": 5.87,
+          "delta_pct": 8.8,
           "band_pct": 6.5,
           "confidence": "较高",
           "reasons": [
@@ -570,10 +570,10 @@
           "label": "未来半月",
           "days": 15,
           "target_date": "2027-01-10",
-          "low": 5.03,
-          "high": 5.97,
-          "center": 5.5,
-          "delta_pct": 8.9,
+          "low": 5.4,
+          "high": 6.4,
+          "center": 5.9,
+          "delta_pct": 9.2,
           "band_pct": 8.5,
           "confidence": "中",
           "reasons": [
@@ -587,10 +587,120 @@
           "label": "未来1月",
           "days": 30,
           "target_date": "2027-01-25",
-          "low": 4.93,
-          "high": 6.09,
-          "center": 5.51,
-          "delta_pct": 9.1,
+          "low": 5.29,
+          "high": 6.53,
+          "center": 5.91,
+          "delta_pct": 9.5,
+          "band_pct": 10.5,
+          "confidence": "中低",
+          "reasons": [
+            "大风(≥8级)8天",
+            "气温较常年偏低3.5℃，生长放缓供给延后",
+            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
+            "春节（丁未羊年）前 12 天，备货需求抬升"
+          ]
+        },
+        {
+          "key": "m2",
+          "label": "未来2月",
+          "days": 60,
+          "target_date": "2027-02-24",
+          "low": 4.4,
+          "high": 5.77,
+          "center": 5.09,
+          "delta_pct": -5.8,
+          "band_pct": 13.5,
+          "confidence": "低",
+          "reasons": [
+            "大风(≥8级)8天",
+            "气温较常年偏低3.5℃，生长放缓供给延后",
+            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
+            "春节（丁未羊年）后 18 天，备货需求渐退"
+          ]
+        },
+        {
+          "key": "m3",
+          "label": "未来3月",
+          "days": 90,
+          "target_date": "2027-03-26",
+          "low": 4.63,
+          "high": 6.46,
+          "center": 5.55,
+          "delta_pct": 2.7,
+          "band_pct": 16.5,
+          "confidence": "低（情景推演）",
+          "reasons": [
+            "大风(≥8级)8天",
+            "气温较常年偏低3.5℃，生长放缓供给延后",
+            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）"
+          ]
+        }
+      ]
+    },
+    "黑葱": {
+      "current": 4.7,
+      "ma20": 5.13,
+      "rows": [
+        {
+          "key": "d3",
+          "label": "未来3天",
+          "days": 3,
+          "target_date": "2026-12-29",
+          "low": 4.95,
+          "high": 5.53,
+          "center": 5.24,
+          "delta_pct": 11.5,
+          "band_pct": 5.5,
+          "confidence": "高",
+          "reasons": [
+            "大风(≥8级)1天",
+            "气温较常年偏低5.2℃，生长放缓供给延后",
+            "元旦前 3 天，备货需求抬升"
+          ]
+        },
+        {
+          "key": "w1",
+          "label": "未来1周",
+          "days": 7,
+          "target_date": "2027-01-02",
+          "low": 4.89,
+          "high": 5.57,
+          "center": 5.23,
+          "delta_pct": 11.4,
+          "band_pct": 6.5,
+          "confidence": "较高",
+          "reasons": [
+            "大风(≥8级)4天",
+            "气温较常年偏低2.2℃，生长放缓供给延后",
+            "元旦后 1 天，备货需求渐退"
+          ]
+        },
+        {
+          "key": "h1",
+          "label": "未来半月",
+          "days": 15,
+          "target_date": "2027-01-10",
+          "low": 4.94,
+          "high": 5.86,
+          "center": 5.4,
+          "delta_pct": 14.9,
+          "band_pct": 8.5,
+          "confidence": "中",
+          "reasons": [
+            "大风(≥8级)8天",
+            "气温较常年偏低3.5℃，生长放缓供给延后",
+            "春节（丁未羊年）前 27 天，备货需求抬升"
+          ]
+        },
+        {
+          "key": "m1",
+          "label": "未来1月",
+          "days": 30,
+          "target_date": "2027-01-25",
+          "low": 4.92,
+          "high": 6.08,
+          "center": 5.5,
+          "delta_pct": 17.1,
           "band_pct": 10.5,
           "confidence": "中低",
           "reasons": [
@@ -606,9 +716,9 @@
           "days": 60,
           "target_date": "2027-02-24",
           "low": 4.1,
-          "high": 5.38,
-          "center": 4.74,
-          "delta_pct": -6.2,
+          "high": 5.37,
+          "center": 4.73,
+          "delta_pct": 0.7,
           "band_pct": 13.5,
           "confidence": "低",
           "reasons": [
@@ -624,119 +734,9 @@
           "days": 90,
           "target_date": "2027-03-26",
           "low": 4.31,
-          "high": 6.02,
-          "center": 5.17,
-          "delta_pct": 2.3,
-          "band_pct": 16.5,
-          "confidence": "低（情景推演）",
-          "reasons": [
-            "大风(≥8级)8天",
-            "气温较常年偏低3.5℃，生长放缓供给延后",
-            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）"
-          ]
-        }
-      ]
-    },
-    "黑葱": {
-      "current": 5.7,
-      "ma20": 5.18,
-      "rows": [
-        {
-          "key": "d3",
-          "label": "未来3天",
-          "days": 3,
-          "target_date": "2026-12-29",
-          "low": 5.95,
-          "high": 6.64,
-          "center": 6.29,
-          "delta_pct": 10.4,
-          "band_pct": 5.5,
-          "confidence": "高",
-          "reasons": [
-            "大风(≥8级)1天",
-            "气温较常年偏低5.2℃，生长放缓供给延后",
-            "元旦前 3 天，备货需求抬升"
-          ]
-        },
-        {
-          "key": "w1",
-          "label": "未来1周",
-          "days": 7,
-          "target_date": "2027-01-02",
-          "low": 5.8,
-          "high": 6.61,
-          "center": 6.21,
-          "delta_pct": 8.9,
-          "band_pct": 6.5,
-          "confidence": "较高",
-          "reasons": [
-            "大风(≥8级)4天",
-            "气温较常年偏低2.2℃，生长放缓供给延后",
-            "元旦后 1 天，备货需求渐退"
-          ]
-        },
-        {
-          "key": "h1",
-          "label": "未来半月",
-          "days": 15,
-          "target_date": "2027-01-10",
-          "low": 5.71,
-          "high": 6.77,
-          "center": 6.24,
-          "delta_pct": 9.5,
-          "band_pct": 8.5,
-          "confidence": "中",
-          "reasons": [
-            "大风(≥8级)8天",
-            "气温较常年偏低3.5℃，生长放缓供给延后",
-            "春节（丁未羊年）前 27 天，备货需求抬升"
-          ]
-        },
-        {
-          "key": "m1",
-          "label": "未来1月",
-          "days": 30,
-          "target_date": "2027-01-25",
-          "low": 5.6,
-          "high": 6.92,
-          "center": 6.26,
+          "high": 6.01,
+          "center": 5.16,
           "delta_pct": 9.8,
-          "band_pct": 10.5,
-          "confidence": "中低",
-          "reasons": [
-            "大风(≥8级)8天",
-            "气温较常年偏低3.5℃，生长放缓供给延后",
-            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
-            "春节（丁未羊年）前 12 天，备货需求抬升"
-          ]
-        },
-        {
-          "key": "m2",
-          "label": "未来2月",
-          "days": 60,
-          "target_date": "2027-02-24",
-          "low": 4.66,
-          "high": 6.11,
-          "center": 5.38,
-          "delta_pct": -5.5,
-          "band_pct": 13.5,
-          "confidence": "低",
-          "reasons": [
-            "大风(≥8级)8天",
-            "气温较常年偏低3.5℃，生长放缓供给延后",
-            "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
-            "春节（丁未羊年）后 18 天，备货需求渐退"
-          ]
-        },
-        {
-          "key": "m3",
-          "label": "未来3月",
-          "days": 90,
-          "target_date": "2027-03-26",
-          "low": 4.9,
-          "high": 6.84,
-          "center": 5.87,
-          "delta_pct": 3.0,
           "band_pct": 16.5,
           "confidence": "低（情景推演）",
           "reasons": [
@@ -39327,7 +39327,7 @@
     "total_forecasts": 42,
     "task_count": 5,
     "window_days": 3,
-    "files_scanned": 303,
-    "dir": "/home/runner/work/xiangcong-monitor/xiangcong-monitor/data/sources"
+    "files_scanned": 305,
+    "dir": "C:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
   }
 }
