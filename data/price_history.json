@@ -1600,6 +1600,30 @@
       "price": 5.4,
       "source": "model",
       "note": "模型基准值"
+    },
+    {
+      "date": "2026-12-26",
+      "variety": "红香葱",
+      "market": "云南产地（综合交易价）",
+      "price": 5.4,
+      "source": "observed",
+      "note": "回补自 data/sources/chatgpt_2026-12-27.json（2026-12-26）：云南产地综合交易价 5.1-5.7 元/公斤取中 5.40；商品/精品葱产地交易口径，非泸西通货地头价；交叉印证任务 chatgpt,gemini,xiangcong"
+    },
+    {
+      "date": "2026-12-26",
+      "variety": "黑葱",
+      "market": "云南产地（综合交易价）",
+      "price": 4.7,
+      "source": "observed",
+      "note": "回补自 data/sources/chatgpt_2026-12-27.json（2026-12-26）：云南产地综合交易价 4.5-4.9 元/公斤取中 4.70；商品/精品葱产地交易口径，非泸西通货地头价；交叉印证任务 chatgpt,gemini,xiangcong"
+    },
+    {
+      "date": "2026-12-27",
+      "variety": "红香葱",
+      "market": "云南产地（模型估算）",
+      "price": 5.4,
+      "source": "model",
+      "note": "模型基准值"
     }
   ],
   "spot_quotes": [
