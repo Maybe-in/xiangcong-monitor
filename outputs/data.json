@@ -1,198 +1,198 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27 00:22（北京时间）",
+  "generated_at": "2026-12-27 06:43（北京时间）",
   "price_source": "人工录入实测观测点（160 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
     "d3": {
-      "tmax_avg": 17.5,
-      "tmin_avg": 5.0,
+      "tmax_avg": 17.3,
+      "tmin_avg": 4.6,
       "precip_total": 0,
       "rainy_days": 0,
       "heavy_rain_days": 0,
       "gale_days": 2,
-      "wind_max": 21.8,
+      "wind_max": 21.2,
       "dominant": "局部多云"
     },
     "w1": {
-      "tmax_avg": 17.4,
-      "tmin_avg": 6.0,
+      "tmax_avg": 17.8,
+      "tmin_avg": 5.2,
       "precip_total": 0,
       "rainy_days": 0,
       "heavy_rain_days": 0,
-      "gale_days": 4,
-      "wind_max": 28.8,
+      "gale_days": 5,
+      "wind_max": 28.7,
       "dominant": "局部多云"
     },
     "h1": {
-      "tmax_avg": 16.4,
-      "tmin_avg": 4.2,
-      "precip_total": 2.1,
-      "rainy_days": 0,
+      "tmax_avg": 14.6,
+      "tmin_avg": 3.2,
+      "precip_total": 4.7,
+      "rainy_days": 3,
       "heavy_rain_days": 0,
-      "gale_days": 4,
-      "wind_max": 28.4,
+      "gale_days": 5,
+      "wind_max": 26.6,
       "dominant": "毛毛雨"
     },
     "m1": {
-      "tmax_avg": 16.9,
-      "tmin_avg": 5.1,
-      "precip_total": 2.1,
-      "rainy_days": 0,
+      "tmax_avg": 16.1,
+      "tmin_avg": 4.1,
+      "precip_total": 4.7,
+      "rainy_days": 3,
       "heavy_rain_days": 0,
-      "gale_days": 8,
-      "wind_max": 28.8,
+      "gale_days": 10,
+      "wind_max": 28.7,
       "dominant": "毛毛雨"
     }
   },
   "weather_daily": [
     {
       "date": "2026-12-27",
-      "tmax": 11.6,
-      "tmin": 1.3,
+      "tmax": 11.4,
+      "tmin": 1.1,
       "precip": 0,
       "pop": 0,
-      "wind": 14.3,
+      "wind": 16.1,
       "code": 3,
       "weather": "阴"
     },
     {
       "date": "2026-12-28",
-      "tmax": 18.7,
-      "tmin": 4.5,
+      "tmax": 18.4,
+      "tmin": 3.6,
       "precip": 0,
       "pop": 0,
-      "wind": 19.9,
+      "wind": 19.1,
       "code": 2,
       "weather": "局部多云"
     },
     {
       "date": "2026-12-29",
-      "tmax": 22.3,
-      "tmin": 9.3,
+      "tmax": 22.1,
+      "tmin": 9.2,
       "precip": 0,
       "pop": 0,
-      "wind": 21.8,
+      "wind": 21.2,
       "code": 2,
       "weather": "局部多云"
     },
     {
       "date": "2026-12-30",
-      "tmax": 23.4,
-      "tmin": 10.2,
+      "tmax": 23.2,
+      "tmin": 10.0,
       "precip": 0,
       "pop": 0,
-      "wind": 28.8,
+      "wind": 28.7,
       "code": 0,
       "weather": "晴"
     },
     {
       "date": "2026-12-31",
-      "tmax": 20.4,
-      "tmin": 8.7,
+      "tmax": 19.6,
+      "tmin": 5.6,
       "precip": 0,
       "pop": 0,
-      "wind": 19.4,
+      "wind": 20.1,
       "code": 2,
       "weather": "局部多云"
     },
     {
       "date": "2027-01-01",
-      "tmax": 16.8,
-      "tmin": 5.7,
+      "tmax": 18.6,
+      "tmin": 4.7,
       "precip": 0,
       "pop": 0,
-      "wind": 13.2,
+      "wind": 20.4,
       "code": 45,
       "weather": "雾"
     },
     {
       "date": "2027-01-02",
-      "tmax": 8.7,
-      "tmin": 2.5,
+      "tmax": 11.0,
+      "tmin": 1.9,
       "precip": 0,
       "pop": 34,
-      "wind": 8.3,
+      "wind": 11.7,
       "code": 45,
       "weather": "雾"
     },
     {
       "date": "2027-01-03",
-      "tmax": 13.0,
-      "tmin": 2.2,
-      "precip": 0.6,
+      "tmax": 9.4,
+      "tmin": 1.6,
+      "precip": 0,
       "pop": 12,
-      "wind": 12.8,
-      "code": 51,
-      "weather": "毛毛雨"
+      "wind": 8.1,
+      "code": 3,
+      "weather": "阴"
     },
     {
       "date": "2027-01-04",
-      "tmax": 18.6,
-      "tmin": 6.1,
+      "tmax": 14.0,
+      "tmin": 4.3,
       "precip": 0,
       "pop": 4,
-      "wind": 24.0,
-      "code": 45,
-      "weather": "雾"
+      "wind": 17.5,
+      "code": 3,
+      "weather": "阴"
     },
     {
       "date": "2027-01-05",
-      "tmax": 13.8,
-      "tmin": 5.0,
-      "precip": 0.3,
+      "tmax": 9.9,
+      "tmin": 3.8,
+      "precip": 1.2,
       "pop": 10,
-      "wind": 13.8,
+      "wind": 11.0,
       "code": 51,
       "weather": "毛毛雨"
     },
     {
       "date": "2027-01-06",
-      "tmax": 10.8,
-      "tmin": 3.3,
-      "precip": 0.9,
+      "tmax": 18.5,
+      "tmin": 3.8,
+      "precip": 0,
       "pop": 2,
-      "wind": 11.7,
-      "code": 51,
-      "weather": "毛毛雨"
+      "wind": 24.7,
+      "code": 45,
+      "weather": "雾"
     },
     {
       "date": "2027-01-07",
-      "tmax": 20.6,
-      "tmin": 5.3,
+      "tmax": 16.6,
+      "tmin": 3.5,
       "precip": 0,
       "pop": 4,
-      "wind": 27.6,
+      "wind": 19.7,
       "code": 45,
       "weather": "雾"
     },
     {
       "date": "2027-01-08",
-      "tmax": 15.8,
-      "tmin": 4.4,
-      "precip": 0,
+      "tmax": 13.3,
+      "tmin": 2.9,
+      "precip": 0.6,
       "pop": 14,
-      "wind": 14.9,
-      "code": 45,
-      "weather": "雾"
+      "wind": 13.5,
+      "code": 51,
+      "weather": "毛毛雨"
     },
     {
       "date": "2027-01-09",
-      "tmax": 19.5,
-      "tmin": 4.4,
-      "precip": 0,
+      "tmax": 17.1,
+      "tmin": 6.4,
+      "precip": 1.8,
       "pop": 7,
-      "wind": 22.9,
-      "code": 45,
-      "weather": "雾"
+      "wind": 26.6,
+      "code": 51,
+      "weather": "毛毛雨"
     },
     {
       "date": "2027-01-10",
-      "tmax": 19.1,
-      "tmin": 3.3,
-      "precip": 0.3,
-      "pop": 16,
-      "wind": 28.4,
+      "tmax": 17.7,
+      "tmin": -0.3,
+      "precip": 1.05,
+      "pop": 23,
+      "wind": 25.0,
       "code": 51,
       "weather": "毛毛雨"
     },
@@ -201,7 +201,7 @@
       "tmax": null,
       "tmin": null,
       "precip": 0,
-      "pop": 19,
+      "pop": 15,
       "wind": 0,
       "code": null,
       "weather": "—"
@@ -212,30 +212,26 @@
     "hazard_stats": [
       [
         "霜冻",
-        52
+        45
       ],
       [
         "大雾",
-        23
-      ],
-      [
-        "道路结冰",
-        12
+        33
       ],
       [
         "大风",
         9
       ],
       [
-        "寒潮",
-        1
-      ],
-      [
-        "寒冷",
-        1
+        "道路结冰",
+        8
       ],
       [
         "低温",
+        3
+      ],
+      [
+        "寒潮",
         1
       ],
       [
@@ -329,20 +325,6 @@
         "risk_score": 4
       },
       {
-        "region": "四川省凉山彝族自治州昭觉县",
-        "province": "四川",
-        "city": "省凉山彝族自治州昭觉",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/26 21:35",
-        "url": "http://www.nmc.cn/publish/alarm/51343141600000_20261226213505.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
         "region": "四川省眉山市洪雅县",
         "province": "四川",
         "city": "省眉山",
@@ -357,59 +339,17 @@
         "risk_score": 4
       },
       {
-        "region": "四川省阿坝藏族羌族自治州九寨沟县",
-        "province": "四川",
-        "city": "省阿坝藏族羌族自治州九寨沟",
+        "region": "新疆维吾尔自治区克孜勒苏柯尔克孜自治州乌恰县",
+        "province": "新疆",
+        "city": "维吾尔自治",
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/26 21:20",
-        "url": "http://www.nmc.cn/publish/alarm/51322541600000_20261226212005.html",
+        "issuetime": "2026/12/27 00:30",
+        "url": "http://www.nmc.cn/publish/alarm/65302441600000_20261227003053.html",
         "weight": 2,
         "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
-        "region": "四川省雅安市天全县",
-        "province": "四川",
-        "city": "省雅安",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/26 21:16",
-        "url": "http://www.nmc.cn/publish/alarm/51182541600000_20261226211616.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
-        "region": "四川省雅安市汉源县",
-        "province": "四川",
-        "city": "省雅安",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/26 21:20",
-        "url": "http://www.nmc.cn/publish/alarm/51182341600000_20261226212046.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
-        "region": "四川省雅安市芦山县",
-        "province": "四川",
-        "city": "省雅安",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/26 21:18",
-        "url": "http://www.nmc.cn/publish/alarm/51182641600000_20261226211816.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
+        "is_production_area": false,
         "risk_score": 4
       },
       {
@@ -523,6 +463,62 @@
         "impact": "叶片冻伤，商品率下降",
         "is_production_area": true,
         "risk_score": 3
+      },
+      {
+        "region": "云南省昆明市呈贡区",
+        "province": "云南",
+        "city": "省昆明",
+        "hazard": "霜冻",
+        "level": "蓝色",
+        "rank": 1,
+        "issuetime": "2026/12/26 21:57",
+        "url": "http://www.nmc.cn/publish/alarm/53011441600000_20261226215953.html",
+        "weight": 3,
+        "impact": "叶片冻伤，商品率下降",
+        "is_production_area": true,
+        "risk_score": 3
+      },
+      {
+        "region": "云南省昆明市安宁市",
+        "province": "云南",
+        "city": "省昆明",
+        "hazard": "霜冻",
+        "level": "蓝色",
+        "rank": 1,
+        "issuetime": "2026/12/26 23:14",
+        "url": "http://www.nmc.cn/publish/alarm/53018141600000_20261226231638.html",
+        "weight": 3,
+        "impact": "叶片冻伤，商品率下降",
+        "is_production_area": true,
+        "risk_score": 3
+      },
+      {
+        "region": "云南省昆明市官渡区",
+        "province": "云南",
+        "city": "省昆明",
+        "hazard": "霜冻",
+        "level": "蓝色",
+        "rank": 1,
+        "issuetime": "2026/12/26 22:52",
+        "url": "http://www.nmc.cn/publish/alarm/53011141600000_20261226225453.html",
+        "weight": 3,
+        "impact": "叶片冻伤，商品率下降",
+        "is_production_area": true,
+        "risk_score": 3
+      },
+      {
+        "region": "云南省红河哈尼族彝族自治州弥勒市",
+        "province": "云南",
+        "city": "省红河哈尼族彝族自治州弥勒",
+        "hazard": "寒潮",
+        "level": "蓝色",
+        "rank": 1,
+        "issuetime": "2026/12/26 22:38",
+        "url": "http://www.nmc.cn/publish/alarm/53250441600000_20261226224049.html",
+        "weight": 3,
+        "impact": "生长停滞，但常推高菜价（双刃剑）",
+        "is_production_area": true,
+        "risk_score": 3
       }
     ]
   },
@@ -536,10 +532,10 @@
           "label": "未来3天",
           "days": 3,
           "target_date": "2026-12-30",
-          "low": 5.36,
-          "high": 5.98,
-          "center": 5.67,
-          "delta_pct": 5.0,
+          "low": 5.37,
+          "high": 6.0,
+          "center": 5.68,
+          "delta_pct": 5.2,
           "band_pct": 5.5,
           "confidence": "高",
           "reasons": [
@@ -552,14 +548,14 @@
           "label": "未来1周",
           "days": 7,
           "target_date": "2027-01-03",
-          "low": 5.32,
-          "high": 6.06,
-          "center": 5.69,
-          "delta_pct": 5.4,
+          "low": 5.35,
+          "high": 6.1,
+          "center": 5.72,
+          "delta_pct": 6.0,
           "band_pct": 6.5,
           "confidence": "较高",
           "reasons": [
-            "大风(≥8级)4天",
+            "大风(≥8级)5天",
             "春节（丁未羊年）前 34 天，备货需求抬升"
           ]
         },
@@ -575,7 +571,8 @@
           "band_pct": 8.5,
           "confidence": "中",
           "reasons": [
-            "大风(≥8级)8天",
+            "大风(≥8级)10天",
+            "气温较常年偏低1.0℃，生长放缓供给延后",
             "春节（丁未羊年）前 26 天，备货需求抬升"
           ]
         },
@@ -591,7 +588,8 @@
           "band_pct": 10.5,
           "confidence": "中低",
           "reasons": [
-            "大风(≥8级)8天",
+            "大风(≥8级)10天",
+            "气温较常年偏低1.0℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
             "春节（丁未羊年）前 11 天，备货需求抬升"
           ]
@@ -608,7 +606,8 @@
           "band_pct": 13.5,
           "confidence": "低",
           "reasons": [
-            "大风(≥8级)8天",
+            "大风(≥8级)10天",
+            "气温较常年偏低1.0℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
             "春节（丁未羊年）后 19 天，备货需求渐退"
           ]
@@ -625,7 +624,8 @@
           "band_pct": 16.5,
           "confidence": "低（情景推演）",
           "reasons": [
-            "大风(≥8级)8天",
+            "大风(≥8级)10天",
+            "气温较常年偏低1.0℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）"
           ]
         }
@@ -640,10 +640,10 @@
           "label": "未来3天",
           "days": 3,
           "target_date": "2026-12-30",
-          "low": 4.7,
-          "high": 5.25,
-          "center": 4.98,
-          "delta_pct": 5.9,
+          "low": 4.72,
+          "high": 5.27,
+          "center": 4.99,
+          "delta_pct": 6.2,
           "band_pct": 5.5,
           "confidence": "高",
           "reasons": [
@@ -656,14 +656,14 @@
           "label": "未来1周",
           "days": 7,
           "target_date": "2027-01-03",
-          "low": 4.73,
-          "high": 5.39,
-          "center": 5.06,
-          "delta_pct": 7.7,
+          "low": 4.76,
+          "high": 5.42,
+          "center": 5.09,
+          "delta_pct": 8.3,
           "band_pct": 6.5,
           "confidence": "较高",
           "reasons": [
-            "大风(≥8级)4天",
+            "大风(≥8级)5天",
             "春节（丁未羊年）前 34 天，备货需求抬升"
           ]
         },
@@ -679,7 +679,8 @@
           "band_pct": 8.5,
           "confidence": "中",
           "reasons": [
-            "大风(≥8级)8天",
+            "大风(≥8级)10天",
+            "气温较常年偏低1.0℃，生长放缓供给延后",
             "春节（丁未羊年）前 26 天，备货需求抬升"
           ]
         },
@@ -695,7 +696,8 @@
           "band_pct": 10.5,
           "confidence": "中低",
           "reasons": [
-            "大风(≥8级)8天",
+            "大风(≥8级)10天",
+            "气温较常年偏低1.0℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
             "春节（丁未羊年）前 11 天，备货需求抬升"
           ]
@@ -712,7 +714,8 @@
           "band_pct": 13.5,
           "confidence": "低",
           "reasons": [
-            "大风(≥8级)8天",
+            "大风(≥8级)10天",
+            "气温较常年偏低1.0℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）",
             "春节（丁未羊年）后 19 天，备货需求渐退"
           ]
@@ -729,7 +732,8 @@
           "band_pct": 16.5,
           "confidence": "低（情景推演）",
           "reasons": [
-            "大风(≥8级)8天",
+            "大风(≥8级)10天",
+            "气温较常年偏低1.0℃，生长放缓供给延后",
             "超出 16 天逐日预报范围，改用气候态推演：超强厄尔尼诺 12 月峰值背景下冬季降水总体偏多、冷暖起伏大（国家气候中心 12 月展望）"
           ]
         }
