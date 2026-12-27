@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28 06:50（北京时间）",
+  "generated_at": "2026-12-28 07:09（北京时间）",
   "price_source": "人工录入实测观测点（162 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -101,7 +101,7 @@
       "tmax": 13.0,
       "tmin": 4.4,
       "precip": 0,
-      "pop": 16,
+      "pop": 12,
       "wind": 14.0,
       "code": 45,
       "weather": "雾"
@@ -111,7 +111,7 @@
       "tmax": 14.2,
       "tmin": 3.8,
       "precip": 0,
-      "pop": 12,
+      "pop": 10,
       "wind": 14.2,
       "code": 3,
       "weather": "阴"
@@ -121,7 +121,7 @@
       "tmax": 20.1,
       "tmin": 5.0,
       "precip": 0.3,
-      "pop": 4,
+      "pop": 14,
       "wind": 24.3,
       "code": 51,
       "weather": "毛毛雨"
@@ -131,7 +131,7 @@
       "tmax": 8.8,
       "tmin": 2.7,
       "precip": 2.7,
-      "pop": 12,
+      "pop": 27,
       "wind": 14.8,
       "code": 51,
       "weather": "毛毛雨"
@@ -141,7 +141,7 @@
       "tmax": 11.4,
       "tmin": 2.4,
       "precip": 0,
-      "pop": 10,
+      "pop": 4,
       "wind": 10.9,
       "code": 3,
       "weather": "阴"
@@ -151,7 +151,7 @@
       "tmax": 17.7,
       "tmin": 3.0,
       "precip": 0,
-      "pop": 2,
+      "pop": 9,
       "wind": 23.8,
       "code": 3,
       "weather": "阴"
@@ -161,7 +161,7 @@
       "tmax": 6.3,
       "tmin": 1.0,
       "precip": 1.2,
-      "pop": 8,
+      "pop": 10,
       "wind": 12.1,
       "code": 51,
       "weather": "毛毛雨"
@@ -181,7 +181,7 @@
       "tmax": 15.9,
       "tmin": 5.5,
       "precip": 0.6,
-      "pop": 16,
+      "pop": 14,
       "wind": 26.6,
       "code": 51,
       "weather": "毛毛雨"
@@ -191,7 +191,7 @@
       "tmax": 18.2,
       "tmin": 6.5,
       "precip": 0,
-      "pop": 35,
+      "pop": 34,
       "wind": 25.0,
       "code": 45,
       "weather": "雾"
@@ -212,7 +212,7 @@
     "hazard_stats": [
       [
         "大雾",
-        37
+        38
       ],
       [
         "霜冻",
@@ -239,12 +239,12 @@
         2
       ],
       [
-        "暴雪",
+        "道路冰雪",
         2
       ],
       [
-        "道路冰雪",
-        2
+        "暴雪",
+        1
       ],
       [
         "地质灾害",
