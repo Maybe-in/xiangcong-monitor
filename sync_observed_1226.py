@@ -6,12 +6,15 @@
 """
 from __future__ import annotations
 import collections
+import datetime as _dt
 import glob
 import json
 import os
 
 HIST = "data/price_history.json"
 START = "2026-12-13"  # 12-12 及之前已有 observed 点
+# 默认回补至昨日（避免当日尚未定稿的快照）；可用 OBS_END 覆盖
+END = os.environ.get("OBS_END") or (_dt.date.today() - _dt.timedelta(days=1)).isoformat()
 
 hist = json.load(open(HIST, encoding="utf-8"))
 series = hist.setdefault("series", [])
@@ -26,7 +29,7 @@ for path in sorted(glob.glob("data/sources/*.json")):
         continue
     for q in d.get("quotes", []):
         dt = q.get("date", "")
-        if dt < START or dt > "2026-12-26":
+        if dt < START or dt > END:
             continue
         market = str(q.get("market", ""))
         note = str(q.get("note", ""))
