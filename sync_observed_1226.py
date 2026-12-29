@@ -68,6 +68,48 @@ for (dt, var), band_map in sorted(cand.items()):
         "note": note,
     })
 
+# 昆明王旗营小葱：多源交叉印证的真实报价，补齐长期停留在 12-12 的 observed 序列
+WQY_START = "2026-12-26"
+wqy_cand = collections.defaultdict(lambda: collections.defaultdict(set))
+for path in sorted(glob.glob("data/sources/*.json")):
+    fn = os.path.basename(path)
+    try:
+        d = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        continue
+    for q in d.get("quotes", []):
+        dt = q.get("date", "")
+        if dt < WQY_START or dt > END:
+            continue
+        m = str(q.get("market", ""))
+        if "王旗营" not in m:
+            continue
+        text = str(q.get("variety", "")) + " " + m + " " + str(q.get("note", ""))
+        if "小葱" not in text or "大葱" in text:
+            continue
+        low, high, mid = q.get("low"), q.get("high"), q.get("mid")
+        if not all(isinstance(x, (int, float)) for x in (low, high, mid)):
+            continue
+        wqy_cand[dt][(low, high, mid)].add(fn)
+
+for dt, band_map in sorted(wqy_cand.items()):
+    (low, high, mid), files = max(
+        band_map.items(), key=lambda kv: (len(kv[1]), kv[0][2])
+    )
+    if len(files) < 2:
+        continue  # 至少两源交叉印证，避免单源口径误入
+    fn = sorted(files)[0]
+    srcs = ",".join(sorted({f.rsplit("_", 1)[0] for f in files}))
+    new_pts.append({
+        "date": dt,
+        "variety": "小葱",
+        "market": "昆明王旗营",
+        "price": mid,
+        "source": "observed",
+        "note": ("回补自 data/sources/{0}（{1}）：昆明景臻-王旗营小葱批发价 {2:.2f} 元/公斤"
+                 "（前一日交易量见源报价说明）；交叉印证任务 {3}").format(fn, dt, mid, srcs),
+    })
+
 # 幂等：先移除同 (date, variety) 的 observed 点，再插入
 keys = {(p["date"], p["variety"]) for p in new_pts}
 series = [p for p in series
@@ -78,6 +120,9 @@ hist["series"] = series
 
 with open(HIST, "w", encoding="utf-8") as f:
     json.dump(hist, f, ensure_ascii=False, indent=2)
+
+print("回补 王旗营小葱 observed 点数:",
+      sum(1 for p in new_pts if p["variety"] == "小葱"))
 
 print("回补 observed 点数:", len(new_pts))
 for p in new_pts:

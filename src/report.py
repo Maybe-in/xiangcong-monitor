@@ -239,6 +239,29 @@ def _quote_find(quotes: list[dict], market_kw: str, item: str) -> dict | None:
     return None
 
 
+# 旧「云南产区报价单」静态口径（白葱/包地/精品好货等）已停更，超过该天数一律不进当日盘口
+FRESH_QUOTE_DAYS = 7
+
+
+def _fresh_quotes(lst: list[dict], data_date: str, max_age: int = FRESH_QUOTE_DAYS):
+    """按数据日期过滤报价：只保留近 max_age 天内的真实报价，返回 (有效, 停更最大日期)。"""
+    try:
+        cutoff = (date.fromisoformat(data_date) - timedelta(days=max_age)).isoformat()
+    except ValueError:
+        cutoff = "0000-00-00"
+    fresh = [q for q in (lst or []) if str(q.get("date", "")) >= cutoff]
+    stale_dates = sorted({str(q.get("date", "")) for q in (lst or []) if q not in fresh})
+    return fresh, (stale_dates[-1] if stale_dates else None)
+
+
+def _band_of_last(pts: list[dict]) -> str:
+    """从最新 observed 点备注中提取真实报价区间（如 5.1-5.7 元/公斤取中 5.40）。"""
+    if not pts:
+        return "—"
+    m = re.search(r"(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)\s*元/公斤取中", str(pts[-1].get("note", "")))
+    return f"{m.group(1)}-{m.group(2)}" if m else "—"
+
+
 def _arrow(chg: float | None) -> str:
     if chg is None:
         return '<span class="arrow-flat">—</span>'
@@ -290,13 +313,26 @@ def _stat_bars(samples: list[dict], title: str) -> str:
 def build_board(ctx: dict) -> str:
     """仿「小香葱行情」小程序的三页签盘口：产地行情 / 全国行情 / 行情解析。"""
     hist = ctx["history"]
-    quotes = ctx.get("spot_quotes", [])
     data_date = ctx.get("data_date", ctx["today"])
+    quotes, stale_spot = _fresh_quotes(ctx.get("spot_quotes", []), data_date)
+    white_all, stale_wht = _fresh_quotes(hist.get("white_quotes", []), data_date)
+    mu_all, stale_mu = _fresh_quotes(hist.get("mu_quotes", []), data_date)
+    stale_dates = [d for d in (stale_spot, stale_wht, stale_mu) if d]
+    stale_max = max(stale_dates) if stale_dates else None
+    stale_note = (
+        f'<div class="note">数据时效说明：旧「云南产区报价单」口径（白葱·白铁杆、'
+        f'红香葱精品好货、元/亩包地价等）最近更新于 {esc(stale_max)}，已停更超过 '
+        f'{FRESH_QUOTE_DAYS} 天，未纳入当日盘口实时统计；本页展示的报价均为近 '
+        f'{FRESH_QUOTE_DAYS} 日有效数据。</div>' if stale_max else "")
     mkt = ctx.get("market_api") or {}
 
     red_pts = _series_obs(hist, "红香葱")
     blk_pts = _series_obs(hist, "黑葱")
     xcong_pts = _series_obs(hist, "小葱")
+    obs_date = red_pts[-1]["date"] if red_pts else data_date
+    red_band = _band_of_last(red_pts)
+    blk_band = _band_of_last(blk_pts)
+    x_band = _band_of_last(xcong_pts)
 
     def pair(pts):
         if len(pts) >= 2:
@@ -378,22 +414,26 @@ def build_board(ctx: dict) -> str:
             f'<td class="num">{arrow}</td>'
             f'<td><a class="see" href="{link}"{onclick_html}>查看</a></td></tr>')
 
-    # 产地行情（泸西/滇中）——集散净葱为实测，A货为区间上沿推算；毛葱地头价另列（口径不同）
-    add("红葱（泸西集散·净葱）", rng(q_red_local), red_prev, red_today,
-        note="泸西产区集散成交均价（精品净葱口径），模型基准",
-        sname="红葱", cal="泸西集散·净葱")
-    add("红葱 A货（精品净葱）", rng(q_red_local), None, up_edge(q_red_local),
-        tag="推算", note="取当日集散区间上沿，仅供结构参考")
-    add("黑葱（泸西集散·净葱）", rng(q_blk_local), blk_prev, blk_today,
-        note="泸西产区集散成交均价（净葱口径）", sname="黑葱", cal="泸西集散·净葱")
-    add("黑葱 A货（中条）", None, None, up_edge(q_blk_local),
-        tag="推算", note="取当日集散区间上沿")
-    # 全省综合 + 主要销区
-    add("红香葱（云南全省综合）", rng(q_red_all), None, q_red_all.get("mid"),
-        sname="红香葱", cal="云南全省综合")
-    add("黑葱（云南全省综合）", rng(q_blk_all), None, q_blk_all.get("mid"),
-        sname="黑葱", cal="云南全省综合")
-    add("小葱（昆明王旗营批发）", rng(q_wqy), x_prev, x_today,
+    # 产地行情：区间与中枢同源（最新多源交叉印证 observed 锚点），杜绝旧报价单与新中枢错配
+    add("红葱（云南产地综合交易价）", red_band, red_prev, red_today,
+        note=f"云南产地综合交易价 {obs_date} 多源交叉印证取中；商品/精品葱口径，非泸西通货地头价",
+        sname="红葱", cal="云南产地综合交易价")
+    add("红葱 A货（综合上沿）", red_band, None, up_edge({"range": red_band}),
+        tag="推算", note="取当日综合交易价区间上沿，仅供结构参考")
+    add("黑葱（云南产地综合交易价）", blk_band, blk_prev, blk_today,
+        note=f"云南产地综合交易价 {obs_date} 多源交叉印证取中；商品/精品葱口径，非泸西通货地头价",
+        sname="黑葱", cal="云南产地综合交易价")
+    add("黑葱 A货（中条）", None, None, up_edge({"range": blk_band}),
+        tag="推算", note="取当日综合交易价区间上沿")
+    # 全省综合（仅近 7 日有真实报价时展示）+ 主要销区
+    if q_red_all:
+        add("红香葱（云南全省综合）", rng(q_red_all), None, q_red_all.get("mid"),
+            sname="红香葱", cal="云南全省综合")
+    if q_blk_all:
+        add("黑葱（云南全省综合）", rng(q_blk_all), None, q_blk_all.get("mid"),
+            sname="黑葱", cal="云南全省综合")
+    add("小葱（昆明王旗营批发）", x_band if x_band != "—" else rng(q_wqy), x_prev, x_today,
+        note=f"昆明景臻-王旗营小葱批发实测（{xcong_pts[-1]['date'] if xcong_pts else obs_date}）",
         sname="小葱", cal="销区批发（王旗营）")
     # ---- 惠农网产地接口（泸西香葱真实报价）----
     cnhnb = (mkt.get("cnhnb") or {}).get("rows", [])
@@ -421,19 +461,19 @@ def build_board(ctx: dict) -> str:
         (f"{round(red2 * 1000)} 元/吨" if red2 else None), tag="模型",
         link="#sec6-forecast",
         note="全国无葱类期货合约与公开远期盘；取模型2个月远期中枢折算元/吨（情景推演，非成交价）")
-    # 黑葱中条 A货（2吨）整车吨级批发盘：无公开接口，按泸西黑葱通货上沿×1000推算元/吨
-    blk_up = up_edge(q_blk_local)
+    # 黑葱中条 A货（2吨）整车吨级批发盘：无公开接口，按当日云南产地综合交易价上沿×1000推算元/吨
+    blk_up = up_edge({"range": blk_band})
     add("黑葱中条 A货（2吨）", "—", None,
         (f"{round(blk_up * 1000)} 元/吨" if blk_up else None),
         tag="推算", link="#sec6-spot", onclick="bdGo(1,'sec6-spot',this);return false;",
-        note="整车吨级批发盘无公开接口；按泸西黑葱集散上沿×1000 推算元/吨")
+        note=f"整车吨级批发盘无公开接口；按 {obs_date} 云南产地综合交易价上沿×1000 推算元/吨")
 
     # ---- 白葱（白铁杆）与包地价（元/亩）：云南产区报价单实测口径 ----
     def _qget(lst, item):
         hit = [q for q in lst if q.get("item") == item]
         return hit[-1] if hit else None
 
-    wht = _qget(hist.get("white_quotes", []), "白铁杆（白葱）")
+    wht = _qget(white_all, "白铁杆（白葱）")
     if wht:
         add("白葱·白铁杆（云南产区）", rng(wht), wht.get("prev"), wht.get("mid"),
             tag="实测", link="#sec6-spot", onclick="bdGo(1,'sec6-spot',this);return false;",
@@ -441,16 +481,16 @@ def build_board(ctx: dict) -> str:
             note=f"产区报价单 {wht['date']}：{wht['range']} 元/kg（昨日 {wht.get('prev')}）。"
                  f"白葱与红/黑葱同季竞争，可作为香葱总供给的交叉验证")
 
-    red_jp = _qget(hist.get("white_quotes", []), "红香葱（精品好货）")
+    red_jp = _qget(white_all, "红香葱（精品好货）")
     if red_jp:
         add("红香葱（精品好货）", rng(red_jp), red_jp.get("prev"), red_jp.get("mid"),
             tag="实测", link="#sec6-spot", onclick="bdGo(1,'sec6-spot',this);return false;",
             sname="红香葱", cal="云南产区·精品好货",
             note=f"产区报价单 {red_jp['date']}：{red_jp['range']} 元/kg（昨日 {red_jp.get('prev')}）。"
-                 f"精品好货口径，高于全省综合交易价（{rng(q_red_all)}），反映优质优价价差")
+                 f"精品好货口径，高于全省综合交易价（{rng(q_red_all) or red_band}），反映优质优价价差")
 
     # 包地价按「元/亩」计价，不并入元/kg 横截面（cal=None 排除）
-    for q in hist.get("mu_quotes", []):
+    for q in mu_all:
         add(q["item"], rng(q), q.get("prev"), f"{int(q['mid'])} 元/亩",
             tag="实测", link="#sec6-spot", onclick="bdGo(1,'sec6-spot',this);return false;",
             today_val=q.get("mid"),
@@ -558,7 +598,8 @@ def build_board(ctx: dict) -> str:
       {''.join(s_rows) or '<tr><td colspan="6">暂无数据</td></tr>'}
     </table>
     <div class="legend">口径提示：不同市场口径不可直接横比——「云南产地综合交易价」为全省加权综合价，
-      高于单一产区集散报价；滇中产区报价为预测模型基准口径；北方销区「葱/大葱」多为大葱口径，仅作参照。</div>"""
+      高于单一产区集散报价；滇中产区报价为预测模型基准口径；北方销区「葱/大葱」多为大葱口径，仅作参照。</div>
+    {stale_note}"""
 
     # ---- 接口自动行情（新发地）
     mkt = ctx.get("market_api") or {}
@@ -677,12 +718,12 @@ def build_board(ctx: dict) -> str:
       {''.join(rows)}
     </table>
     {_stat_bars(samples, "产地涨跌家数")}
-    <div class="legend">「推算」档取当日集散区间上沿，非实际成交；「接口」档为惠农网公开产地报价（地头通货毛葱口径，
-      ×约1.66 折算集散净葱口径后才与上行集散价同口径）；「模型」档为价格预测中枢折算（非成交价）。
-      红葱包地价取自惠农网泸西产地接口（元/吨），与下方「元/亩」包地价分属不同计价方式；
-      黑葱A货吨盘按集散上沿推算；红铁杆期货盘无公开合约，取模型2个月远期中枢。
-      白葱（白铁杆）与红/黑葱同季竞争，其走弱可作为香葱总供给宽松的交叉验证；
+    <div class="legend">「推算」档取当日云南产地综合交易价区间上沿，非实际成交；「接口」档为惠农网公开产地报价（地头通货毛葱口径，
+      ×约1.66 折算集散净葱口径后才与上行综合价同口径）；「模型」档为价格预测中枢折算（非成交价）。
+      红葱包地价取自惠农网泸西产地接口（元/吨）；黑葱A货吨盘按当日综合价上沿推算；
+      红铁杆期货盘无公开合约，取模型2个月远期中枢。
       「元/亩」包地价不并入上方元/kg 分口径横截面。</div>
+    {stale_note}
   </div>
   <div class="board-panel">{api_html}{cnhnb_html}{_stat_bars(n_samples, "接口行情涨跌家数")}{spot_panel}</div>
   <div class="board-panel">{ms}</div>
