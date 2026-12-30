@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 08:24（北京时间）",
+  "generated_at": "2026-12-30 08:56（北京时间）",
   "price_source": "人工录入实测观测点（170 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -212,23 +212,23 @@
     "hazard_stats": [
       [
         "大雾",
-        35
+        36
       ],
       [
         "大风",
-        27
+        30
       ],
       [
         "道路结冰",
-        15
-      ],
-      [
-        "道路冰雪",
         11
       ],
       [
         "寒潮",
-        7
+        10
+      ],
+      [
+        "道路冰雪",
+        8
       ],
       [
         "其他",
@@ -243,25 +243,11 @@
         1
       ],
       [
-        "地质灾害",
+        "寒冷",
         1
       ]
     ],
     "top": [
-      {
-        "region": "贵州省毕节市赫章县",
-        "province": "贵州",
-        "city": "省毕节",
-        "hazard": "大风",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/29 20:00",
-        "url": "http://www.nmc.cn/publish/alarm/52052741600000_20261229200012.html",
-        "weight": 2,
-        "impact": "设施受损、蒸腾加剧",
-        "is_production_area": false,
-        "risk_score": 6
-      },
       {
         "region": "云南省昭通市永善县",
         "province": "云南",
@@ -285,20 +271,6 @@
         "rank": 2,
         "issuetime": "2026/12/30 00:13",
         "url": "http://www.nmc.cn/publish/alarm/51340041600000_20261230001304.html",
-        "weight": 2,
-        "impact": "设施受损、蒸腾加剧",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
-        "region": "四川省凉山彝族自治州普格县",
-        "province": "四川",
-        "city": "省凉山彝族自治州普格",
-        "hazard": "大风",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/29 20:21",
-        "url": "http://www.nmc.cn/publish/alarm/51342841600000_20261229202144.html",
         "weight": 2,
         "impact": "设施受损、蒸腾加剧",
         "is_production_area": true,
@@ -339,8 +311,8 @@
         "hazard": "道路结冰",
         "level": "黄色",
         "rank": 2,
-        "issuetime": "2026/12/29 20:56",
-        "url": "http://www.nmc.cn/publish/alarm/51322141600000_20261229205602.html",
+        "issuetime": "2026/12/30 08:44",
+        "url": "http://www.nmc.cn/publish/alarm/51322141600000_20261230084442.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
@@ -361,34 +333,6 @@
         "risk_score": 4
       },
       {
-        "region": "新疆维吾尔自治区和田地区于田县",
-        "province": "新疆",
-        "city": "维吾尔自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/29 20:11",
-        "url": "http://www.nmc.cn/publish/alarm/65322641600000_20261229201127.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "新疆维吾尔自治区和田地区和田县",
-        "province": "新疆",
-        "city": "维吾尔自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/29 20:34",
-        "url": "http://www.nmc.cn/publish/alarm/65322141600000_20261229203429.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
         "region": "新疆维吾尔自治区和田地区民丰县",
         "province": "新疆",
         "city": "维吾尔自治",
@@ -397,48 +341,6 @@
         "rank": 2,
         "issuetime": "2026/12/30 07:50",
         "url": "http://www.nmc.cn/publish/alarm/65322741600000_20261230075023.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "新疆维吾尔自治区和田地区策勒县",
-        "province": "新疆",
-        "city": "维吾尔自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/29 20:35",
-        "url": "http://www.nmc.cn/publish/alarm/65322541600000_20261229203557.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "新疆维吾尔自治区喀什地区伽师县",
-        "province": "新疆",
-        "city": "维吾尔自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/29 20:26",
-        "url": "http://www.nmc.cn/publish/alarm/65312941600000_20261229202630.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "新疆维吾尔自治区喀什地区英吉沙县",
-        "province": "新疆",
-        "city": "维吾尔自治",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/29 20:03",
-        "url": "http://www.nmc.cn/publish/alarm/65312341600000_20261229200312.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
@@ -487,6 +389,20 @@
         "risk_score": 4
       },
       {
+        "region": "河南省三门峡市",
+        "province": "河南",
+        "city": "省三门峡",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/30 08:30",
+        "url": "http://www.nmc.cn/publish/alarm/41120041600000_20261230083150.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
         "region": "河南省三门峡市灵宝市",
         "province": "河南",
         "city": "省三门峡",
@@ -527,6 +443,90 @@
         "impact": "高速封路，运输延迟",
         "is_production_area": false,
         "risk_score": 4
+      },
+      {
+        "region": "贵州省铜仁市江口县",
+        "province": "贵州",
+        "city": "省铜仁",
+        "hazard": "大风",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/29 21:19",
+        "url": "http://www.nmc.cn/publish/alarm/52062141600000_20261229211943.html",
+        "weight": 2,
+        "impact": "设施受损、蒸腾加剧",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "内蒙古自治区包头市",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "寒潮",
+        "level": "蓝色",
+        "rank": 1,
+        "issuetime": "2026/12/30 07:45",
+        "url": "http://www.nmc.cn/publish/alarm/15020041600000_20261230074504.html",
+        "weight": 3,
+        "impact": "生长停滞，但常推高菜价（双刃剑）",
+        "is_production_area": false,
+        "risk_score": 3
+      },
+      {
+        "region": "内蒙古自治区包头市土默特右旗",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "寒潮",
+        "level": "蓝色",
+        "rank": 1,
+        "issuetime": "2026/12/30 08:08",
+        "url": "http://www.nmc.cn/publish/alarm/15022141600000_20261230080806.html",
+        "weight": 3,
+        "impact": "生长停滞，但常推高菜价（双刃剑）",
+        "is_production_area": false,
+        "risk_score": 3
+      },
+      {
+        "region": "内蒙古自治区通辽市",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "寒潮",
+        "level": "蓝色",
+        "rank": 1,
+        "issuetime": "2026/12/30 08:40",
+        "url": "http://www.nmc.cn/publish/alarm/15050041600000_20261230084055.html",
+        "weight": 3,
+        "impact": "生长停滞，但常推高菜价（双刃剑）",
+        "is_production_area": false,
+        "risk_score": 3
+      },
+      {
+        "region": "内蒙古自治区通辽市内蒙古通辽市霍林郭勒市",
+        "province": "内蒙古",
+        "city": "自治",
+        "hazard": "寒潮",
+        "level": "蓝色",
+        "rank": 1,
+        "issuetime": "2026/12/30 08:52",
+        "url": "http://www.nmc.cn/publish/alarm/15058141600000_20261230085251.html",
+        "weight": 3,
+        "impact": "生长停滞，但常推高菜价（双刃剑）",
+        "is_production_area": false,
+        "risk_score": 3
+      },
+      {
+        "region": "四川省乐山市五通桥区",
+        "province": "四川",
+        "city": "省乐山",
+        "hazard": "大雾",
+        "level": "橙色",
+        "rank": 3,
+        "issuetime": "2026/12/30 07:33",
+        "url": "http://www.nmc.cn/publish/alarm/51111241600000_20261230073306.html",
+        "weight": 1,
+        "impact": "高速封路，运输延迟",
+        "is_production_area": true,
+        "risk_score": 3
       }
     ]
   },
