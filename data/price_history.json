@@ -1723,6 +1723,38 @@
     },
     {
       "date": "2026-12-30",
+      "variety": "小葱",
+      "market": "昆明王旗营",
+      "price": 3.0,
+      "source": "observed",
+      "note": "回补自 data/sources/gemini_2026-12-31.json（2026-12-30）：昆明景臻-王旗营小葱批发价 3.00 元/公斤（前一日交易量见源报价说明）；交叉印证任务 gemini,grok,national,xiangcong"
+    },
+    {
+      "date": "2026-12-30",
+      "variety": "红香葱",
+      "market": "云南产地（模型估算）",
+      "price": 5.4,
+      "source": "model",
+      "note": "模型基准值"
+    },
+    {
+      "date": "2026-12-30",
+      "variety": "红香葱",
+      "market": "云南产地（综合交易价）",
+      "price": 5.4,
+      "source": "observed",
+      "note": "回补自 data/sources/chatgpt_2026-12-31.json（2026-12-30）：云南产地综合交易价 5.1-5.7 元/公斤取中 5.40；商品/精品葱产地交易口径，非泸西通货地头价；交叉印证任务 chatgpt,gemini,grok,xiangcong"
+    },
+    {
+      "date": "2026-12-30",
+      "variety": "黑葱",
+      "market": "云南产地（综合交易价）",
+      "price": 4.7,
+      "source": "observed",
+      "note": "回补自 data/sources/chatgpt_2026-12-31.json（2026-12-30）：云南产地综合交易价 4.5-4.9 元/公斤取中 4.70；商品/精品葱产地交易口径，非泸西通货地头价；交叉印证任务 chatgpt,gemini,grok,xiangcong"
+    },
+    {
+      "date": "2026-12-31",
       "variety": "红香葱",
       "market": "云南产地（模型估算）",
       "price": 5.4,
