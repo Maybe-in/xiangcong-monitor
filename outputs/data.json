@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31 00:19（北京时间）",
+  "generated_at": "2026-12-31 01:21（北京时间）",
   "price_source": "人工录入实测观测点（173 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -212,19 +212,15 @@
     "hazard_stats": [
       [
         "大风",
-        48
+        41
       ],
       [
         "大雾",
-        35
+        36
       ],
       [
         "道路结冰",
-        9
-      ],
-      [
-        "道路冰雪",
-        3
+        16
       ],
       [
         "其他",
@@ -232,6 +228,10 @@
       ],
       [
         "寒潮",
+        2
+      ],
+      [
+        "道路冰雪",
         2
       ]
     ],
@@ -335,20 +335,6 @@
         "risk_score": 4
       },
       {
-        "region": "四川省凉山彝族自治州盐源县",
-        "province": "四川",
-        "city": "省凉山彝族自治州盐源",
-        "hazard": "大风",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/30 21:39",
-        "url": "http://www.nmc.cn/publish/alarm/51342341600000_20261230213944.html",
-        "weight": 2,
-        "impact": "设施受损、蒸腾加剧",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
         "region": "四川省甘孜藏族自治州德格县",
         "province": "四川",
         "city": "省甘孜藏族自治州德格",
@@ -391,6 +377,90 @@
         "risk_score": 4
       },
       {
+        "region": "宁夏回族自治区中卫市",
+        "province": "宁夏",
+        "city": "回族自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/31 00:11",
+        "url": "http://www.nmc.cn/publish/alarm/64050041600000_20261231001955.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "宁夏回族自治区中卫市沙坡头区",
+        "province": "宁夏",
+        "city": "回族自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/31 00:40",
+        "url": "http://www.nmc.cn/publish/alarm/64050241600000_20261231004326.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "宁夏回族自治区中卫市海原县",
+        "province": "宁夏",
+        "city": "回族自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/31 00:24",
+        "url": "http://www.nmc.cn/publish/alarm/64052241600000_20261231002927.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "宁夏回族自治区石嘴山市",
+        "province": "宁夏",
+        "city": "回族自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/31 00:50",
+        "url": "http://www.nmc.cn/publish/alarm/64020041600000_20261231005237.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "宁夏回族自治区石嘴山市平罗县",
+        "province": "宁夏",
+        "city": "回族自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/31 01:02",
+        "url": "http://www.nmc.cn/publish/alarm/64022141600000_20261231010605.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "宁夏回族自治区石嘴山市惠农区",
+        "province": "宁夏",
+        "city": "回族自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/31 01:02",
+        "url": "http://www.nmc.cn/publish/alarm/64020541600000_20261231010641.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
         "region": "宁夏回族自治区银川市",
         "province": "宁夏",
         "city": "回族自治",
@@ -399,6 +469,20 @@
         "rank": 2,
         "issuetime": "2026/12/30 23:31",
         "url": "http://www.nmc.cn/publish/alarm/64010041600000_20261230234359.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": false,
+        "risk_score": 4
+      },
+      {
+        "region": "宁夏回族自治区银川市永宁县",
+        "province": "宁夏",
+        "city": "回族自治",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2026/12/31 00:17",
+        "url": "http://www.nmc.cn/publish/alarm/64012141600000_20261231003101.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": false,
@@ -431,90 +515,6 @@
         "impact": "运输受阻",
         "is_production_area": false,
         "risk_score": 4
-      },
-      {
-        "region": "甘肃省甘南藏族自治州合作市",
-        "province": "甘肃",
-        "city": "省甘南藏族自治州合作",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/30 21:58",
-        "url": "http://www.nmc.cn/publish/alarm/62300141600000_20261230215844.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": false,
-        "risk_score": 4
-      },
-      {
-        "region": "云南省昭通市巧家县",
-        "province": "云南",
-        "city": "省昭通",
-        "hazard": "寒潮",
-        "level": "蓝色",
-        "rank": 1,
-        "issuetime": "2026/12/30 23:41",
-        "url": "http://www.nmc.cn/publish/alarm/53062241600000_20261230234355.html",
-        "weight": 3,
-        "impact": "生长停滞，但常推高菜价（双刃剑）",
-        "is_production_area": true,
-        "risk_score": 3
-      },
-      {
-        "region": "广东省湛江市徐闻县",
-        "province": "广东",
-        "city": "省湛江",
-        "hazard": "大雾",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/30 23:53",
-        "url": "http://www.nmc.cn/publish/alarm/44082541600000_20261230235812.html",
-        "weight": 1,
-        "impact": "高速封路，运输延迟",
-        "is_production_area": true,
-        "risk_score": 3
-      },
-      {
-        "region": "广东省茂名市化州市",
-        "province": "广东",
-        "city": "省茂名",
-        "hazard": "大雾",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/30 23:33",
-        "url": "http://www.nmc.cn/publish/alarm/44098241600000_20261230233455.html",
-        "weight": 1,
-        "impact": "高速封路，运输延迟",
-        "is_production_area": true,
-        "risk_score": 3
-      },
-      {
-        "region": "广东省茂名市高州市",
-        "province": "广东",
-        "city": "省茂名",
-        "hazard": "大雾",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/30 23:17",
-        "url": "http://www.nmc.cn/publish/alarm/44098141600000_20261230231733.html",
-        "weight": 1,
-        "impact": "高速封路，运输延迟",
-        "is_production_area": true,
-        "risk_score": 3
-      },
-      {
-        "region": "广西壮族自治区北海市合浦县",
-        "province": "广西",
-        "city": "壮族自治",
-        "hazard": "大雾",
-        "level": "橙色",
-        "rank": 3,
-        "issuetime": "2026/12/30 21:45",
-        "url": "http://www.nmc.cn/publish/alarm/45052141600000_20261230215105.html",
-        "weight": 1,
-        "impact": "高速封路，运输延迟",
-        "is_production_area": true,
-        "risk_score": 3
       }
     ]
   },
@@ -62652,7 +62652,7 @@
     "total_forecasts": 42,
     "task_count": 5,
     "window_days": 3,
-    "files_scanned": 330,
-    "dir": "C:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
+    "files_scanned": 328,
+    "dir": "/home/runner/work/xiangcong-monitor/xiangcong-monitor/data/sources"
   }
 }
