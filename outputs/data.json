@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 00:28（北京时间）",
+  "generated_at": "2027-01-01 00:31（北京时间）",
   "price_source": "人工录入实测观测点（176 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -216,7 +216,7 @@
       ],
       [
         "大雾",
-        26
+        27
       ],
       [
         "道路结冰",
@@ -231,10 +231,6 @@
         2
       ],
       [
-        "强季风",
-        2
-      ],
-      [
         "寒潮",
         1
       ],
@@ -244,6 +240,10 @@
       ],
       [
         "道路冰雪",
+        1
+      ],
+      [
+        "强季风",
         1
       ],
       [
@@ -421,6 +421,20 @@
         "risk_score": 4
       },
       {
+        "region": "浙江省丽水市青田县",
+        "province": "浙江",
+        "city": "省丽水",
+        "hazard": "大风",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2027/01/01 00:25",
+        "url": "http://www.nmc.cn/publish/alarm/33112141600000_20270101002230.html",
+        "weight": 2,
+        "impact": "设施受损、蒸腾加剧",
+        "is_production_area": true,
+        "risk_score": 4
+      },
+      {
         "region": "福建省厦门市",
         "province": "福建",
         "city": "省厦门",
@@ -513,20 +527,6 @@
         "rank": 2,
         "issuetime": "2026/12/31 21:55",
         "url": "http://www.nmc.cn/publish/alarm/35052141600000_20261231215500.html",
-        "weight": 2,
-        "impact": "设施受损、蒸腾加剧",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
-        "region": "福建省泉州市石狮市",
-        "province": "福建",
-        "city": "省泉州",
-        "hazard": "大风",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2026/12/31 22:18",
-        "url": "http://www.nmc.cn/publish/alarm/35058141600000_20261231221800.html",
         "weight": 2,
         "impact": "设施受损、蒸腾加剧",
         "is_production_area": true,
@@ -67218,7 +67218,7 @@
     "total_forecasts": 42,
     "task_count": 5,
     "window_days": 3,
-    "files_scanned": 335,
-    "dir": "C:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
+    "files_scanned": 333,
+    "dir": "/home/runner/work/xiangcong-monitor/xiangcong-monitor/data/sources"
   }
 }
