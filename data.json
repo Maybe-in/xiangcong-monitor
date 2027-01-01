@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 01:02（北京时间）",
+  "generated_at": "2027-01-02 01:19（北京时间）",
   "price_source": "人工录入实测观测点（179 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -215,12 +215,12 @@
         31
       ],
       [
-        "大风",
-        21
+        "大雾",
+        22
       ],
       [
-        "大雾",
-        20
+        "大风",
+        21
       ],
       [
         "低温凝冻",
@@ -232,10 +232,6 @@
       ],
       [
         "霜冻",
-        2
-      ],
-      [
-        "道路冰雪",
         1
       ],
       [
@@ -71762,5 +71758,663 @@
     "window_days": 3,
     "files_scanned": 340,
     "dir": "C:\\Users\\不言不语\\WorkBuddy\\automation-2026-10-24-02-17-56\\xiangcong-monitor\\data\\sources"
+  },
+  "hit_analysis": {
+    "overall": {
+      "n": 1746,
+      "mae": 0.832,
+      "mape": 25.98,
+      "interval_hit": 31.1,
+      "interval_n": 1746,
+      "direction_hit": 41.3,
+      "direction_n": 1746,
+      "over_est": 1082,
+      "under_est": 637,
+      "sample_flag": "样本充足"
+    },
+    "by_task": {
+      "pipeline": {
+        "n": 428,
+        "mae": 0.737,
+        "mape": 19.65,
+        "interval_hit": 28.5,
+        "interval_n": 428,
+        "direction_hit": 43.9,
+        "direction_n": 428,
+        "over_est": 274,
+        "under_est": 154,
+        "sample_flag": "样本充足"
+      },
+      "gemini": {
+        "n": 154,
+        "mae": 2.295,
+        "mape": 75.87,
+        "interval_hit": 11.7,
+        "interval_n": 154,
+        "direction_hit": 29.2,
+        "direction_n": 154,
+        "over_est": 127,
+        "under_est": 25,
+        "sample_flag": "样本充足"
+      },
+      "chatgpt": {
+        "n": 240,
+        "mae": 0.346,
+        "mape": 10.73,
+        "interval_hit": 70.0,
+        "interval_n": 240,
+        "direction_hit": 37.1,
+        "direction_n": 240,
+        "over_est": 81,
+        "under_est": 144,
+        "sample_flag": "样本充足"
+      },
+      "national": {
+        "n": 245,
+        "mae": 0.458,
+        "mape": 11.95,
+        "interval_hit": 40.0,
+        "interval_n": 245,
+        "direction_hit": 42.0,
+        "direction_n": 245,
+        "over_est": 53,
+        "under_est": 186,
+        "sample_flag": "样本充足"
+      },
+      "grok": {
+        "n": 405,
+        "mae": 0.844,
+        "mape": 28.41,
+        "interval_hit": 21.5,
+        "interval_n": 405,
+        "direction_hit": 39.8,
+        "direction_n": 405,
+        "over_est": 310,
+        "under_est": 92,
+        "sample_flag": "样本充足"
+      },
+      "xiangcong": {
+        "n": 274,
+        "mae": 0.897,
+        "mape": 30.14,
+        "interval_hit": 18.2,
+        "interval_n": 274,
+        "direction_hit": 49.3,
+        "direction_n": 274,
+        "over_est": 237,
+        "under_est": 36,
+        "sample_flag": "样本充足"
+      }
+    },
+    "by_horizon": {
+      "未来3天": {
+        "n": 494,
+        "mae": 0.711,
+        "mape": 22.15,
+        "interval_hit": 31.2,
+        "interval_n": 494,
+        "direction_hit": 28.9,
+        "direction_n": 494,
+        "over_est": 313,
+        "under_est": 169,
+        "sample_flag": "样本充足"
+      },
+      "未来7天": {
+        "n": 460,
+        "mae": 0.761,
+        "mape": 23.86,
+        "interval_hit": 32.4,
+        "interval_n": 460,
+        "direction_hit": 40.7,
+        "direction_n": 460,
+        "over_est": 289,
+        "under_est": 158,
+        "sample_flag": "样本充足"
+      },
+      "未来15天": {
+        "n": 402,
+        "mae": 0.898,
+        "mape": 27.92,
+        "interval_hit": 26.1,
+        "interval_n": 402,
+        "direction_hit": 45.5,
+        "direction_n": 402,
+        "over_est": 250,
+        "under_est": 150,
+        "sample_flag": "样本充足"
+      },
+      "未来1个月": {
+        "n": 296,
+        "mae": 1.067,
+        "mape": 33.04,
+        "interval_hit": 24.7,
+        "interval_n": 296,
+        "direction_hit": 55.7,
+        "direction_n": 296,
+        "over_est": 184,
+        "under_est": 112,
+        "sample_flag": "样本充足"
+      },
+      "未来2个月": {
+        "n": 77,
+        "mae": 0.939,
+        "mape": 30.87,
+        "interval_hit": 58.4,
+        "interval_n": 77,
+        "direction_hit": 55.8,
+        "direction_n": 77,
+        "over_est": 46,
+        "under_est": 31,
+        "sample_flag": "样本充足"
+      },
+      "未来3个月": {
+        "n": 17,
+        "mae": 0.094,
+        "mape": 3.56,
+        "interval_hit": 100.0,
+        "interval_n": 17,
+        "direction_hit": 0.0,
+        "direction_n": 17,
+        "over_est": 0,
+        "under_est": 17,
+        "sample_flag": "样本不足，仅供参考"
+      }
+    },
+    "by_task_horizon": {
+      "pipeline": {
+        "未来3天": {
+          "n": 124,
+          "mae": 0.505,
+          "mape": 14.44,
+          "interval_hit": 40.3,
+          "interval_n": 124,
+          "direction_hit": 24.2,
+          "direction_n": 124,
+          "over_est": 94,
+          "under_est": 30,
+          "sample_flag": "样本充足"
+        },
+        "未来7天": {
+          "n": 116,
+          "mae": 0.599,
+          "mape": 16.86,
+          "interval_hit": 34.5,
+          "interval_n": 116,
+          "direction_hit": 39.7,
+          "direction_n": 116,
+          "over_est": 88,
+          "under_est": 28,
+          "sample_flag": "样本充足"
+        },
+        "未来15天": {
+          "n": 100,
+          "mae": 0.916,
+          "mape": 24.62,
+          "interval_hit": 16.0,
+          "interval_n": 100,
+          "direction_hit": 44.0,
+          "direction_n": 100,
+          "over_est": 56,
+          "under_est": 44,
+          "sample_flag": "样本充足"
+        },
+        "未来1个月": {
+          "n": 70,
+          "mae": 1.18,
+          "mape": 29.01,
+          "interval_hit": 2.9,
+          "interval_n": 70,
+          "direction_hit": 71.4,
+          "direction_n": 70,
+          "over_est": 34,
+          "under_est": 36,
+          "sample_flag": "样本充足"
+        },
+        "未来2个月": {
+          "n": 18,
+          "mae": 0.518,
+          "mape": 9.59,
+          "interval_hit": 77.8,
+          "interval_n": 18,
+          "direction_hit": 100.0,
+          "direction_n": 18,
+          "over_est": 2,
+          "under_est": 16,
+          "sample_flag": "样本不足，仅供参考"
+        },
+        "未来3个月": {
+          "n": 0,
+          "mae": null,
+          "mape": null,
+          "interval_hit": null,
+          "interval_n": 0,
+          "direction_hit": null,
+          "direction_n": 0,
+          "over_est": 0,
+          "under_est": 0,
+          "sample_flag": "无样本"
+        }
+      },
+      "gemini": {
+        "未来3天": {
+          "n": 46,
+          "mae": 2.117,
+          "mape": 72.25,
+          "interval_hit": 13.0,
+          "interval_n": 46,
+          "direction_hit": 37.0,
+          "direction_n": 46,
+          "over_est": 36,
+          "under_est": 10,
+          "sample_flag": "样本充足"
+        },
+        "未来7天": {
+          "n": 42,
+          "mae": 2.031,
+          "mape": 68.8,
+          "interval_hit": 14.3,
+          "interval_n": 42,
+          "direction_hit": 28.6,
+          "direction_n": 42,
+          "over_est": 32,
+          "under_est": 8,
+          "sample_flag": "样本充足"
+        },
+        "未来15天": {
+          "n": 36,
+          "mae": 2.228,
+          "mape": 68.0,
+          "interval_hit": 8.3,
+          "interval_n": 36,
+          "direction_hit": 19.4,
+          "direction_n": 36,
+          "over_est": 30,
+          "under_est": 6,
+          "sample_flag": "样本充足"
+        },
+        "未来1个月": {
+          "n": 26,
+          "mae": 2.901,
+          "mape": 96.46,
+          "interval_hit": 7.7,
+          "interval_n": 26,
+          "direction_hit": 23.1,
+          "direction_n": 26,
+          "over_est": 26,
+          "under_est": 0,
+          "sample_flag": "样本不足，仅供参考"
+        },
+        "未来2个月": {
+          "n": 4,
+          "mae": 3.78,
+          "mape": 128.7,
+          "interval_hit": 25.0,
+          "interval_n": 4,
+          "direction_hit": 75.0,
+          "direction_n": 4,
+          "over_est": 3,
+          "under_est": 1,
+          "sample_flag": "样本不足，仅供参考"
+        },
+        "未来3个月": {
+          "n": 0,
+          "mae": null,
+          "mape": null,
+          "interval_hit": null,
+          "interval_n": 0,
+          "direction_hit": null,
+          "direction_n": 0,
+          "over_est": 0,
+          "under_est": 0,
+          "sample_flag": "无样本"
+        }
+      },
+      "chatgpt": {
+        "未来3天": {
+          "n": 50,
+          "mae": 0.314,
+          "mape": 10.13,
+          "interval_hit": 52.0,
+          "interval_n": 50,
+          "direction_hit": 18.0,
+          "direction_n": 50,
+          "over_est": 7,
+          "under_est": 36,
+          "sample_flag": "样本充足"
+        },
+        "未来7天": {
+          "n": 50,
+          "mae": 0.333,
+          "mape": 10.59,
+          "interval_hit": 68.0,
+          "interval_n": 50,
+          "direction_hit": 24.0,
+          "direction_n": 50,
+          "over_est": 12,
+          "under_est": 31,
+          "sample_flag": "样本充足"
+        },
+        "未来15天": {
+          "n": 50,
+          "mae": 0.355,
+          "mape": 11.12,
+          "interval_hit": 70.0,
+          "interval_n": 50,
+          "direction_hit": 58.0,
+          "direction_n": 50,
+          "over_est": 19,
+          "under_est": 30,
+          "sample_flag": "样本充足"
+        },
+        "未来1个月": {
+          "n": 49,
+          "mae": 0.531,
+          "mape": 15.06,
+          "interval_hit": 69.4,
+          "interval_n": 49,
+          "direction_hit": 59.2,
+          "direction_n": 49,
+          "over_est": 26,
+          "under_est": 23,
+          "sample_flag": "样本充足"
+        },
+        "未来2个月": {
+          "n": 24,
+          "mae": 0.225,
+          "mape": 7.67,
+          "interval_hit": 91.7,
+          "interval_n": 24,
+          "direction_hit": 41.7,
+          "direction_n": 24,
+          "over_est": 17,
+          "under_est": 7,
+          "sample_flag": "样本不足，仅供参考"
+        },
+        "未来3个月": {
+          "n": 17,
+          "mae": 0.094,
+          "mape": 3.56,
+          "interval_hit": 100.0,
+          "interval_n": 17,
+          "direction_hit": 0.0,
+          "direction_n": 17,
+          "over_est": 0,
+          "under_est": 17,
+          "sample_flag": "样本不足，仅供参考"
+        }
+      },
+      "national": {
+        "未来3天": {
+          "n": 78,
+          "mae": 0.49,
+          "mape": 12.08,
+          "interval_hit": 28.2,
+          "interval_n": 78,
+          "direction_hit": 19.2,
+          "direction_n": 78,
+          "over_est": 23,
+          "under_est": 52,
+          "sample_flag": "样本充足"
+        },
+        "未来7天": {
+          "n": 70,
+          "mae": 0.482,
+          "mape": 12.17,
+          "interval_hit": 40.0,
+          "interval_n": 70,
+          "direction_hit": 51.4,
+          "direction_n": 70,
+          "over_est": 15,
+          "under_est": 52,
+          "sample_flag": "样本充足"
+        },
+        "未来15天": {
+          "n": 54,
+          "mae": 0.442,
+          "mape": 12.27,
+          "interval_hit": 40.7,
+          "interval_n": 54,
+          "direction_hit": 57.4,
+          "direction_n": 54,
+          "over_est": 7,
+          "under_est": 47,
+          "sample_flag": "样本充足"
+        },
+        "未来1个月": {
+          "n": 37,
+          "mae": 0.41,
+          "mape": 11.75,
+          "interval_hit": 56.8,
+          "interval_n": 37,
+          "direction_hit": 54.1,
+          "direction_n": 37,
+          "over_est": 4,
+          "under_est": 33,
+          "sample_flag": "样本充足"
+        },
+        "未来2个月": {
+          "n": 6,
+          "mae": 0.187,
+          "mape": 6.05,
+          "interval_hit": 83.3,
+          "interval_n": 6,
+          "direction_hit": 16.7,
+          "direction_n": 6,
+          "over_est": 4,
+          "under_est": 2,
+          "sample_flag": "样本不足，仅供参考"
+        },
+        "未来3个月": {
+          "n": 0,
+          "mae": null,
+          "mape": null,
+          "interval_hit": null,
+          "interval_n": 0,
+          "direction_hit": null,
+          "direction_n": 0,
+          "over_est": 0,
+          "under_est": 0,
+          "sample_flag": "无样本"
+        }
+      },
+      "grok": {
+        "未来3天": {
+          "n": 111,
+          "mae": 0.702,
+          "mape": 22.2,
+          "interval_hit": 27.9,
+          "interval_n": 111,
+          "direction_hit": 29.7,
+          "direction_n": 111,
+          "over_est": 82,
+          "under_est": 28,
+          "sample_flag": "样本充足"
+        },
+        "未来7天": {
+          "n": 105,
+          "mae": 0.789,
+          "mape": 25.76,
+          "interval_hit": 21.9,
+          "interval_n": 105,
+          "direction_hit": 39.0,
+          "direction_n": 105,
+          "over_est": 76,
+          "under_est": 28,
+          "sample_flag": "样本充足"
+        },
+        "未来15天": {
+          "n": 101,
+          "mae": 0.828,
+          "mape": 28.71,
+          "interval_hit": 20.8,
+          "interval_n": 101,
+          "direction_hit": 43.6,
+          "direction_n": 101,
+          "over_est": 82,
+          "under_est": 18,
+          "sample_flag": "样本充足"
+        },
+        "未来1个月": {
+          "n": 73,
+          "mae": 0.934,
+          "mape": 31.78,
+          "interval_hit": 16.4,
+          "interval_n": 73,
+          "direction_hit": 54.8,
+          "direction_n": 73,
+          "over_est": 55,
+          "under_est": 18,
+          "sample_flag": "样本充足"
+        },
+        "未来2个月": {
+          "n": 15,
+          "mae": 1.954,
+          "mape": 74.43,
+          "interval_hit": 0.0,
+          "interval_n": 15,
+          "direction_hit": 20.0,
+          "direction_n": 15,
+          "over_est": 15,
+          "under_est": 0,
+          "sample_flag": "样本不足，仅供参考"
+        },
+        "未来3个月": {
+          "n": 0,
+          "mae": null,
+          "mape": null,
+          "interval_hit": null,
+          "interval_n": 0,
+          "direction_hit": null,
+          "direction_n": 0,
+          "over_est": 0,
+          "under_est": 0,
+          "sample_flag": "无样本"
+        }
+      },
+      "xiangcong": {
+        "未来3天": {
+          "n": 85,
+          "mae": 0.7,
+          "mape": 22.54,
+          "interval_hit": 22.4,
+          "interval_n": 85,
+          "direction_hit": 45.9,
+          "direction_n": 85,
+          "over_est": 71,
+          "under_est": 13,
+          "sample_flag": "样本充足"
+        },
+        "未来7天": {
+          "n": 77,
+          "mae": 0.804,
+          "mape": 26.53,
+          "interval_hit": 23.4,
+          "interval_n": 77,
+          "direction_hit": 51.9,
+          "direction_n": 77,
+          "over_est": 66,
+          "under_est": 11,
+          "sample_flag": "样本充足"
+        },
+        "未来15天": {
+          "n": 61,
+          "mae": 1.046,
+          "mape": 36.01,
+          "interval_hit": 13.1,
+          "interval_n": 61,
+          "direction_hit": 45.9,
+          "direction_n": 61,
+          "over_est": 56,
+          "under_est": 5,
+          "sample_flag": "样本充足"
+        },
+        "未来1个月": {
+          "n": 41,
+          "mae": 1.185,
+          "mape": 42.67,
+          "interval_hit": 4.9,
+          "interval_n": 41,
+          "direction_hit": 48.8,
+          "direction_n": 41,
+          "over_est": 39,
+          "under_est": 2,
+          "sample_flag": "样本充足"
+        },
+        "未来2个月": {
+          "n": 10,
+          "mae": 1.208,
+          "mape": 35.23,
+          "interval_hit": 30.0,
+          "interval_n": 10,
+          "direction_hit": 80.0,
+          "direction_n": 10,
+          "over_est": 5,
+          "under_est": 5,
+          "sample_flag": "样本不足，仅供参考"
+        },
+        "未来3个月": {
+          "n": 0,
+          "mae": null,
+          "mape": null,
+          "interval_hit": null,
+          "interval_n": 0,
+          "direction_hit": null,
+          "direction_n": 0,
+          "over_est": 0,
+          "under_est": 0,
+          "sample_flag": "无样本"
+        }
+      }
+    },
+    "by_scope": {
+      "luxi_origin": {
+        "n": 813,
+        "mae": 0.709,
+        "mape": 24.5,
+        "interval_hit": 37.3,
+        "interval_n": 813,
+        "direction_hit": 40.6,
+        "direction_n": 813,
+        "over_est": 457,
+        "under_est": 337,
+        "sample_flag": "样本充足"
+      },
+      "yn_comp": {
+        "n": 505,
+        "mae": 0.74,
+        "mape": 20.05,
+        "interval_hit": 28.1,
+        "interval_n": 505,
+        "direction_hit": 43.4,
+        "direction_n": 505,
+        "over_est": 333,
+        "under_est": 171,
+        "sample_flag": "样本充足"
+      },
+      "wangqiying": {
+        "n": 306,
+        "mae": 1.355,
+        "mape": 45.16,
+        "interval_hit": 13.4,
+        "interval_n": 306,
+        "direction_hit": 37.3,
+        "direction_n": 306,
+        "over_est": 226,
+        "under_est": 77,
+        "sample_flag": "样本充足"
+      },
+      "national_wholesale": {
+        "n": 122,
+        "mae": 0.715,
+        "mape": 12.24,
+        "interval_hit": 46.7,
+        "interval_n": 122,
+        "direction_hit": 47.5,
+        "direction_n": 122,
+        "over_est": 66,
+        "under_est": 52,
+        "sample_flag": "样本充足"
+      }
+    }
   }
 }

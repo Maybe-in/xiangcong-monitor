@@ -122,6 +122,23 @@ footer{color:var(--sub);font-size:12.5px;text-align:center;margin-top:28px;line-
   <div class="legend">预测区间为情景假设区间，非统计置信区间；不同任务的基准口径不同，
     横向比较前请先核对「品项／口径」列。</div>
 </div>
+
+<div class="card">
+  <h2>本任务预测与实际价格命中分析<span class="en">Forecast Hit Analysis</span></h2>
+  <div class="grid">
+    <div class="kpi"><div class="lab">可评估样本</div><div class="val">240</div>
+      <div class="chg">条历史预测（同口径实测匹配）</div></div>
+    <div class="kpi"><div class="lab">MAE</div><div class="val">0.35</div>
+      <div class="chg">元/公斤 · MAPE 10.7%</div></div>
+    <div class="kpi"><div class="lab">区间命中率</div><div class="val">70.0%</div>
+      <div class="chg">240 条区间样本</div></div>
+    <div class="kpi"><div class="lab">方向命中率</div><div class="val">37.1%</div>
+      <div class="chg">240 条方向样本</div></div>
+  </div>
+  <p><a class="back" href="../hit_analysis.html">→ 查看本任务逐条预测 vs 实际价明细与六任务对比</a></p>
+  <div class="legend">同口径匹配、目标日及之后有限窗口取最近真实实际价；
+    样本充足；区间为情景判断，非统计置信区间。</div>
+</div>
 <div class="card">
   <h2>全部行情报价明细 · 943 条<span class="en">All Quotes</span></h2>
   <p>下列为该任务本期采集到的<strong>全部</strong>报价行，按日期倒序，不做截断。</p>
