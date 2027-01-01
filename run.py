@@ -23,7 +23,7 @@ def bjnow():
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from src import climate, disaster, longterm, market, price, report, sources, weather  # noqa: E402
+from src import climate, disaster, hit_analysis, longterm, market, price, report, sources, weather  # noqa: E402
 from src.config import CORE_REGION, MODEL  # noqa: E402
 
 WEEKDAY_CN = ['一', '二', '三', '四', '五', '六', '日']
@@ -97,6 +97,35 @@ def build_context() -> dict:
     print('      接入任务 {0} 个，报价 {1} 条，预测 {2} 条（扫描 {3} 个文件）'.format(
         srcs.get('task_count', 0), srcs.get('total_quotes', 0),
         srcs.get('total_forecasts', 0), srcs.get('files_scanned', 0)))
+
+    print('[4.8/5] 六任务价格预测与实际价格命中分析 ...')
+    try:
+        hit = hit_analysis.analyze(today, today_pipeline=red)
+        o = hit['metrics']['overall']
+        print('      匹配 {0} 条历史预测｜MAE {1} 元/公斤，MAPE {2}%'
+              '，区间命中 {3}%，方向命中 {4}%（{5}）'.format(
+                  o['n'], hit_analysis._fmt(o['mae']), hit_analysis._pct(o['mape']),
+                  hit_analysis._pct(o['interval_hit']), hit_analysis._pct(o['direction_hit']),
+                  o['sample_flag']))
+        import csv as _csv
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                               'data', 'hit_analysis.json'), 'w', encoding='utf-8') as _f:
+            json.dump(hit, _f, ensure_ascii=False, indent=2)
+        _cols = ['forecast_date', 'task', 'horizon', 'target_date', 'scope', 'scope_method',
+                 'item', 'center', 'low', 'high', 'delta_pct', 'confidence',
+                 'actual', 'actual_date', 'actual_n', 'actual_sources',
+                 'signed_error', 'abs_error', 'pct_error', 'interval_hit',
+                 'direction_hit', 'ref_price', 'ref_date', 'source_file']
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                               'data', 'hit_analysis_detail.csv'), 'w',
+                  encoding='utf-8-sig', newline='') as _f:
+            _w = _csv.DictWriter(_f, fieldnames=_cols, extrasaction='ignore')
+            _w.writeheader()
+            for _r in hit['details']:
+                _w.writerow(_r)
+    except Exception as exc:  # noqa: BLE001
+        hit = None
+        print('      命中分析降级（不阻断主报告）：', exc)
 
     print('[5/5] 渲染报告 ...')
 
@@ -382,6 +411,7 @@ def build_context() -> dict:
         'spot_quotes': history.get('spot_quotes', []),
         'market_api': mkt,
         'sources': srcs,
+        'hit_analysis': hit,
         'data_date': max(
             [p['date'] for p in history.get('series', []) if p.get('source') == 'observed']
             + [r['date'] for r in mkt.get('rows', [])]

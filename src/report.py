@@ -19,6 +19,7 @@ from .config import CORE_REGION, CULTIVARS, MODEL, PROVINCES, VARIETIES
 from .longterm import svg_line, svg_season
 from .price import direction_tag
 from . import sources
+from . import hit_analysis as ha
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTPUT_DIR = os.path.join(ROOT, "outputs")
@@ -827,7 +828,7 @@ def build_forecast_bars(fcs: list[dict], width=880, height=250) -> str:
     return "".join(p)
 
 
-def build_task_page(item: dict, today: str, nav: str = "") -> str:
+def build_task_page(item: dict, today: str, nav: str = "", hit: dict | None = None) -> str:
     """单个定时任务的独立预测报告页（outputs/tasks/<slug>.html）。"""
     qs = sorted(item.get("quotes") or [], key=lambda q: (q["date"], q["item"]), reverse=True)
     fcs = item.get("forecasts") or []
@@ -867,6 +868,29 @@ def build_task_page(item: dict, today: str, nav: str = "") -> str:
     centers = [f["center"] for f in fcs if f.get("center") is not None]
     seq = " / ".join(f"{c:.2f}" for c in centers) if centers else "—"
 
+    # 本任务价格预测与实际价格命中分析（由 src/hit_analysis.py 全量同口径复盘）
+    hit_card = ""
+    if hit and (hit.get("metrics") or {}).get("by_task"):
+        a = hit["metrics"]["by_task"].get(_task_slug(item)) or {}
+        if a.get("n"):
+            hit_card = f"""
+<div class="card">
+  <h2>本任务预测与实际价格命中分析<span class="en">Forecast Hit Analysis</span></h2>
+  <div class="grid">
+    <div class="kpi"><div class="lab">可评估样本</div><div class="val">{a['n']}</div>
+      <div class="chg">条历史预测（同口径实测匹配）</div></div>
+    <div class="kpi"><div class="lab">MAE</div><div class="val">{ha._fmt(a['mae'])}</div>
+      <div class="chg">元/公斤 · MAPE {ha._pct(a['mape'])}</div></div>
+    <div class="kpi"><div class="lab">区间命中率</div><div class="val">{ha._pct(a['interval_hit'])}</div>
+      <div class="chg">{a['interval_n']} 条区间样本</div></div>
+    <div class="kpi"><div class="lab">方向命中率</div><div class="val">{ha._pct(a['direction_hit'])}</div>
+      <div class="chg">{a['direction_n']} 条方向样本</div></div>
+  </div>
+  <p><a class="back" href="../hit_analysis.html">→ 查看本任务逐条预测 vs 实际价明细与六任务对比</a></p>
+  <div class="legend">同口径匹配、目标日及之后有限窗口取最近真实实际价；
+    {esc(a['sample_flag'])}；区间为情景判断，非统计置信区间。</div>
+</div>"""
+
     return f"""{page(title)}
 <header>
   <h1>{esc(item["task"])}</h1>
@@ -898,6 +922,7 @@ def build_task_page(item: dict, today: str, nav: str = "") -> str:
   <div class="legend">预测区间为情景假设区间，非统计置信区间；不同任务的基准口径不同，
     横向比较前请先核对「品项／口径」列。</div>
 </div>
+{hit_card}
 <div class="card">
   <h2>全部行情报价明细 · {len(qs)} 条<span class="en">All Quotes</span></h2>
   <p>下列为该任务本期采集到的<strong>全部</strong>报价行，按日期倒序，不做截断。</p>
@@ -915,7 +940,7 @@ def build_task_page(item: dict, today: str, nav: str = "") -> str:
 
 
 def build_tasks_index(items: list[dict], today: str,
-                      daily: dict | None = None) -> str:
+                      daily: dict | None = None, hit: dict | None = None) -> str:
     """各分析日报列表页（outputs/tasks/index.html）：本仓库日报 + 各定时任务独立报告。"""
     daily = daily or {}
     n_all = 1 + len(items)
@@ -969,7 +994,8 @@ def build_tasks_index(items: list[dict], today: str,
   <h1>各分析日报 · {esc(today)}</h1>
   <div class="meta">共 <strong>{n_all} 份分析日报</strong>（本仓库日报 1 份 + 定时任务预测报告
     {len(items)} 份）｜ 每份独立展示，互不合并 ｜
-    <a class="back" href="../index.html">← 报告归档</a></div>
+    <a class="back" href="../index.html">← 报告归档</a> ·
+    <a class="back" href="../hit_analysis.html">六任务价格预测命中分析</a></div>
 </header>
 <div class="card">
   <h2>本日全部分析日报<span class="en">All Reports</span></h2>
@@ -1214,6 +1240,9 @@ def render_report(ctx: dict) -> str:
     # ---- 多任务行情汇总（其余定时任务落盘到 data/sources/ 的全量数据）
     sources_section = build_sources_section(ctx.get("sources"))
 
+    # ---- 六任务价格预测与实际价格命中分析（本节为重点分析）
+    hit_section = ha.render_section(ctx["hit_analysis"]) if ctx.get("hit_analysis") else ""
+
     # ---- 天气逐日表
     day_rows = []
     for d_ in daily[:16]:
@@ -1447,6 +1476,8 @@ def render_report(ctx: dict) -> str:
     本报告仅供产业参考，不构成采销、囤货或投资建议。</div>
 </div>
 
+{hit_section}
+
 <footer>
   数据来源：Open-Meteo 预报与历史归档 API、中央气象台（nmc.cn）预警接口、国家气候中心、
   农业农村部信息中心、昆明市农业农村局（王旗营批发市场）、新发地市场行情、
@@ -1573,6 +1604,15 @@ def write_outputs(html_doc: str, ctx: dict) -> dict:
     red_c = ctx["forecast"].get("红香葱", {}).get("current")
     blk_c = ctx["forecast"].get("黑葱", {}).get("current")
 
+    # hit_analysis.html（六任务价格预测与实际价格命中分析独立页，全量明细）
+    _hit = ctx.get("hit_analysis")
+    if _hit:
+        try:
+            with open(os.path.join(OUTPUT_DIR, "hit_analysis.html"), "w", encoding="utf-8") as f:
+                f.write(ha.render_page(_hit, css=CSS))
+        except Exception:  # noqa: BLE001
+            pass
+
     # tasks/*.html（每个定时任务一份独立预测报告，互不合并）
     try:
         _items = (ctx.get("sources") or {}).get("items") or []
@@ -1581,11 +1621,11 @@ def write_outputs(html_doc: str, ctx: dict) -> dict:
         for _it in _items:
             _slug = _task_slug(_it)
             with open(os.path.join(tasks_dir, f"{_slug}.html"), "w", encoding="utf-8") as f:
-                f.write(build_task_page(_it, today))
+                f.write(build_task_page(_it, today, hit=_hit))
         with open(os.path.join(tasks_dir, "index.html"), "w", encoding="utf-8") as f:
             f.write(build_tasks_index(
                 _items, today,
-                daily={"red_current": red_c, "black_current": blk_c}))
+                daily={"red_current": red_c, "black_current": blk_c}, hit=_hit))
     except Exception:  # noqa: BLE001
         pass  # 任务页失败不影响主报告
 
@@ -1607,6 +1647,8 @@ def write_outputs(html_doc: str, ctx: dict) -> dict:
         "market_rows": (ctx.get("market_api") or {}).get("rows") or [],
         # 其余定时任务落盘的行情汇总
         "sources": ctx.get("sources") or {},
+        # 六任务价格预测与实际价格命中分析摘要
+        "hit_analysis": (_hit or {}).get("metrics"),
     }
     with open(os.path.join(OUTPUT_DIR, "data.json"), "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
