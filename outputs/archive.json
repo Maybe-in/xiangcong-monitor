@@ -1,10 +1,39 @@
 [
   {
+    "date": "2027-01-03",
+    "file": "香葱行情日报_2027-01-03.html",
+    "red_current": 5.4,
+    "black_current": 4.7,
+    "generated_at": "2027-01-03 00:34（北京时间）",
+    "task_prices": [
+      {
+        "name": "ChatGPT",
+        "price": 2.5
+      },
+      {
+        "name": "香葱行情",
+        "price": 2.96
+      },
+      {
+        "name": "全国监测",
+        "price": 2.6
+      },
+      {
+        "name": "grok",
+        "price": 7.16
+      },
+      {
+        "name": "Gemini",
+        "price": 4.62
+      }
+    ]
+  },
+  {
     "date": "2027-01-02",
     "file": "香葱行情日报_2027-01-02.html",
     "red_current": 5.4,
     "black_current": 4.7,
-    "generated_at": "2027-01-02 08:53（北京时间）",
+    "generated_at": "2027-01-02 01:19（北京时间）",
     "task_prices": [
       {
         "name": "ChatGPT",
