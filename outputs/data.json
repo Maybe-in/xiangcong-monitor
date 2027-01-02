@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 08:36（北京时间）",
+  "generated_at": "2027-01-02 08:53（北京时间）",
   "price_source": "人工录入实测观测点（179 条）+ 模型估算；批发市场接口已接入：北京新发地、惠农网（云南产地）",
   "core_region": "泸西县",
   "weather_windows": {
@@ -212,23 +212,23 @@
     "hazard_stats": [
       [
         "道路结冰",
-        27
+        30
       ],
       [
         "大风",
-        27
+        30
       ],
       [
         "大雾",
-        24
-      ],
-      [
-        "低温凝冻",
-        9
+        20
       ],
       [
         "低温",
         8
+      ],
+      [
+        "低温凝冻",
+        7
       ],
       [
         "道路冰雪",
@@ -259,6 +259,20 @@
         "risk_score": 4
       },
       {
+        "region": "云南省昭通市镇雄县",
+        "province": "云南",
+        "city": "省昭通",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2027/01/02 08:41",
+        "url": "http://www.nmc.cn/publish/alarm/53062741600000_20270102084335.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": true,
+        "risk_score": 4
+      },
+      {
         "region": "云南省昭通市鲁甸县",
         "province": "云南",
         "city": "省昭通",
@@ -267,6 +281,20 @@
         "rank": 2,
         "issuetime": "2027/01/01 22:36",
         "url": "http://www.nmc.cn/publish/alarm/53062141600000_20270101223910.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "四川省凉山彝族自治州金阳县",
+        "province": "四川",
+        "city": "省凉山彝族自治州金阳",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2027/01/02 08:47",
+        "url": "http://www.nmc.cn/publish/alarm/51343041600000_20270102084719.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
@@ -329,34 +357,6 @@
         "risk_score": 4
       },
       {
-        "region": "四川省巴中市平昌县",
-        "province": "四川",
-        "city": "省巴中",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2027/01/01 22:16",
-        "url": "http://www.nmc.cn/publish/alarm/51192341600000_20270101221644.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
-        "region": "四川省巴中市通江县",
-        "province": "四川",
-        "city": "省巴中",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2027/01/01 22:12",
-        "url": "http://www.nmc.cn/publish/alarm/51192141600000_20270101221234.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
         "region": "四川省眉山市洪雅县",
         "province": "四川",
         "city": "省眉山",
@@ -365,20 +365,6 @@
         "rank": 2,
         "issuetime": "2027/01/01 22:31",
         "url": "http://www.nmc.cn/publish/alarm/51142341600000_20270101223113.html",
-        "weight": 2,
-        "impact": "运输受阻",
-        "is_production_area": true,
-        "risk_score": 4
-      },
-      {
-        "region": "四川省绵阳市北川羌族自治县",
-        "province": "四川",
-        "city": "省绵阳",
-        "hazard": "道路结冰",
-        "level": "黄色",
-        "rank": 2,
-        "issuetime": "2027/01/01 21:55",
-        "url": "http://www.nmc.cn/publish/alarm/51072641600000_20270101215514.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
@@ -435,6 +421,20 @@
         "rank": 2,
         "issuetime": "2027/01/02 08:01",
         "url": "http://www.nmc.cn/publish/alarm/51323341600000_20270102080132.html",
+        "weight": 2,
+        "impact": "运输受阻",
+        "is_production_area": true,
+        "risk_score": 4
+      },
+      {
+        "region": "四川省阿坝藏族羌族自治州金川县",
+        "province": "四川",
+        "city": "省阿坝藏族羌族自治州金川",
+        "hazard": "道路结冰",
+        "level": "黄色",
+        "rank": 2,
+        "issuetime": "2027/01/02 08:43",
+        "url": "http://www.nmc.cn/publish/alarm/51322641600000_20270102084315.html",
         "weight": 2,
         "impact": "运输受阻",
         "is_production_area": true,
